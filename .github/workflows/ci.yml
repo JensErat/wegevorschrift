@@ -12,16 +12,18 @@ jobs:
   pipeline:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
 
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v7
         with:
           go-version: stable
+          # No Go module in this repo - only used to install Task.
+          cache: false
 
       - name: Install Task
         run: go install github.com/go-task/task/v3/cmd/task@latest
