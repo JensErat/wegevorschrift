@@ -1,0 +1,2326 @@
+{
+  "schema": "city-points/1",
+  "source": {
+    "url": "https://assets.static-bahn.de/dam/jcr:010c5501-e297-4796-abfe-4ce8ab0f7cf3/7%20Gleichstellungen.2026-11-17-08-02-55.pdf",
+    "sha256": "f1e48f42e6722a235fb99e4b8eee4a295066bc4608b57a268a1eccf40a043477",
+    "fetchedAt": "2026-12-05T21:55:09.512Z"
+  },
+  "cities": {
+    "Aachen": {
+      "pricingPoint": "Aachen Hbf",
+      "pricingIbnr": 1,
+      "members": [
+        "Aachen Hbf",
+        "Aachen-Rothe Erde",
+        "Aachen Schanz",
+        "Aachen West",
+        "Eilendorf"
+      ],
+      "station": "AC"
+    },
+    "Aalen": {
+      "pricingPoint": "Aalen Hbf",
+      "pricingIbnr": 2,
+      "members": [
+        "Aalen Hbf",
+        "Goldshöfe",
+        "Hofen(b Aalen)",
+        "Unterkochen",
+        "Wasseralfingen"
+      ],
+      "station": "AA"
+    },
+    "Aschaffenburg": {
+      "pricingPoint": "Aschaffenburg Hbf",
+      "pricingIbnr": 10,
+      "members": [
+        "Aschaffenburg Hbf",
+        "Aschaffenburg Hochs.",
+        "Aschaffenburg Süd"
+      ],
+      "station": "AB"
+    },
+    "Augsburg": {
+      "pricingPoint": "Augsburg Hbf",
+      "pricingIbnr": 13,
+      "members": [
+        "Augsburg Haunstett.",
+        "Augsburg Hbf",
+        "Augsburg-Hochzoll",
+        "Augsburg Messe",
+        "Augsburg Morellstr.",
+        "Augsburg-Oberhausen",
+        "Friedberg(Augsburg)",
+        "Gersthofen",
+        "Inningen",
+        "Neusäß",
+        "Westheim(Schwab)"
+      ],
+      "station": "A"
+    },
+    "Bad Homburg": {
+      "pricingPoint": "Bad Homburg",
+      "pricingIbnr": 712,
+      "members": [
+        "Bad Homburg"
+      ],
+      "station": null
+    },
+    "Bad Wildbad": {
+      "pricingPoint": "Bad Wildbad Bf",
+      "pricingIbnr": 6431,
+      "members": [
+        "Bad Wildbad Bf",
+        "Bad Wildbad Kurpark",
+        "Bad Wildbad Nord",
+        "Bad Wildbad Uhlandpl"
+      ],
+      "station": null
+    },
+    "Baden-Baden": {
+      "pricingPoint": "Baden-Baden",
+      "pricingIbnr": 774,
+      "members": [
+        "Baden-Baden",
+        "Baden-Baden Haueneb",
+        "Baden-Baden Rebland",
+        "Sinzheim",
+        "Sinzheim Nord"
+      ],
+      "station": "BAD"
+    },
+    "Bamberg": {
+      "pricingPoint": "Bamberg",
+      "pricingIbnr": 25,
+      "members": [
+        "Bamberg"
+      ],
+      "station": "BA"
+    },
+    "Bayreuth": {
+      "pricingPoint": "Bayreuth Hbf",
+      "pricingIbnr": 28,
+      "members": [
+        "Bayreuth Hbf",
+        "Bayreuth-St Georgen",
+        "Friedrichsthal(Bayr)",
+        "Laineck"
+      ],
+      "station": "BT"
+    },
+    "Bellheim": {
+      "pricingPoint": "Bellheim Bf",
+      "pricingIbnr": 863,
+      "members": [
+        "Bellheim Bf",
+        "Bellheim Mühlbuckel"
+      ],
+      "station": null
+    },
+    "Berghausen(Baden)": {
+      "pricingPoint": "Berghausen(Baden)",
+      "pricingIbnr": 893,
+      "members": [
+        "Berghausen(Baden)",
+        "Berghsn Am Stadion",
+        "Berghsn Pfinzbrücke"
+      ],
+      "station": null
+    },
+    "Bergisch Gladb.": {
+      "pricingPoint": "Bergisch Gladbach",
+      "pricingIbnr": 899,
+      "members": [
+        "Bergisch Gladbach",
+        "Duckterath"
+      ],
+      "station": null
+    },
+    "Berlin": {
+      "pricingPoint": "Berlin Friedrichstr",
+      "pricingIbnr": 10038,
+      "members": [
+        "Ahrensfelde",
+        "Albrechtshof",
+        "Berlin-Adlershof",
+        "Berlin Alexanderpl.",
+        "Berlin-Altglienicke",
+        "Berlin Alt-Reinick.",
+        "Berlin Anhalter Bf",
+        "Berlin Attilastraße",
+        "Berlin Baumschulenw",
+        "Berlin Bbf Rummelsbg",
+        "Berlin Bellevue",
+        "Berlin Beusselstr.",
+        "Berlin-Biesdorf",
+        "Berlin-Blankenburg",
+        "Berlin Bornholm.Str",
+        "Berlin Botanischer G",
+        "Berlin Brandenbg.Tor",
+        "Berlin-Buch",
+        "Berlin Buckower Ch.",
+        "Berlin Bundesplatz",
+        "Berlin-Charlottenbg.",
+        "Berlin Eichborndamm",
+        "Berlin Feuerbachstr.",
+        "Berlin Frankfurter A",
+        "Berlin-Friedenau",
+        "Berlin-Friedrfel.Ost",
+        "Berlin-Friedrichshg.",
+        "Berlin Friedrichstr",
+        "Berlin-Frohnau",
+        "Berlin Gehrenseestr.",
+        "Berlin Gesundbrunnen",
+        "Berlin Greifswald.St",
+        "Berlin-Grünau",
+        "Berlin Grünbg.allee",
+        "Berlin-Grunewald",
+        "Berlin Hackescher M.",
+        "Berlin-Halensee",
+        "Berlin Hbf",
+        "Berlin Heerstraße",
+        "Berlin Heidelberg.Pl",
+        "Berlin-Heiligensee",
+        "Berlin Hermannstr.",
+        "Berlin-Hermsdorf",
+        "Berlin-Hirschgarten",
+        "Berlin-Hohenschönh.",
+        "Berlin Hohenzollernd",
+        "Berlin Humboldthain",
+        "Berlin Innsbrucker P",
+        "Berlin Jannowitzbr.",
+        "Berlin-Johannisthal",
+        "Berlin Jul.-Leber-Br",
+        "Berlin Jungfernheide",
+        "Berlin-Karlshorst",
+        "Berlin-Karow",
+        "Berlin-Kaulsdorf",
+        "Berlin K-B.-N.klinik",
+        "Berlin Kölln.Heide",
+        "Berlin-Köpenick",
+        "Berlin Landsberger A",
+        "Berlin-Lankwitz",
+        "Berlin-Lichtenberg",
+        "Berlin-Lichtenrade",
+        "Berlin-Lichterf.Ost",
+        "Berlin-Lichterf.Süd",
+        "Berlin-Lichterf.West",
+        "Berlin-Mahlsdorf",
+        "Berlin-Marienfelde",
+        "Berlin-Marzahn",
+        "Berlin Mehrow.Allee",
+        "Berlin Messe N/ZOB",
+        "Berlin MesseS(Eichk)",
+        "Berlin Mexikoplatz",
+        "Berlin-Neukölln",
+        "Berlin-Nikolassee",
+        "Berlin Nöldnerplatz",
+        "Berlin Nordbahnhof",
+        "Berlin-Oberspree",
+        "Berlin Olympiastad.",
+        "Berlin Oranienb.Str.",
+        "Berlin Osdorfer Str.",
+        "Berlin Ostbahnhof",
+        "Berlin Ostkreuz",
+        "Berlin-Pankow",
+        "Berlin-Pankow-Hein.",
+        "Berlin-Pichelsberg",
+        "Berlin Plänterwald",
+        "Berlin Poelchaustr.",
+        "Berlin Potsdamer Pl",
+        "Berlin Prenzlauer Al",
+        "Berlin Priesterweg",
+        "Berlin-Rahnsdorf",
+        "Berlin Rath.Steglitz",
+        "Berlin-Rummelsburg",
+        "Berlin R-Wallenbg-St",
+        "Berlin Savignyplatz",
+        "Berlin Schichauweg",
+        "Berlin-Schlachtensee",
+        "Berlin-Schöneberg",
+        "Berlin-Schöneweide",
+        "Berlin Schönh.Allee",
+        "Berlin-Schönholz",
+        "Berlin-Schulzendorf",
+        "Berlin Sonnenallee",
+        "Berlin-Spandau",
+        "Berlin-Spindlersfeld",
+        "Berlin Springpfuhl",
+        "Berlin-Staaken",
+        "Berlin Storkower Str",
+        "Berlin-Stresow",
+        "Berlin Südende",
+        "Berlin Südkreuz",
+        "Berlin Sundgauer Str",
+        "Berlin-Tegel",
+        "Berlin-Tempelhof",
+        "Berlin-Tiergarten",
+        "Berlin Treptower Pk",
+        "Berlin-Waidmannslust",
+        "Berlin-Wannsee",
+        "Berlin Warschauer St",
+        "Berlin-Wartenberg",
+        "Berlin-Wedding",
+        "Berlin Westend",
+        "Berlin Westhafen",
+        "Berlin Westkreuz",
+        "Berlin-Wilhelmshagen",
+        "Berlin-Wilhelmsruh",
+        "Berlin-Witten.(WhrD)",
+        "Berlin Wollankstr",
+        "Berlin Wuhletal",
+        "Berlin-Wuhlheide",
+        "Berlin Yorckstraße",
+        "Berlin-Zehlendorf",
+        "Berlin Zoolg. Garten"
+      ],
+      "station": "B"
+    },
+    "Bielefeld": {
+      "pricingPoint": "Bielefeld Hbf",
+      "pricingIbnr": 36,
+      "members": [
+        "Bielefeld-Brackwede",
+        "Bielefeld Hbf",
+        "Bielefeld Ost",
+        "Bielefeld-Senne",
+        "Bielefeld-Sennestadt",
+        "Bielefeld-Windelsbl.",
+        "Brake(b Bielefeld)",
+        "Oldentrup",
+        "Quelle",
+        "Quelle-Kupferheide",
+        "Ubbedissen"
+      ],
+      "station": "BI"
+    },
+    "Blankenloch": {
+      "pricingPoint": "Blankenloch",
+      "pricingIbnr": 1009,
+      "members": [
+        "Blankenl. Mühlenw.",
+        "Blankenl. Tolna-Pl.",
+        "Blankenloch",
+        "Blankenloch Kirche",
+        "Blankenloch Nord",
+        "Blankenloch Süd",
+        "Stutensee Büchig"
+      ],
+      "station": null
+    },
+    "Böblingen": {
+      "pricingPoint": "Böblingen",
+      "pricingIbnr": 1055,
+      "members": [
+        "Böblingen",
+        "Goldberg(Württ)",
+        "Hulb",
+        "Maichingen",
+        "Maichingen Nord",
+        "Sindelfingen"
+      ],
+      "station": "BB"
+    },
+    "Bochum": {
+      "pricingPoint": "Bochum Hbf",
+      "pricingIbnr": 41,
+      "members": [
+        "Bochum-Ehrenfeld",
+        "Bochum-Hamme",
+        "Bochum Hbf",
+        "Bochum-Langendreer",
+        "Bochum-Langendreer W",
+        "Bochum-Riemke",
+        "Bochum West",
+        "Wattenscheid",
+        "Wattenscheid-Höntr."
+      ],
+      "station": "BO"
+    },
+    "Bochum-Dahlhaus": {
+      "pricingPoint": "Bochum-Dahlhausen",
+      "pricingIbnr": 1038,
+      "members": [
+        "Bochum-Dahlhausen"
+      ],
+      "station": null
+    },
+    "Bonn": {
+      "pricingPoint": "Bonn Hbf",
+      "pricingIbnr": 44,
+      "members": [
+        "Bonn-Bad Godesberg",
+        "Bonn-Duisdorf",
+        "Bonn-Endenich Nord",
+        "Bonn Hbf",
+        "Bonn Helmholtzstr.",
+        "Bonn-Mehlem",
+        "Bonn UN Campus"
+      ],
+      "station": "BN"
+    },
+    "Bonn-Beuel": {
+      "pricingPoint": "Bonn-Beuel",
+      "pricingIbnr": 1083,
+      "members": [
+        "Bonn-Beuel",
+        "Bonn-Oberkassel"
+      ],
+      "station": "BNBE"
+    },
+    "Bottrop": {
+      "pricingPoint": "Bottrop Hbf",
+      "pricingIbnr": 47,
+      "members": [
+        "Bottrop-Boy",
+        "Bottrop Hbf",
+        "Bottrop-Vonderort"
+      ],
+      "station": "BOT"
+    },
+    "Braunschweig": {
+      "pricingPoint": "Braunschweig Hbf",
+      "pricingIbnr": 49,
+      "members": [
+        "Braunschweig-Gliesm.",
+        "Braunschweig Hbf"
+      ],
+      "station": "BS"
+    },
+    "Bremen": {
+      "pricingPoint": "Bremen Hbf",
+      "pricingIbnr": 50,
+      "members": [
+        "Bremen-Aumund",
+        "Bremen-Blumenthal",
+        "Bremen-Burg",
+        "Bremen-Farge",
+        "Bremen Hbf",
+        "Bremen-Hemelingen",
+        "Bremen Kreinsloger",
+        "Bremen-Lesum",
+        "Bremen-Mahndorf",
+        "Bremen Mühlenstr.",
+        "Bremen Neustadt",
+        "Bremen-Oberneuland",
+        "Bremen-Oslebshausen",
+        "Bremen-Schönebeck",
+        "Bremen-Sebaldsbrück",
+        "Bremen-St Magnus",
+        "Bremen Turnerstraße",
+        "Bremen-Vegesack",
+        "Bremen-Walle",
+        "Klinikum Bremen-Nord"
+      ],
+      "station": "HB"
+    },
+    "Bremerhaven": {
+      "pricingPoint": "Bremerhaven Hbf",
+      "pricingIbnr": 51,
+      "members": [
+        "Bremerhaven Hbf",
+        "Bremerhaven-Lehe",
+        "Bremerhaven-Wulsdorf"
+      ],
+      "station": "BHV"
+    },
+    "Celle": {
+      "pricingPoint": "Celle",
+      "pricingIbnr": 64,
+      "members": [
+        "Celle"
+      ],
+      "station": "CE"
+    },
+    "Chemnitz": {
+      "pricingPoint": "Chemnitz Hbf",
+      "pricingIbnr": 10184,
+      "members": [
+        "Chemnitz-Altchemnitz",
+        "Chemnitz-Borna",
+        "Chemnitz Erdmannsd.S",
+        "Chemnitz Erfenschlag",
+        "Chemnitz Friedrichs.",
+        "Chemnitz G-Freytag-S",
+        "Chemnitz-Harthau",
+        "Chemnitz Hbf",
+        "Chemnitz-Hilbersd",
+        "Chemnitz Kinderwald",
+        "Chemnitz Küchwald",
+        "Chemnitz Mitte",
+        "Chemnitz-Reichenhain",
+        "Chemnitz Riemensch.S",
+        "Chemnitz Roesslerstr",
+        "Chemnitz-Schönau",
+        "Chemnitz Schule Altc",
+        "Chemnitz-Siegmar",
+        "Chemnitz Stadlerpl",
+        "Chemnitz Süd",
+        "Chemnitz TU Campus",
+        "Chemnitz Zentralhst",
+        "Einsiedel",
+        "Einsiedel Brauerei",
+        "Einsiedel Hp Gymnas.",
+        "Grüna(Sachs)Hp",
+        "Klaffenbach Hp",
+        "Neukirchen-Klaffenb",
+        "Wittgensdorf Mitte",
+        "Wittgensdorf ob Bf"
+      ],
+      "station": "C"
+    },
+    "Cottbus": {
+      "pricingPoint": "Cottbus Hbf",
+      "pricingIbnr": 10073,
+      "members": [
+        "Cottbus Hbf",
+        "Cottbus-Merzdorf",
+        "Cottbus-Sandow",
+        "Cottbus-Willmersd N"
+      ],
+      "station": "CB"
+    },
+    "Darmstadt": {
+      "pricingPoint": "Darmstadt Hbf",
+      "pricingIbnr": 68,
+      "members": [
+        "Darmstadt-Arheilgen",
+        "Darmstadt-Eberstadt",
+        "Darmstadt Hbf",
+        "Darmstadt-Kranichst.",
+        "Darmstadt Nord",
+        "Darmstadt Ost",
+        "Darmstadt Süd",
+        "Darmstadt TU-Lichtw.",
+        "Darmstadt-Wixhausen"
+      ],
+      "station": "DA"
+    },
+    "Delmenhorst": {
+      "pricingPoint": "Delmenhorst",
+      "pricingIbnr": 70,
+      "members": [
+        "Delmenhorst",
+        "Heidkrug",
+        "Hoykenkamp"
+      ],
+      "station": "DEL"
+    },
+    "Detmold": {
+      "pricingPoint": "Detmold",
+      "pricingIbnr": 1420,
+      "members": [
+        "Detmold"
+      ],
+      "station": null
+    },
+    "Dortmund": {
+      "pricingPoint": "Dortmund Hbf",
+      "pricingIbnr": 80,
+      "members": [
+        "Dortmund-Aplerbeck",
+        "Dortmund-Aplerbeck S",
+        "Dortmund-Asseln Mitt",
+        "Dortmund-Barop",
+        "Dortmund-Bövingh.",
+        "Dortmund-Brackel",
+        "Dortmund-Derne",
+        "Dortmund-Dorstfeld",
+        "Dortmund-Dorstfeld S",
+        "Dortmund-Germania",
+        "Dortmund Hbf",
+        "Dortmund-Hörde",
+        "Dortmund-Huckarde",
+        "Dortmund-Huckarde N",
+        "Dortmund-Kirchderne",
+        "Dortmund-Kirchhörde",
+        "Dortmund-Kley",
+        "Dortmund Knappschaft",
+        "Dortmund-Körne",
+        "Dortmund-Körne West",
+        "Dortmund-Kruckel",
+        "Dortmund-Kurl",
+        "Dortmund-Löttringh.",
+        "Dortmund-Lütgend.N",
+        "Dortmund-Lütgendort",
+        "Dortmund-Marten",
+        "Dortmund-Marten Süd",
+        "Dortmund-Mengede",
+        "Dortmund Möllerbr.",
+        "Dortmund-Nette/Oest",
+        "Dortmund-Oespel",
+        "Dortmund-Rahm",
+        "Dortmund-Scharnhorst",
+        "Dortmund Signal Idu.",
+        "Dortmund-Sölde",
+        "Dortmund-Somborn",
+        "Dortmund Stadthaus",
+        "Dortmund Tierpark",
+        "Dortmund-Uni.",
+        "Dortmund West",
+        "Dortmund-Westerfilde",
+        "Dortmund-Wickede",
+        "Dortmund-Wickede W",
+        "Dortmund-Wischlingen"
+      ],
+      "station": "DO"
+    },
+    "Dresden": {
+      "pricingPoint": "Dresden Hbf",
+      "pricingIbnr": 10085,
+      "members": [
+        "Cossebaude",
+        "Dresden Bischofspl.",
+        "Dresden-Cotta",
+        "Dresden-Dobritz",
+        "Dresden Flughafen",
+        "Dresden Freiberg.Str",
+        "Dresden-Friedrichst",
+        "Dresden Grenzstraße",
+        "Dresden Hbf",
+        "Dresden Industriegel",
+        "Dresden-Kemnitz",
+        "Dresden-Klotzsche",
+        "Dresden Mitte",
+        "Dresden-Neustadt",
+        "Dresden-Niedersedl",
+        "Dresden-Pieschen",
+        "Dresden-Plauen",
+        "Dresden-Reick",
+        "Dresden-Stetzsch",
+        "Dresden-Strehlen",
+        "Dresden-Trachau",
+        "Dresden-Zschachwitz",
+        "Langebrück(Sachs)",
+        "Niederwartha",
+        "Weixdorf",
+        "Weixdorf Bad"
+      ],
+      "station": "DD"
+    },
+    "Duisbg-Ruhrort": {
+      "pricingPoint": "Duisburg-Ruhrort",
+      "pricingIbnr": 1611,
+      "members": [
+        "Duisburg-Meiderich O",
+        "Duisburg-Meiderich S",
+        "Duisburg-Obermeider.",
+        "Duisburg-Ruhrort"
+      ],
+      "station": null
+    },
+    "Duisburg": {
+      "pricingPoint": "Duisburg Hbf",
+      "pricingIbnr": 86,
+      "members": [
+        "Duisburg-Buchholz",
+        "Duisburg-Großenbaum",
+        "Duisburg Hbf",
+        "Duisburg-Hochfeld S",
+        "Duisburg-Rahm",
+        "Duisburg-Schlenk",
+        "Rheinhausen",
+        "Rheinhausen Ost",
+        "Rumeln",
+        "Trompet"
+      ],
+      "station": "DU"
+    },
+    "Düren Stadt": {
+      "pricingPoint": "Düren-Annakirmespl.",
+      "pricingIbnr": 223,
+      "members": [
+        "Düren",
+        "Düren-Annakirmespl.",
+        "Düren Im GroßenTal",
+        "Düren-Kuhbrücke",
+        "Düren-Lendersdorf",
+        "Düren Renkerstraße",
+        "Niederau-Tuchmühle"
+      ],
+      "station": null
+    },
+    "Düsseldorf": {
+      "pricingPoint": "Düsseldorf Hbf",
+      "pricingIbnr": 85,
+      "members": [
+        "Angermund",
+        "Düsseldorf-Benrath",
+        "Düsseldorf-Bilk",
+        "Düsseldorf-Derend.",
+        "Düsseldorf-Eller",
+        "Düsseldorf-Eller M",
+        "Düsseldorf-Eller S",
+        "Düsseldorf-Flingern",
+        "Düsseldorf Flugh.",
+        "Düsseldorf Flugh.T.",
+        "Düsseldorf Friedrst",
+        "Düsseldorf-Garath",
+        "Düsseldorf-Gerresh.",
+        "Düsseldorf-Hamm",
+        "Düsseldorf Hbf",
+        "Düsseldorf-Hellerh.",
+        "Düsseldorf-Oberbilk",
+        "Düsseldorf-Rath",
+        "Düsseldorf-Rath Mit",
+        "Düsseldorf-Reisholz",
+        "Düsseldorf-Unterr.",
+        "Düsseldorf Volksg.",
+        "Düsseldorf Völk St",
+        "Düsseldorf Wehrhahn",
+        "Düsseldorf-Zoo"
+      ],
+      "station": "D"
+    },
+    "E-Altenessen": {
+      "pricingPoint": "Essen-Altenessen",
+      "pricingIbnr": 1900,
+      "members": [
+        "Essen-Altenessen",
+        "Essen-Bergeborbeck",
+        "Essen-Dellwig",
+        "Essen-Zollver. Nord"
+      ],
+      "station": "EALT"
+    },
+    "Elmshorn": {
+      "pricingPoint": "Elmshorn",
+      "pricingIbnr": 92,
+      "members": [
+        "Elmshorn",
+        "Horst(Holst)"
+      ],
+      "station": "ELMS"
+    },
+    "Erfurt": {
+      "pricingPoint": "Erfurt Hbf",
+      "pricingIbnr": 10101,
+      "members": [
+        "Erfurt-Bischleben",
+        "Erfurt-Gispersleben",
+        "Erfurt Hbf",
+        "Erfurt Nord",
+        "Erfurt Ost"
+      ],
+      "station": "EF"
+    },
+    "Erlangen": {
+      "pricingPoint": "Erlangen",
+      "pricingIbnr": 1844,
+      "members": [
+        "Bubenreuth",
+        "Eltersdorf",
+        "Er. Paul-Gossen-Str.",
+        "Erlangen",
+        "Erlangen-Bruck"
+      ],
+      "station": "ER"
+    },
+    "Essen": {
+      "pricingPoint": "Essen Hbf",
+      "pricingIbnr": 98,
+      "members": [
+        "Essen-Borbeck",
+        "Essen-Borbeck Süd",
+        "Essen-Dellwig Ost",
+        "Essen-Eiberg",
+        "Essen-Frohnhausen",
+        "Essen-Gerschede",
+        "Essen Hbf",
+        "Essen-Holthausen",
+        "Essen-Horst",
+        "Essen-Hügel",
+        "Essen-Kray Nord",
+        "Essen-Kray Süd",
+        "Essen-Kupferdreh",
+        "Essen Stadtwald",
+        "Essen-Steele",
+        "Essen-Steele Ost",
+        "Essen Süd",
+        "Essen-Überruhr",
+        "Essen-Werden",
+        "Essen West",
+        "Kettwig",
+        "Kettwig Stausee"
+      ],
+      "station": "E"
+    },
+    "Esslingen(N)": {
+      "pricingPoint": "Esslingen(Neckar)",
+      "pricingIbnr": 1920,
+      "members": [
+        "Esslingen(Neckar)",
+        "Esslingen-Mettingen",
+        "Esslingen-Zell",
+        "Oberesslingen"
+      ],
+      "station": null
+    },
+    "Feldhausen": {
+      "pricingPoint": "Feldhausen",
+      "pricingIbnr": 1972,
+      "members": [
+        "Feldhausen"
+      ],
+      "station": null
+    },
+    "Flensburg": {
+      "pricingPoint": "Flensburg",
+      "pricingIbnr": 103,
+      "members": [
+        "Flensburg"
+      ],
+      "station": "FL"
+    },
+    "Frankfurt(Main)": {
+      "pricingPoint": "Frankfurt(Main)Hbf",
+      "pricingIbnr": 105,
+      "members": [
+        "Eschborn Süd",
+        "Ff-Höchst Farbwerke",
+        "Frankfurt(M)Gallusw.",
+        "Frankfurt(M)Hauptw.",
+        "Frankfurt(M)Konst.",
+        "Frankfurt(M)Lokalbf.",
+        "Frankfurt(M)Mühlbg.",
+        "Frankfurt(M)Ostend.",
+        "Frankfurt(M)Stadion",
+        "Frankfurt(M)Stresem.",
+        "Frankfurt(M)Tsanlage",
+        "Frankfurt(Main)Hbf",
+        "Frankfurt(Main)Messe",
+        "Frankfurt(Main)Ost",
+        "Frankfurt(Main)Süd",
+        "Frankfurt(Main)West",
+        "Frankfurt-Berkersh.",
+        "Frankfurt-Eschersh.",
+        "Frankfurt-F. Berg",
+        "Frankfurt-Griesheim",
+        "Frankfurt-Höchst",
+        "Frankfurt-Louisa",
+        "Frankfurt-Mainkur",
+        "Frankfurt-Nied",
+        "Frankfurt-Niederrad",
+        "Frankfurt-Rödelheim",
+        "Frankfurt-Sindlingen",
+        "Frankfurt-Sossenheim",
+        "Frankfurt-Unterlied.",
+        "Frankfurt-Zeilsheim",
+        "Liederbach-Süd"
+      ],
+      "station": "F"
+    },
+    "Freiburg(Brsg)": {
+      "pricingPoint": "Freiburg(Brsg)Hbf",
+      "pricingIbnr": 107,
+      "members": [
+        "Freiburg(Brsg)Hbf",
+        "Freiburg-Herdern",
+        "Freiburg Klinikum",
+        "Freiburg-Landwasser",
+        "Freiburg-Littenweil.",
+        "Freiburg Messe/Uni",
+        "Freiburg-St Georgen",
+        "Freiburg-Wiehre",
+        "Freiburg-Zähringen",
+        "Gundelfingen(Breisg)"
+      ],
+      "station": "FR"
+    },
+    "Freising": {
+      "pricingPoint": "Freising",
+      "pricingIbnr": 2078,
+      "members": [
+        "Freising",
+        "Pulling(b Freising)"
+      ],
+      "station": "FS"
+    },
+    "Friedrichshafen": {
+      "pricingPoint": "Friedrichshafen St.",
+      "pricingIbnr": 112,
+      "members": [
+        "Friedrichshafen-Fiba",
+        "Friedrichshafen Flug",
+        "Friedrichshafen Haf.",
+        "Friedrichshafen-Kluf",
+        "Friedrichshafen LRA",
+        "Friedrichshafen-Manz",
+        "Friedrichshafen Ost",
+        "Friedrichshafen St.",
+        "Löwental"
+      ],
+      "station": "FN"
+    },
+    "Fulda": {
+      "pricingPoint": "Fulda",
+      "pricingIbnr": 115,
+      "members": [
+        "Fulda"
+      ],
+      "station": "FD"
+    },
+    "Fürth(Bay)": {
+      "pricingPoint": "Fürth(Bay)Hbf",
+      "pricingIbnr": 114,
+      "members": [
+        "Alte Veste",
+        "Fürth(Bay)Hbf",
+        "Fürth-Burgfarrnbach",
+        "Fürth-Dambach",
+        "Fürth-Klinikum",
+        "Fürth-Unterfürberg",
+        "Fürth Westvorstadt",
+        "Vach"
+      ],
+      "station": "FUE"
+    },
+    "Gelsenk.-Buer N": {
+      "pricingPoint": "Gelsenkirchen-Buer N",
+      "pricingIbnr": 2224,
+      "members": [
+        "Gelsenkirchen-Buer N",
+        "Gelsenkirchen-Hassel"
+      ],
+      "station": null
+    },
+    "Gelsenk.-Buer S": {
+      "pricingPoint": "Gelsenkirchen-Buer S",
+      "pricingIbnr": 2225,
+      "members": [
+        "Gelsenkirchen-Buer S",
+        "Gelsenkirchen Zoo"
+      ],
+      "station": null
+    },
+    "Gelsenkirchen": {
+      "pricingPoint": "Gelsenkirchen Hbf",
+      "pricingIbnr": 118,
+      "members": [
+        "Gelsenkirchen Hbf",
+        "Gelsenkirchen-Rotth."
+      ],
+      "station": "GE"
+    },
+    "Gera": {
+      "pricingPoint": "Gera Hbf",
+      "pricingIbnr": 10125,
+      "members": [
+        "Gera Hbf",
+        "Gera-Langenberg",
+        "Gera Süd",
+        "Gera-Zwötzen"
+      ],
+      "station": "G"
+    },
+    "Gießen": {
+      "pricingPoint": "Gießen",
+      "pricingIbnr": 124,
+      "members": [
+        "Gießen",
+        "Gießen Erdkaut Weg",
+        "Gießen Licher Str",
+        "Gießen-Oswaldsgart."
+      ],
+      "station": "GI"
+    },
+    "Göppingen": {
+      "pricingPoint": "Göppingen",
+      "pricingIbnr": 127,
+      "members": [
+        "Göppingen"
+      ],
+      "station": "GP"
+    },
+    "Göttingen": {
+      "pricingPoint": "Göttingen",
+      "pricingIbnr": 128,
+      "members": [
+        "Göttingen"
+      ],
+      "station": "GOE"
+    },
+    "Greifswald": {
+      "pricingPoint": "Greifswald",
+      "pricingIbnr": 10139,
+      "members": [
+        "Greifswald",
+        "Greifswald Süd"
+      ],
+      "station": null
+    },
+    "Gütersloh": {
+      "pricingPoint": "Gütersloh Hbf",
+      "pricingIbnr": 2461,
+      "members": [
+        "Gütersloh Hbf",
+        "Isselhorst-Avenwedde"
+      ],
+      "station": "GT"
+    },
+    "Hagen": {
+      "pricingPoint": "Hagen Hbf",
+      "pricingIbnr": 142,
+      "members": [
+        "Dahl",
+        "Hagen Hbf",
+        "Hagen-Heubing",
+        "Hagen-Oberhagen",
+        "Hagen-Vorhalle",
+        "Hagen-Wehringhausen",
+        "Hagen-Westerbauer",
+        "Hohenlimburg",
+        "Rummenohl"
+      ],
+      "station": "HA"
+    },
+    "Halle(Saale)": {
+      "pricingPoint": "Halle(Saale)Hbf",
+      "pricingIbnr": 10159,
+      "members": [
+        "Angersdorf",
+        "Halle(Saale)Hbf",
+        "Halle-Ammendorf",
+        "Halle Dessauer Br",
+        "Halle Messe",
+        "Halle-Neustadt",
+        "Halle-Nietleben",
+        "Halle Rosengarten",
+        "Halle-Silberhöhe",
+        "Halle Steintorbr",
+        "Halle Südstadt",
+        "Halle-Trotha",
+        "Halle Wohnstadt Nord",
+        "Halle Zoo",
+        "Halle Zscherbener S",
+        "Zscherben"
+      ],
+      "station": "HAL"
+    },
+    "Hamburg": {
+      "pricingPoint": "Hamburg-Sternschanze",
+      "pricingIbnr": 146,
+      "members": [
+        "Ahrensburg",
+        "Ahrensburg-Gartenh.",
+        "Halstenbek",
+        "Hamburg Airport",
+        "Hamburg-Allermöhe",
+        "Hamburg Alte Wöhr",
+        "Hamburg-Altona",
+        "Hamburg-Bahrenfeld",
+        "Hamburg-Barmbek",
+        "Hamburg-Bergedorf",
+        "Hamburg Berliner Tor",
+        "Hamburg Billw.Moorfl",
+        "Hamburg-Blankenese",
+        "Hamburg Dammtor",
+        "Hamburg Diebsteich",
+        "Hamburg-Eidelstedt",
+        "Hamburg Elbbrücken",
+        "Hamburg Elbgaustr.",
+        "Hamburg Friedrichsb.",
+        "Hamburg-Hammerbrook",
+        "Hamburg Hasselbrook",
+        "Hamburg Hbf",
+        "Hamburg Hochkamp",
+        "Hamburg Hoheneichen",
+        "Hamburg Holstenstr.",
+        "Hamburg-Iserbrook",
+        "Hamburg Jungfernst.",
+        "Hamburg Klein Flottb",
+        "Hamburg Königstr.",
+        "Hamburg Kornweg/Kl.B",
+        "Hamburg Landungsbr.",
+        "Hamburg Landwehr",
+        "Hamburg-Langenfelde",
+        "Hamburg Mittl.Lanw.",
+        "Hamburg-Nettelnburg",
+        "Hamburg-Ohlsdorf",
+        "Hamburg-Othmarschen",
+        "Hamburg-Ottensen",
+        "Hamburg-Poppenb.",
+        "Hamburg-Rahlstedt",
+        "Hamburg Reeperbahn",
+        "Hamburg-Rissen",
+        "Hamburg-Rothenb.Ort",
+        "Hamburg Rübenkamp",
+        "Hamburg Stadthausbr.",
+        "Hamburg-Stellingen",
+        "Hamburg-Sternschanze",
+        "Hamburg-Sülldorf",
+        "Hamburg-Tiefstack",
+        "Hamburg-Tonndorf",
+        "Hamburg Wandsb.Chaus",
+        "Hamburg-Wellingsb.",
+        "Krupunder",
+        "Pinneberg",
+        "Prisdorf",
+        "Reinbek",
+        "Thesdorf",
+        "Wedel(Holst)"
+      ],
+      "station": "HH"
+    },
+    "Hamburg-Harburg": {
+      "pricingPoint": "Hamburg-Harburg",
+      "pricingIbnr": 147,
+      "members": [
+        "Ashausen",
+        "Hamburg-Fischbek",
+        "Hamburg-Harburg",
+        "Hamburg-Harburg Rath",
+        "Hamburg-Heimfeld",
+        "Hamburg-Neugraben",
+        "Hamburg Neuwiedenth.",
+        "Hamburg-Veddel",
+        "Hamburg-Wilhelmsburg",
+        "Hittfeld",
+        "Klecken",
+        "Maschen",
+        "Meckelfeld",
+        "Neu Wulmstorf",
+        "Stelle"
+      ],
+      "station": "HAR"
+    },
+    "Hameln": {
+      "pricingPoint": "Hameln",
+      "pricingIbnr": 148,
+      "members": [
+        "Hameln"
+      ],
+      "station": "HM"
+    },
+    "Hamm(Westf)": {
+      "pricingPoint": "Hamm(Westf)Hbf",
+      "pricingIbnr": 149,
+      "members": [
+        "Hamm(Westf)Hbf",
+        "Hamm-Bockum-Hövel",
+        "Hamm-Heessen"
+      ],
+      "station": "HAM"
+    },
+    "Hanau": {
+      "pricingPoint": "Hanau Hbf",
+      "pricingIbnr": 150,
+      "members": [
+        "Großauheim(Kr Hu)",
+        "Hanau Hbf",
+        "Hanau Klein-Auheim",
+        "Hanau Nord",
+        "Hanau West",
+        "Hanau-Wilhelmsbad",
+        "Steinheim(Main)",
+        "Wolfgang(Kr Hanau)"
+      ],
+      "station": "HU"
+    },
+    "Hannover": {
+      "pricingPoint": "Hannover Hbf",
+      "pricingIbnr": 152,
+      "members": [
+        "Hannover Ander.Misb.",
+        "Hannover Bismarckstr",
+        "Hannover-Bornum",
+        "Hannover Hbf",
+        "Hannover-Kleefeld",
+        "Hannover-Ledeburg",
+        "Hannover-Leinhausen",
+        "Hannover-Linden/Fi.",
+        "Hannover-Nordstadt",
+        "Hannover-Vinnhorst",
+        "Hannover Wiech-Allee"
+      ],
+      "station": "H"
+    },
+    "Heidelberg": {
+      "pricingPoint": "Heidelberg Hbf",
+      "pricingIbnr": 156,
+      "members": [
+        "Heidelb.K/Rohrbach",
+        "Heidelb.Orthopädie",
+        "Heidelb.P/Wieblingen",
+        "Heidelb.Sch/Z.hausen",
+        "Heidelb.-W/S.stadt",
+        "Heidelberg-Altstadt",
+        "Heidelberg Hbf"
+      ],
+      "station": "HD"
+    },
+    "Heilbronn": {
+      "pricingPoint": "Heilbronn Hbf",
+      "pricingIbnr": 157,
+      "members": [
+        "Böckingen Sonnenbr.",
+        "Böckingen West",
+        "Heilbr.Finanz/Pfühl",
+        "Heilbr.Harmon/Fried",
+        "Heilbr.Indpl/H-R-Str",
+        "Heilbr.NeckarT/Rath",
+        "Heilbr.Thr/Techschul",
+        "Heilbr-Böckingen BZ",
+        "Heilbronn Hbf",
+        "Heilbronn Kaufland",
+        "Heilbronn Pfühlpark",
+        "Heilbronn Rathaus",
+        "Heilbronn Sülmertor",
+        "Heilbronn Trappensee",
+        "HN Hans-Rießer-Str.",
+        "HN Harmonie",
+        "HN Harmonie/Hafenm.",
+        "HN Harmonie/Kunsth.",
+        "HN Techn. Schulz."
+      ],
+      "station": "HN"
+    },
+    "Herford": {
+      "pricingPoint": "Herford",
+      "pricingIbnr": 162,
+      "members": [
+        "Herford"
+      ],
+      "station": "HF"
+    },
+    "Herne": {
+      "pricingPoint": "Herne",
+      "pricingIbnr": 164,
+      "members": [
+        "Herne",
+        "Herne-Börnig"
+      ],
+      "station": "HER"
+    },
+    "Hildesheim": {
+      "pricingPoint": "Hildesheim Hbf",
+      "pricingIbnr": 169,
+      "members": [
+        "Hildesheim Hbf",
+        "Hildesheim Ost"
+      ],
+      "station": "HI"
+    },
+    "Ingolstadt": {
+      "pricingPoint": "Ingolstadt Hbf",
+      "pricingIbnr": 183,
+      "members": [
+        "Ingolstadt Audi",
+        "Ingolstadt Hbf",
+        "Ingolstadt Nord"
+      ],
+      "station": "IN"
+    },
+    "Iserlohn": {
+      "pricingPoint": "Iserlohn",
+      "pricingIbnr": 186,
+      "members": [
+        "Hennen",
+        "Iserlohn",
+        "Iserlohnerheide",
+        "Iserlohn-Letmathe",
+        "Kalthof(Kr Iserlohn)",
+        "Letmathe Dechenh."
+      ],
+      "station": "IS"
+    },
+    "Jena": {
+      "pricingPoint": "Jena Saalbf",
+      "pricingIbnr": 11058,
+      "members": [
+        "Jena-Göschwitz",
+        "Jena Paradies",
+        "Jena Saalbf",
+        "Jena West",
+        "Jena-Zwätzen",
+        "Neue Schenke"
+      ],
+      "station": "JS"
+    },
+    "Kaiserslautern": {
+      "pricingPoint": "Kaiserslautern Hbf",
+      "pricingIbnr": 189,
+      "members": [
+        "Einsiedlerhof",
+        "Galgenschanze",
+        "Kaiserslautern Hbf",
+        "Kaiserslautern Pfaff",
+        "Kaiserslautern West",
+        "Kennelgarten",
+        "Vogelweh"
+      ],
+      "station": "KL"
+    },
+    "Karlsruhe": {
+      "pricingPoint": "Karlsruhe Hbf",
+      "pricingIbnr": 191,
+      "members": [
+        "Grötz. Krappm.weg",
+        "Grötz. Oberausstr.",
+        "Grötzingen",
+        "Hagsfeld Süd",
+        "KA Arbeitsagentur",
+        "KA Augartenstr.",
+        "KA August-Bebel-Str.",
+        "KA Barbarossaplatz",
+        "KA Duale Hochschule",
+        "KA Durl. Schlosspl.",
+        "KA Durlacher Tor",
+        "KA Durlach Turmberg",
+        "KA Ebertstraße",
+        "KA Eggensteiner Str.",
+        "KA Essenweinstr.",
+        "KA Ettlinger Tor",
+        "KA Europahalle",
+        "KA Europaplatz",
+        "KA Friedrichschule",
+        "KA Geroldsäcker",
+        "KA Gottesauer Platz",
+        "KA Händelstraße",
+        "KA Hauptfriedhof",
+        "KA Haus Bethlehem",
+        "KA Herweghstraße",
+        "KA Hirtenweg",
+        "KA Hübschstraße",
+        "KA Jenaer Straße",
+        "KA Karlstor/BGH",
+        "KA Karl-Weysser-Str.",
+        "KA Knielinger Allee",
+        "KA Konzerthaus",
+        "KA Kronenplatz",
+        "KA Kühler Krug",
+        "KA Kunstakademie/HS",
+        "KA Kurt-Schum.-Str.",
+        "KA Landesbauspar.",
+        "KA Lessingstr.",
+        "KA Lilienthalstraße",
+        "KA Marktpl. Kais. U",
+        "KA Marktpl. Pyr. U",
+        "KA Mühlburger Feld",
+        "KA Mühlburger Tor",
+        "KA Mühlburg West",
+        "KA Neureuth Heide",
+        "KA Otto-Sachs-Str.",
+        "KA Philipp-Reis-Str.",
+        "KA Philippstraße",
+        "KA Reitschulschlag",
+        "KA Rheinbergstraße",
+        "Karlsruhe Albtalbhf.",
+        "Karlsruhe Auer Str.",
+        "Karlsruhe-Durlach",
+        "Karlsruhe Entenfang",
+        "Karlsruhe-Hagsfeld",
+        "Karlsruhe Hbf",
+        "Karlsruhe Heidehof",
+        "Karlsruhe Hubstraße",
+        "Karlsruhe-Knielingen",
+        "Karlsruhe Kolpingpl.",
+        "Karlsruhe Kongressz.",
+        "Karlsruhe Lameyplatz",
+        "Karlsruhe Mathystr.",
+        "Karlsruhe Moltkestr.",
+        "Karlsruhe-Mühlburg",
+        "Karlsruhe Ostendstr.",
+        "Karlsruhe Poststr.",
+        "Karlsruhe Rheinhafen",
+        "Karlsruhe Siemens",
+        "Karlsruhe Synagoge",
+        "Karlsruhe Tivoli",
+        "Karlsruhe Tullastr.",
+        "Karlsruhe Weinweg",
+        "Karlsruhe Welfenstr.",
+        "Karlsruhe Werderstr.",
+        "Karlsruhe West",
+        "Karlsruhe Yorckstr.",
+        "Karlsruhe ZKM",
+        "KA Rüppurrer Tor",
+        "KA Schillerstraße",
+        "KA Schloß Gottesaue",
+        "KA Schloss Rüppurr",
+        "KA Sinsheimer Str.",
+        "KA Sophienstraße",
+        "KA Starckstraße",
+        "KA Untermühlstr.",
+        "KA Weinbrennerplatz",
+        "KA Wolfartsw. Str.",
+        "Maxau",
+        "Neur. Welschn. Str.",
+        "Neureut A.-Ehrm.-Bad",
+        "Neureut Bärenweg",
+        "Neureut Kirchfeld",
+        "Rüppurr Battstraße",
+        "Rüppurr Ostendorfp.",
+        "Rüppurr Tuplenstr."
+      ],
+      "station": "KA"
+    },
+    "Kassel": {
+      "pricingPoint": "Kassel-Wilhelmshöhe",
+      "pricingIbnr": 3200,
+      "members": [
+        "Kassel-Harleshausen",
+        "Kassel Hbf",
+        "Kassel-Jungfernkopf",
+        "Kassel-Oberzwehren",
+        "Kassel-Wilhelmshöhe"
+      ],
+      "station": "KS"
+    },
+    "Kiel": {
+      "pricingPoint": "Kiel Hbf",
+      "pricingIbnr": 199,
+      "members": [
+        "Kiel-Ellerbek",
+        "Kiel-Elmschenhagen",
+        "Kiel-Hassee CITTI-P.",
+        "Kiel Hbf",
+        "Kiel-Oppendorf",
+        "Kiel-Russee",
+        "Kiel Schulen Langsee",
+        "Kronshagen",
+        "Melsdorf",
+        "Raisdorf",
+        "Suchsdorf"
+      ],
+      "station": "KI"
+    },
+    "Koblenz": {
+      "pricingPoint": "Koblenz Hbf",
+      "pricingIbnr": 206,
+      "members": [
+        "Koblenz-Ehrenbreit.",
+        "Koblenz-Güls",
+        "Koblenz Hbf",
+        "Koblenz-Lützel",
+        "Koblenz-Moselweiß",
+        "Koblenz Stadtmitte"
+      ],
+      "station": "KO"
+    },
+    "Köln": {
+      "pricingPoint": "Köln Hbf",
+      "pricingIbnr": 207,
+      "members": [
+        "Köln/Bonn Flughafen",
+        "Köln Airport-Busin.",
+        "Köln-Blumenberg",
+        "Köln-Buchforst",
+        "Köln-Chorweiler",
+        "Köln-Chorweiler N",
+        "Köln-Dellbrück",
+        "Köln-Ehrenfeld",
+        "Köln Frankfurter St",
+        "Köln Geldernstr/P.",
+        "Köln Hansaring",
+        "Köln Hbf",
+        "Köln-Holweide",
+        "Köln-Longerich",
+        "Köln Messe/Deutz",
+        "Köln-Mülheim",
+        "Köln-Müngersdorf T",
+        "Köln-Nippes",
+        "Köln-Stammheim",
+        "Köln Steinstraße",
+        "Köln Süd",
+        "Köln Trimbornstr",
+        "Köln Volkhov.Weg",
+        "Köln-Weiden West",
+        "Köln West",
+        "Köln-Worringen",
+        "Lövenich",
+        "Porz(Rhein)",
+        "Porz-Wahn"
+      ],
+      "station": "K"
+    },
+    "Konstanz": {
+      "pricingPoint": "Konstanz",
+      "pricingIbnr": 3400,
+      "members": [
+        "Konstanz",
+        "Konstanz-Fürstenb.",
+        "Konstanz-Petersh.",
+        "Konstanz-Wollmat"
+      ],
+      "station": null
+    },
+    "Krefeld": {
+      "pricingPoint": "Krefeld Hbf",
+      "pricingIbnr": 211,
+      "members": [
+        "Forsthaus",
+        "Krefeld Hbf",
+        "Krefeld-Hoh.Chempark",
+        "Krefeld-Linn",
+        "Krefeld-Oppum",
+        "Krefeld-Uerdingen"
+      ],
+      "station": "KR"
+    },
+    "Landshut": {
+      "pricingPoint": "Landshut(Bay)Hbf",
+      "pricingIbnr": 217,
+      "members": [
+        "Landshut(Bay)Hbf",
+        "Landshut(Bay)Süd"
+      ],
+      "station": "LA"
+    },
+    "Leipzig": {
+      "pricingPoint": "Leipzig Hbf",
+      "pricingIbnr": 10205,
+      "members": [
+        "Leipzig Allee-Center",
+        "Leipzig Ang-Crottdf",
+        "Leipzig Bayer Bf",
+        "Leipzig-Connewitz",
+        "Leipzig Coppiplatz",
+        "Leipzig-Engelsdorf",
+        "Leipzig Essener Str.",
+        "Leipzig-Gohlis",
+        "Leipzig Grünauer A",
+        "Leipzig Hbf",
+        "Leipzig-Heiterblick",
+        "Leipzig-Holzhausen",
+        "Leipzig Karlsr Str",
+        "Leipzig-Knauthain",
+        "Leipzig-Leutzsch",
+        "Leipzig-Liebertwolkw",
+        "Leipzig-Lindenau",
+        "Leipzig-Lützschena",
+        "Leipzig Markt",
+        "Leipzig MDR",
+        "Leipzig Messe",
+        "Leipzig Milt. Allee",
+        "Leipzig-Miltitz",
+        "Leipzig Mockauer Str",
+        "Leipzig-Möckern",
+        "Leipzig-Mölkau",
+        "Leipzig Nord",
+        "Leipzig Olbrichtstr.",
+        "Leipzig-Paunsdorf",
+        "Leipzig-Plagwitz",
+        "Leipzig-Rückmarsdf.",
+        "Leipzig-Sellerhausen",
+        "Leipzig Slevogtstr.",
+        "Leipzig-Stötteritz",
+        "Leipzig-Thekla",
+        "Leipzig Völkersch.",
+        "Leipzig-Wahren",
+        "Leipzig Werkstätten",
+        "Leipzig W-Leuschn-Pl",
+        "Markkleeberg Nord"
+      ],
+      "station": "L"
+    },
+    "Leverkusen": {
+      "pricingPoint": "Leverkusen Mitte",
+      "pricingIbnr": 6713,
+      "members": [
+        "Leverkusen Chempark",
+        "Leverkusen-Küpper.",
+        "Leverkusen Mitte",
+        "Leverkusen-Rheindorf"
+      ],
+      "station": "LEVM"
+    },
+    "Lippstadt": {
+      "pricingPoint": "Lippstadt",
+      "pricingIbnr": 571,
+      "members": [
+        "Dedinghausen",
+        "Lippstadt"
+      ],
+      "station": "LIPP"
+    },
+    "Lörrach": {
+      "pricingPoint": "Lörrach Hbf",
+      "pricingIbnr": 3729,
+      "members": [
+        "Lörrach-Bromb./Hau",
+        "Lörrach Dammstraße",
+        "Lörrach-Haagen/Mess",
+        "Lörrach Hbf",
+        "Lörrach Museum/Burg",
+        "Lörrach Schw.waldst",
+        "Lörrach-Stetten",
+        "Riehen",
+        "Riehen Niederholz"
+      ],
+      "station": null
+    },
+    "Lübeck": {
+      "pricingPoint": "Lübeck Hbf",
+      "pricingIbnr": 237,
+      "members": [
+        "Lübeck Hbf",
+        "Lübeck Hochschulsta",
+        "Lübeck St Jürgen"
+      ],
+      "station": "HL"
+    },
+    "Ludwigsburg": {
+      "pricingPoint": "Ludwigsburg",
+      "pricingIbnr": 235,
+      "members": [
+        "Asperg",
+        "Favoritepark",
+        "Kornwestheim Pbf",
+        "Ludwigsburg"
+      ],
+      "station": "LB"
+    },
+    "Ludwigshfn(Rh)": {
+      "pricingPoint": "Ludwigshafen(Rh)Hbf",
+      "pricingIbnr": 236,
+      "members": [
+        "Ludwigshafen(Rh)Hbf",
+        "Ludwigshafen BASF S",
+        "Ludwigshafen Mitte",
+        "Ludwigshafen-Mundenh",
+        "Ludwigshafen-Oggersh",
+        "Ludwigshafen-Rheing.",
+        "Oggersheim RNV",
+        "Pfalzbau",
+        "Ruchheim"
+      ],
+      "station": "LU"
+    },
+    "Lüneburg": {
+      "pricingPoint": "Lüneburg",
+      "pricingIbnr": 238,
+      "members": [
+        "Bardowick",
+        "Lüneburg"
+      ],
+      "station": "LG"
+    },
+    "Magdeburg": {
+      "pricingPoint": "Magdeburg Hbf",
+      "pricingIbnr": 10224,
+      "members": [
+        "Barleber See",
+        "Beyendorf",
+        "Magdeburg-Buckau",
+        "Magdeburg-Eichenw",
+        "Magdeburg Hasselpl",
+        "Magdeburg Hbf",
+        "Magdeburg Herrenkrug",
+        "Magdeburg-Neustadt",
+        "Magdeburg-Rothensee",
+        "Magdeburg-Salbke",
+        "Magdeburg SKET Ipark",
+        "Magdeburg-Sudenburg",
+        "Magdeburg Südost"
+      ],
+      "station": "MD"
+    },
+    "Mainz": {
+      "pricingPoint": "Mainz Hbf",
+      "pricingIbnr": 240,
+      "members": [
+        "Mainz-Gonsenheim",
+        "Mainz Hbf",
+        "Mainz-Laubenheim",
+        "Mainz-Marienborn",
+        "Mainz-Mombach",
+        "Mainz Nord",
+        "Mainz Röm.Theater",
+        "Mainz Waggonfabrik"
+      ],
+      "station": "MZ"
+    },
+    "Mannheim": {
+      "pricingPoint": "Mannheim Hbf",
+      "pricingIbnr": 244,
+      "members": [
+        "Mannheim ARENA/Maim.",
+        "Mannheim-Friedrich.S",
+        "Mannheim Hand./Jung.",
+        "Mannheim Hbf",
+        "Mannheim-Käfertal",
+        "Mannheim-Luzenberg",
+        "Mannheim-Neckarau",
+        "Mannheim-Neckarstadt",
+        "Mannheim-Rheinau",
+        "Mannheim-Seckenheim",
+        "Mannheim-Waldhof",
+        "Neu-Edingen/Fried."
+      ],
+      "station": "MA"
+    },
+    "Marburg(Lahn)": {
+      "pricingPoint": "Marburg(Lahn)",
+      "pricingIbnr": 337,
+      "members": [
+        "Marburg(Lahn)",
+        "Marburg Süd",
+        "Niederweimar"
+      ],
+      "station": "MR"
+    },
+    "Minden(Westf)": {
+      "pricingPoint": "Minden(Westf)",
+      "pricingIbnr": 252,
+      "members": [
+        "Minden(Westf)"
+      ],
+      "station": "MI"
+    },
+    "Moers": {
+      "pricingPoint": "Moers",
+      "pricingIbnr": 644,
+      "members": [
+        "Moers"
+      ],
+      "station": null
+    },
+    "Mönchengladb.": {
+      "pricingPoint": "Mönchengladbach Hbf",
+      "pricingIbnr": 253,
+      "members": [
+        "Herrath",
+        "Mönchengladbach-Gen",
+        "Mönchengladbach Hbf",
+        "Mönchengladbach-Lü",
+        "Mönchengladbach-Rhd",
+        "Rheydt Hbf",
+        "Rheydt-Odenkirchen",
+        "Wickrath"
+      ],
+      "station": "MG"
+    },
+    "Mülheim(Ruhr)": {
+      "pricingPoint": "Mülheim(Ruhr)Hbf",
+      "pricingIbnr": 259,
+      "members": [
+        "Mülheim(Ruhr)Hbf",
+        "Mülheim(Ruhr)Styr.",
+        "Mülheim(Ruhr)West"
+      ],
+      "station": "MH"
+    },
+    "München": {
+      "pricingPoint": "München Hbf",
+      "pricingIbnr": 261,
+      "members": [
+        "Deisenhofen",
+        "Fasanenpark",
+        "Feldkirchen(b M)",
+        "Furth(b Deisenhofen)",
+        "Gräfelfing",
+        "Gronsdorf",
+        "Großhesselohe Isart",
+        "Haar",
+        "Harthaus",
+        "Höllriegelskreuth",
+        "Lochham",
+        "München-Allach",
+        "München-Aubing",
+        "München-Berg a Laim",
+        "München-Daglfing",
+        "München Donnersb.",
+        "München-Englschalk.",
+        "München-Fasanerie",
+        "München-Fasangarten",
+        "München-Feldmoching",
+        "München-Freiham",
+        "München-Giesing",
+        "München Hackerbr.",
+        "München Harras",
+        "München Hbf",
+        "München Heimeranpl.",
+        "München Hirschgart.",
+        "München Isartor",
+        "München-Johannesk.",
+        "München-Karlsfeld",
+        "München Karlsplatz",
+        "München-Laim",
+        "München-Langwied",
+        "München Leienfels.",
+        "München Leuchtenb.",
+        "München-Lochhausen",
+        "München Marienplatz",
+        "München-Mittersend.",
+        "München-Moosach",
+        "München-Neuaubing",
+        "München-Neuperl.S",
+        "München-Obermenzing",
+        "München Ost",
+        "München-Pasing",
+        "München-Perlach",
+        "München-Riem",
+        "München Rosenh.Pl.",
+        "München Siemensw.",
+        "München-Solln",
+        "München St Martin.",
+        "München-Trudering",
+        "München-Untermenzin",
+        "München-Westkreuz",
+        "Neubiberg",
+        "Ottobrunn",
+        "Planegg",
+        "Pullach",
+        "Stockdorf",
+        "Taufkirchen",
+        "Unterföhring",
+        "Unterhaching"
+      ],
+      "station": "M"
+    },
+    "Münster(Westf)": {
+      "pricingPoint": "Münster(Westf)Hbf",
+      "pricingIbnr": 263,
+      "members": [
+        "Münster(W)Zentrum N",
+        "Münster(Westf)Hbf",
+        "Münster-Albachten",
+        "Münster-Amelsbüren",
+        "Münster-Häger",
+        "Münster-Hiltrup",
+        "Münster-Mecklenbeck",
+        "Münster-Roxel",
+        "Münster-Sprakel"
+      ],
+      "station": "MS"
+    },
+    "Neumünster": {
+      "pricingPoint": "Neumünster",
+      "pricingIbnr": 271,
+      "members": [
+        "Neumünster"
+      ],
+      "station": "NMS"
+    },
+    "Neuss": {
+      "pricingPoint": "Neuss Hbf",
+      "pricingIbnr": 274,
+      "members": [
+        "Büttgen",
+        "Holzheim(b Neuss)",
+        "Kaarster Bahnhof",
+        "Kaarster See",
+        "Kaarst IKEA",
+        "Kaarst Mitte/Holzb.",
+        "Neuss Allerheiligen",
+        "Neuss Am Kaiser",
+        "Neuss Hbf",
+        "Neuss Rheinpark Cent",
+        "Neuss Süd",
+        "Norf"
+      ],
+      "station": "NE"
+    },
+    "Neustadt(Wstr)": {
+      "pricingPoint": "Neustadt(Weinstr)Hbf",
+      "pricingIbnr": 275,
+      "members": [
+        "Neustadt(Weinstr)Hbf",
+        "Neustadt(Wstr) Süd",
+        "Neustadt-Böbig"
+      ],
+      "station": "NW"
+    },
+    "Nürnberg": {
+      "pricingPoint": "Nürnberg Hbf",
+      "pricingIbnr": 284,
+      "members": [
+        "Fischbach(Nürnberg)",
+        "Katzwang",
+        "Nürnberg-Dürrenhof",
+        "Nürnberg-Dutzendt.",
+        "Nürnberg-Eibach",
+        "Nürnberg-Erlensteg.",
+        "Nürnberg Frankensta",
+        "Nürnberg-Gleißh.",
+        "Nürnberg Hbf",
+        "Nürnberg-Laufamholz",
+        "Nürnberg-Mögeldorf",
+        "Nürnberg Nordost",
+        "Nürnberg Ost",
+        "Nürnberg Ostring",
+        "Nürnberg-Rehhof",
+        "Nürnberg-Reichelsd.",
+        "Nürnberg Rothenb.",
+        "Nürnberg-Sandreuth",
+        "Nürnberg-Schweinau",
+        "Nürnberg-Stein",
+        "Nürnberg-Steinbühl",
+        "Reichelsdorfer Kell."
+      ],
+      "station": "N"
+    },
+    "Oberhausen": {
+      "pricingPoint": "Oberhausen Hbf",
+      "pricingIbnr": 286,
+      "members": [
+        "Oberhausen Hbf",
+        "Oberhausen-Holten",
+        "Oberhausen-Osterf.S",
+        "Oberhausen-Sterkrade"
+      ],
+      "station": "OB"
+    },
+    "Offenbach(Main)": {
+      "pricingPoint": "Offenbach(Main)Hbf",
+      "pricingIbnr": 349,
+      "members": [
+        "Offenbach(M)Kaiserl",
+        "Offenbach(M)Ledermu",
+        "Offenbach(M)Marktpl",
+        "Offenbach(Main)Hbf",
+        "Offenbach(Main)Ost",
+        "Offenbach-Bieber",
+        "Offenbach-Waldhof"
+      ],
+      "station": "OF"
+    },
+    "Offenburg": {
+      "pricingPoint": "Offenburg",
+      "pricingIbnr": 290,
+      "members": [
+        "Offenburg",
+        "Offenburg Krs.Schulz"
+      ],
+      "station": "OG"
+    },
+    "Oldenburg(Oldb)": {
+      "pricingPoint": "Oldenburg(Oldb)Hbf",
+      "pricingIbnr": 291,
+      "members": [
+        "Oldenburg(Oldb)Hbf"
+      ],
+      "station": "OL"
+    },
+    "Opladen": {
+      "pricingPoint": "Opladen",
+      "pricingIbnr": 853,
+      "members": [
+        "Leverkusen-Manfort",
+        "Opladen"
+      ],
+      "station": null
+    },
+    "Osnabrück": {
+      "pricingPoint": "Osnabrück Hbf",
+      "pricingIbnr": 294,
+      "members": [
+        "Osnabrück Altstadt",
+        "Osnabrück Hbf"
+      ],
+      "station": "OS"
+    },
+    "Paderborn": {
+      "pricingPoint": "Paderborn Hbf",
+      "pricingIbnr": 297,
+      "members": [
+        "Paderborn Hbf",
+        "Paderborn Kassel.Tor",
+        "Paderborn Nord"
+      ],
+      "station": "PB"
+    },
+    "Passau": {
+      "pricingPoint": "Passau Hbf",
+      "pricingIbnr": 298,
+      "members": [
+        "Passau Hbf"
+      ],
+      "station": "PA"
+    },
+    "Pforzheim": {
+      "pricingPoint": "Pforzheim Hbf",
+      "pricingIbnr": 299,
+      "members": [
+        "Brötz. Wohnlichstr.",
+        "Brötzingen Mitte",
+        "Brötzingen Sandweg",
+        "Eutingen(Baden)",
+        "Pforzheim Hbf",
+        "Pforzheim Maihälden",
+        "Pforzheim-Weißenst."
+      ],
+      "station": "PF"
+    },
+    "Potsdam": {
+      "pricingPoint": "Potsdam Hbf",
+      "pricingIbnr": 12666,
+      "members": [
+        "Potsdam-Babelsberg",
+        "Potsdam Charlottenh",
+        "Potsdam Griebnitzsee",
+        "Potsdam Hbf",
+        "Potsdam Park Sanss.",
+        "Potsdam Pirschheide"
+      ],
+      "station": "P"
+    },
+    "Ravensburg": {
+      "pricingPoint": "Ravensburg",
+      "pricingIbnr": 4965,
+      "members": [
+        "Niederbiegen",
+        "Oberzell",
+        "Ravensburg",
+        "Weingarten Berg",
+        "Weißenau"
+      ],
+      "station": null
+    },
+    "Recklinghausen": {
+      "pricingPoint": "Recklinghausen Hbf",
+      "pricingIbnr": 307,
+      "members": [
+        "Herten(Westf)",
+        "Herten(Westf)-Weste.",
+        "Recklinghausen Hbf",
+        "Recklinghausen Süd"
+      ],
+      "station": "RE"
+    },
+    "Regensburg": {
+      "pricingPoint": "Regensburg Hbf",
+      "pricingIbnr": 309,
+      "members": [
+        "Obertraubling",
+        "Regensburg-Burgwein.",
+        "Regensburg Hbf",
+        "Regensburg-Prüfen.",
+        "Sinzing"
+      ],
+      "station": "R"
+    },
+    "Remscheid": {
+      "pricingPoint": "Remscheid Hbf",
+      "pricingIbnr": 5033,
+      "members": [
+        "Remscheid-Güldenw.",
+        "Remscheid Hbf",
+        "Remscheid-Lennep",
+        "Remscheid-Lüttringh"
+      ],
+      "station": "RS"
+    },
+    "Reutlingen": {
+      "pricingPoint": "Reutlingen Hbf",
+      "pricingIbnr": 314,
+      "members": [
+        "Reutlingen-Betzingen",
+        "Reutlingen Hbf",
+        "Reutlingen-Sondelf.",
+        "Reutlingen West"
+      ],
+      "station": "RT"
+    },
+    "Rheine": {
+      "pricingPoint": "Rheine",
+      "pricingIbnr": 316,
+      "members": [
+        "Rheine",
+        "Rheine-Mesum"
+      ],
+      "station": "RHEI"
+    },
+    "Rostock": {
+      "pricingPoint": "Rostock Hbf",
+      "pricingIbnr": 10304,
+      "members": [
+        "Rostock-Bramow",
+        "Rostock-Evershagen",
+        "Rostock Hbf",
+        "Rostock Holbeinplatz",
+        "Rostock-Kassebohm",
+        "Rostock-Lichtenhagen",
+        "Rostock-Lütten Kl.",
+        "Rostock-Marienehe",
+        "Rostock Parkstraße",
+        "Rostock Thierf.Str.",
+        "Warnemünde",
+        "Warnemünde Werft"
+      ],
+      "station": "HRO"
+    },
+    "Saarbrücken": {
+      "pricingPoint": "Saarbrücken Hbf",
+      "pricingIbnr": 323,
+      "members": [
+        "Burbach Mitte",
+        "Dudweiler",
+        "Jägersfreude",
+        "Saarbrücken-Burbach",
+        "Saarbrücken Hbf",
+        "Saarbrücken Ost",
+        "Schafbrücke",
+        "Scheidt(Saar)"
+      ],
+      "station": "SB"
+    },
+    "Salzg.-Lebenst.": {
+      "pricingPoint": "Salzgitter-Lebenstdt",
+      "pricingIbnr": 5270,
+      "members": [
+        "Salzgitter-Immendorf",
+        "Salzgitter-Lebenstdt",
+        "Salzgitter-Thiede",
+        "Salzgitter-Watenst."
+      ],
+      "station": null
+    },
+    "Salzg.-Ringelh.": {
+      "pricingPoint": "Salzgitter-Ringelh.",
+      "pricingIbnr": 325,
+      "members": [
+        "Salzgitter-Bad",
+        "Salzgitter-Ringelh."
+      ],
+      "station": "SZRI"
+    },
+    "Schwäbisch Gmünd": {
+      "pricingPoint": "Schwäbisch Gmünd",
+      "pricingIbnr": 329,
+      "members": [
+        "Schwäbisch Gmünd"
+      ],
+      "station": "SGM"
+    },
+    "Schwerin": {
+      "pricingPoint": "Schwerin Hbf",
+      "pricingIbnr": 10324,
+      "members": [
+        "Schwerin-Görries",
+        "Schwerin Hbf",
+        "Schwerin Mitte",
+        "Schwerin Süd"
+      ],
+      "station": "SN"
+    },
+    "Siegen": {
+      "pricingPoint": "Siegen Hbf",
+      "pricingIbnr": 46,
+      "members": [
+        "Eiserfeld(Sieg)",
+        "Niederschelden",
+        "Niederschelden Nord",
+        "Siegen-Geisweid",
+        "Siegen Hbf",
+        "Siegen-Weidenau"
+      ],
+      "station": "SI"
+    },
+    "Solingen": {
+      "pricingPoint": "Solingen Hbf",
+      "pricingIbnr": 87,
+      "members": [
+        "Solingen Grünewald",
+        "Solingen Hbf",
+        "Solingen Mitte",
+        "Solingen-Schaberg",
+        "Solingen Vogelpark"
+      ],
+      "station": "SG"
+    },
+    "Speyer": {
+      "pricingPoint": "Speyer Hbf",
+      "pricingIbnr": 5628,
+      "members": [
+        "Speyer Hbf",
+        "Speyer Nord-West"
+      ],
+      "station": null
+    },
+    "Stuttgart": {
+      "pricingPoint": "Stuttgart Hbf",
+      "pricingIbnr": 96,
+      "members": [
+        "Fellbach",
+        "Korntal",
+        "Neuwirtshaus(Por.pl)",
+        "Stuttgart-Bad Cannst",
+        "Stuttgart Ebitzweg",
+        "Stuttgart-Feuerbach",
+        "Stuttgart Feuersee",
+        "Stuttgart Hbf",
+        "Stuttgart-Münster",
+        "Stuttgart Neckarpark",
+        "Stuttgart Nordbahnh.",
+        "Stuttgart Nürn.Str.",
+        "Stuttgart-Obertürkh",
+        "Stuttgart-Österfeld",
+        "Stuttgart-Rohr",
+        "Stuttgart Schwabstr.",
+        "Stuttgart-Sommerrain",
+        "Stuttgart Stadtmitte",
+        "Stuttgart Uni",
+        "Stuttgart-Untertürk",
+        "Stuttgart-Vaihingen",
+        "Stuttgart-Zazenh.",
+        "Stuttgart-Zuffenh.",
+        "Weilimdorf"
+      ],
+      "station": "S"
+    },
+    "Trier": {
+      "pricingPoint": "Trier Hbf",
+      "pricingIbnr": 134,
+      "members": [
+        "Ehrang Ort",
+        "Pfalzel",
+        "Quint",
+        "Trier Hafenstraße",
+        "Trier Hbf",
+        "Trier-Pallien",
+        "Trier Süd",
+        "Trier West"
+      ],
+      "station": "TR"
+    },
+    "Tübingen": {
+      "pricingPoint": "Tübingen Hbf",
+      "pricingIbnr": 141,
+      "members": [
+        "Tübingen-Derending.",
+        "Tübingen Hbf",
+        "Tübingen West",
+        "Unterjesingen Mitte",
+        "Unterjesingen Sand."
+      ],
+      "station": "TUE"
+    },
+    "Ulm": {
+      "pricingPoint": "Ulm Hbf",
+      "pricingIbnr": 170,
+      "members": [
+        "Finningerstraße",
+        "Gerlenhofen",
+        "Neu-Ulm",
+        "Ulm-Donautal",
+        "Ulm Hbf",
+        "Ulm Ost",
+        "Ulm-Söflingen"
+      ],
+      "station": "UL"
+    },
+    "Wanne-Eickel": {
+      "pricingPoint": "He.-Wanne-Eickel Hbf",
+      "pricingIbnr": 192,
+      "members": [
+        "He.-Wanne-Eickel Hbf"
+      ],
+      "station": "WAN"
+    },
+    "Weimar": {
+      "pricingPoint": "Weimar",
+      "pricingIbnr": 10366,
+      "members": [
+        "Holzdorf(b Weimar)",
+        "Legefeld",
+        "Nohra(Weimar)",
+        "Obergrunstedt",
+        "Oberweimar",
+        "Weimar",
+        "Weimar Berkaer Bf",
+        "Weimar West"
+      ],
+      "station": "WE"
+    },
+    "Wiesbaden": {
+      "pricingPoint": "Wiesbaden Hbf",
+      "pricingIbnr": 250,
+      "members": [
+        "Auringen-Medenbach",
+        "Hochheim(Main)",
+        "Mainz-Kastel",
+        "Wiesbaden-Biebrich",
+        "Wiesbaden-Erbenheim",
+        "Wiesbaden Hbf",
+        "Wiesbaden-Igstadt",
+        "Wiesbaden Ost",
+        "Wiesbaden-Schierst."
+      ],
+      "station": "WI"
+    },
+    "Wilhelmshaven": {
+      "pricingPoint": "Wilhelmshaven",
+      "pricingIbnr": 6445,
+      "members": [
+        "Wilhelmshaven"
+      ],
+      "station": null
+    },
+    "Witten Hbf": {
+      "pricingPoint": "Witten Hbf",
+      "pricingIbnr": 251,
+      "members": [
+        "Witten-Annen Nord",
+        "Witten Hbf"
+      ],
+      "station": "WIT"
+    },
+    "Wolfsburg": {
+      "pricingPoint": "Wolfsburg Hbf",
+      "pricingIbnr": 6552,
+      "members": [
+        "Fallersleben",
+        "Wolfsburg Hbf"
+      ],
+      "station": "WOB"
+    },
+    "Worms": {
+      "pricingPoint": "Worms Hbf",
+      "pricingIbnr": 257,
+      "members": [
+        "Worms Hbf",
+        "Worms-Pfeddersheim"
+      ],
+      "station": "WO"
+    },
+    "Wuppertal": {
+      "pricingPoint": "Wuppertal Hbf",
+      "pricingIbnr": 266,
+      "members": [
+        "Wuppertal-Barmen",
+        "Wuppertal-Ha/Düssel",
+        "Wuppertal Hbf",
+        "Wuppertal-Langerfeld",
+        "Wuppertal-Oberbarmen",
+        "Wuppertal-Ronsdorf",
+        "Wuppertal-Sonnborn",
+        "Wuppertal-Steinbeck",
+        "Wuppertal-Unterbarm.",
+        "Wuppertal-Vohwinkel",
+        "Wuppertal-Zool.Gart."
+      ],
+      "station": "W"
+    },
+    "Würzburg": {
+      "pricingPoint": "Würzburg Hbf",
+      "pricingIbnr": 260,
+      "members": [
+        "Würzburg Hbf",
+        "Würzburg Süd",
+        "Würzburg-Zell"
+      ],
+      "station": "WUE"
+    },
+    "Zwickau(Sachs)": {
+      "pricingPoint": "Zwickau(Sachs)Hbf",
+      "pricingIbnr": 10397,
+      "members": [
+        "Cainsdorf",
+        "Ebersbrunn",
+        "Lichtentanne(Sachs)",
+        "Mosel",
+        "Oberrothenbach",
+        "Silberstraße",
+        "Stenn",
+        "Wilkau-Haßlau",
+        "Zwickau(Sachs)Hbf",
+        "Zwickau-Pölbitz",
+        "Zwickau-Schedewitz",
+        "Zwickau Stadthalle",
+        "Zwickau Zentrum"
+      ],
+      "station": "Z"
+    }
+  }
+}

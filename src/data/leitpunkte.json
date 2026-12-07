@@ -1,0 +1,4138 @@
+{
+  "schema": "leitpunkte/1",
+  "source": {
+    "url": "https://assets.static-bahn.de/dam/jcr:2e12e2fa-c94c-41d9-a5b7-4b47334cc73c/6%20Leitpunktkuerzel.2026-11-17-08-02-55.pdf",
+    "sha256": "d8dfeb9832b37f959533e74e04c67295b82491438409a947aa2fe789ba20b0a1",
+    "fetchedAt": "2026-12-05T21:22:25.746Z"
+  },
+  "points": {
+    "A": {
+      "name": "Augsburg Hbf",
+      "ibnrSuffix": 13,
+      "ibnr": 8000013,
+      "verbund": "AVV"
+    },
+    "AA": {
+      "name": "Aalen Hbf",
+      "ibnrSuffix": 2,
+      "ibnr": 8000002,
+      "verbund": "OAM"
+    },
+    "AB": {
+      "name": "Aschaffenburg Hbf",
+      "ibnrSuffix": 10,
+      "ibnr": 8000010,
+      "verbund": "VAB"
+    },
+    "ABG": {
+      "name": "Altenburg",
+      "ibnrSuffix": 10003,
+      "ibnr": 8010003,
+      "verbund": "MDV"
+    },
+    "AC": {
+      "name": "Aachen Hbf",
+      "ibnrSuffix": 1,
+      "ibnr": 8000001,
+      "verbund": "AVV"
+    },
+    "ACH": {
+      "name": "Achern",
+      "ibnrSuffix": 412,
+      "ibnr": 8000412,
+      "verbund": "TGO"
+    },
+    "ACSG": {
+      "name": "Aachen Süd(Gr)",
+      "ibnrSuffix": 403,
+      "ibnr": 8000403,
+      "verbund": "AVV"
+    },
+    "ADE": {
+      "name": "Adelebsen",
+      "ibnrSuffix": 418,
+      "ibnr": 8000418,
+      "verbund": "VSN"
+    },
+    "AIC": {
+      "name": "Aichach",
+      "ibnrSuffix": 452,
+      "ibnr": 8000452,
+      "verbund": "AVV"
+    },
+    "ALL": {
+      "name": "Allersberg(Rothsee)",
+      "ibnrSuffix": 498,
+      "ibnr": 8000498,
+      "verbund": "VGN"
+    },
+    "ALT": {
+      "name": "Altenbeken",
+      "ibnrSuffix": 4,
+      "ibnr": 8000004,
+      "verbund": "HST"
+    },
+    "AN": {
+      "name": "Ansbach",
+      "ibnrSuffix": 9,
+      "ibnr": 8000009,
+      "verbund": "VGN"
+    },
+    "AND": {
+      "name": "Andernach",
+      "ibnrSuffix": 331,
+      "ibnr": 8000331,
+      "verbund": "VRM"
+    },
+    "ANG": {
+      "name": "Angermünde",
+      "ibnrSuffix": 10004,
+      "ibnr": 8010004,
+      "verbund": "VBB"
+    },
+    "APO": {
+      "name": "Apolda",
+      "ibnrSuffix": 11051,
+      "ibnr": 8011051,
+      "verbund": "VMT"
+    },
+    "ARD": {
+      "name": "Arnsdorf(Dresden)",
+      "ibnrSuffix": 10006,
+      "ibnr": 8010006,
+      "verbund": "VVO"
+    },
+    "ARN": {
+      "name": "Arnstadt Hbf",
+      "ibnrSuffix": 10007,
+      "ibnr": 8010007,
+      "verbund": "VMT"
+    },
+    "ASCH": {
+      "name": "Ascheberg(Holst)",
+      "ibnrSuffix": 11,
+      "ibnr": 8000011,
+      "verbund": "SHT"
+    },
+    "ASL": {
+      "name": "Aschersleben",
+      "ibnrSuffix": 10009,
+      "ibnr": 8010009,
+      "verbund": "MAR"
+    },
+    "AU": {
+      "name": "Aue(Sachs)",
+      "ibnrSuffix": 10010,
+      "ibnr": 8010010,
+      "verbund": "VMS"
+    },
+    "AUL": {
+      "name": "Aulendorf",
+      "ibnrSuffix": 14,
+      "ibnr": 8000014,
+      "verbund": "BOD"
+    },
+    "AUS": {
+      "name": "Au(Sieg)",
+      "ibnrSuffix": 12,
+      "ibnr": 8000012,
+      "verbund": "VRS"
+    },
+    "AZ": {
+      "name": "Alzey",
+      "ibnrSuffix": 7,
+      "ibnr": 8000007,
+      "verbund": "VRN"
+    },
+    "B": {
+      "name": "Berlin Friedrichstr",
+      "ibnrSuffix": 10038,
+      "ibnr": 8010038,
+      "verbund": "VBB"
+    },
+    "BA": {
+      "name": "Bamberg",
+      "ibnrSuffix": 25,
+      "ibnr": 8000025,
+      "verbund": "VGN"
+    },
+    "BAAL": {
+      "name": "Baalberge",
+      "ibnrSuffix": 10013,
+      "ibnr": 8010013,
+      "verbund": "MAR"
+    },
+    "BAB": {
+      "name": "Babenhausen(Hess)",
+      "ibnrSuffix": 15,
+      "ibnr": 8000015,
+      "verbund": "RMV"
+    },
+    "BACK": {
+      "name": "Backnang",
+      "ibnrSuffix": 16,
+      "ibnr": 8000016,
+      "verbund": "VVS"
+    },
+    "BAD": {
+      "name": "Baden-Baden",
+      "ibnrSuffix": 774,
+      "ibnr": 8000774,
+      "verbund": "KVV"
+    },
+    "BALI": {
+      "name": "Bad Liebenwerda",
+      "ibnrSuffix": 11078,
+      "ibnr": 8011078,
+      "verbund": "VBB"
+    },
+    "BAS": {
+      "name": "Basel Bad Bf",
+      "ibnrSuffix": 26,
+      "ibnr": 8000026,
+      "verbund": "RVL"
+    },
+    "BB": {
+      "name": "Böblingen",
+      "ibnrSuffix": 1055,
+      "ibnr": 8001055,
+      "verbund": "VVS"
+    },
+    "BBG": {
+      "name": "Bernburg Hbf",
+      "ibnrSuffix": 10043,
+      "ibnr": 8010043,
+      "verbund": "MAR"
+    },
+    "BCH": {
+      "name": "Berlin-Charlottenbg.",
+      "ibnrSuffix": 10403,
+      "ibnr": 8010403,
+      "verbund": "VBB"
+    },
+    "BEB": {
+      "name": "Bebra",
+      "ibnrSuffix": 29,
+      "ibnr": 8000029,
+      "verbund": "NVV"
+    },
+    "BED": {
+      "name": "Bedburg(Erft)",
+      "ibnrSuffix": 30,
+      "ibnr": 8000030,
+      "verbund": "VRS"
+    },
+    "BEGR": {
+      "name": "Bad Bentheim(Gr)",
+      "ibnrSuffix": 151,
+      "ibnr": 8000151,
+      "verbund": null
+    },
+    "BELZ": {
+      "name": "Bad Belzig",
+      "ibnrSuffix": 10031,
+      "ibnr": 8010031,
+      "verbund": "VBB"
+    },
+    "BENS": {
+      "name": "Bensheim",
+      "ibnrSuffix": 31,
+      "ibnr": 8000031,
+      "verbund": "VRN"
+    },
+    "BENT": {
+      "name": "Bad Bentheim",
+      "ibnrSuffix": 879,
+      "ibnr": 8000879,
+      "verbund": null
+    },
+    "BER": {
+      "name": "Bernau(b Berlin)",
+      "ibnrSuffix": 13470,
+      "ibnr": 8013470,
+      "verbund": "VBB"
+    },
+    "BETZ": {
+      "name": "Betzdorf(Sieg)",
+      "ibnrSuffix": 34,
+      "ibnr": 8000034,
+      "verbund": "VRM"
+    },
+    "BF": {
+      "name": "Steinfurt-Burgstein.",
+      "ibnrSuffix": 62,
+      "ibnr": 8000062,
+      "verbund": "VGM"
+    },
+    "BGS": {
+      "name": "Berlin Gesundbrunnen",
+      "ibnrSuffix": 11102,
+      "ibnr": 8011102,
+      "verbund": "VBB"
+    },
+    "BHBF": {
+      "name": "Berlin Hbf",
+      "ibnrSuffix": 11160,
+      "ibnr": 8011160,
+      "verbund": "VBB"
+    },
+    "BHS": {
+      "name": "Berlin-Hohenschönh.",
+      "ibnrSuffix": 11901,
+      "ibnr": 8011901,
+      "verbund": "VBB"
+    },
+    "BHV": {
+      "name": "Bremerhaven Hbf",
+      "ibnrSuffix": 51,
+      "ibnr": 8000051,
+      "verbund": "VBN"
+    },
+    "BI": {
+      "name": "Bielefeld Hbf",
+      "ibnrSuffix": 36,
+      "ibnr": 8000036,
+      "verbund": "OWL"
+    },
+    "BIET": {
+      "name": "Bietigheim-Bissingen",
+      "ibnrSuffix": 38,
+      "ibnr": 8000038,
+      "verbund": "VVS"
+    },
+    "BILL": {
+      "name": "Billerbeck",
+      "ibnrSuffix": 970,
+      "ibnr": 8000970,
+      "verbund": "VGM"
+    },
+    "BIN": {
+      "name": "Bingen(Rhein) Hbf",
+      "ibnrSuffix": 39,
+      "ibnr": 8000039,
+      "verbund": "RNN"
+    },
+    "BIW": {
+      "name": "Bischofswerda",
+      "ibnrSuffix": 10049,
+      "ibnr": 8010049,
+      "verbund": "VON"
+    },
+    "BIZ": {
+      "name": "Biederitz",
+      "ibnrSuffix": 10047,
+      "ibnr": 8010047,
+      "verbund": "MAR"
+    },
+    "BKH": {
+      "name": "Berlin-Karlshorst",
+      "ibnrSuffix": 10035,
+      "ibnr": 8010035,
+      "verbund": "VBB"
+    },
+    "BKL": {
+      "name": "Bad Kleinen",
+      "ibnrSuffix": 10018,
+      "ibnr": 8010018,
+      "verbund": null
+    },
+    "BLAM": {
+      "name": "Blankenberg(Meckl)",
+      "ibnrSuffix": 10051,
+      "ibnr": 8010051,
+      "verbund": null
+    },
+    "BLF": {
+      "name": "Blankenf(Teltow-Fl)",
+      "ibnrSuffix": 10053,
+      "ibnr": 8010053,
+      "verbund": "VBB"
+    },
+    "BLG": {
+      "name": "Bad Blankenburg(Th)",
+      "ibnrSuffix": 10014,
+      "ibnr": 8010014,
+      "verbund": "VMT"
+    },
+    "BLH": {
+      "name": "Blankenheim(Sangerh)",
+      "ibnrSuffix": 10054,
+      "ibnr": 8010054,
+      "verbund": null
+    },
+    "BLI": {
+      "name": "Berlin-Lichtenberg",
+      "ibnrSuffix": 10036,
+      "ibnr": 8010036,
+      "verbund": "VBB"
+    },
+    "BN": {
+      "name": "Bonn Hbf",
+      "ibnrSuffix": 44,
+      "ibnr": 8000044,
+      "verbund": "VRS"
+    },
+    "BNBE": {
+      "name": "Bonn-Beuel",
+      "ibnrSuffix": 1083,
+      "ibnr": 8001083,
+      "verbund": "VRS"
+    },
+    "BNG": {
+      "name": "Burg-u.Ndr Gemünden",
+      "ibnrSuffix": 61,
+      "ibnr": 8000061,
+      "verbund": "RMV"
+    },
+    "BNGO": {
+      "name": "Bonn-Bad Godesberg",
+      "ibnrSuffix": 1082,
+      "ibnr": 8001082,
+      "verbund": "VRS"
+    },
+    "BO": {
+      "name": "Bochum Hbf",
+      "ibnrSuffix": 41,
+      "ibnr": 8000041,
+      "verbund": "VRR"
+    },
+    "BOB": {
+      "name": "Berlin Ostbahnhof",
+      "ibnrSuffix": 10255,
+      "ibnr": 8010255,
+      "verbund": "VBB"
+    },
+    "BOH": {
+      "name": "Bocholt",
+      "ibnrSuffix": 40,
+      "ibnr": 8000040,
+      "verbund": "VGM"
+    },
+    "BOK": {
+      "name": "Berlin Ostkreuz",
+      "ibnrSuffix": 11162,
+      "ibnr": 8011162,
+      "verbund": "VBB"
+    },
+    "BOP": {
+      "name": "Boppard Hbf",
+      "ibnrSuffix": 45,
+      "ibnr": 8000045,
+      "verbund": "VRM"
+    },
+    "BOR": {
+      "name": "Borken(Westf)",
+      "ibnrSuffix": 346,
+      "ibnr": 8000346,
+      "verbund": "VGM"
+    },
+    "BORS": {
+      "name": "Borsdorf(Sachs)",
+      "ibnrSuffix": 10059,
+      "ibnr": 8010059,
+      "verbund": "MDV"
+    },
+    "BOT": {
+      "name": "Bottrop Hbf",
+      "ibnrSuffix": 47,
+      "ibnr": 8000047,
+      "verbund": "VRR"
+    },
+    "BR": {
+      "name": "Bruchsal",
+      "ibnrSuffix": 55,
+      "ibnr": 8000055,
+      "verbund": "KVV"
+    },
+    "BRAC": {
+      "name": "Bielefeld-Brackwede",
+      "ibnrSuffix": 48,
+      "ibnr": 8000048,
+      "verbund": "OWL"
+    },
+    "BRB": {
+      "name": "Brandenburg Hbf",
+      "ibnrSuffix": 10060,
+      "ibnr": 8010060,
+      "verbund": "VBB"
+    },
+    "BRE": {
+      "name": "Bretleben",
+      "ibnrSuffix": 10061,
+      "ibnr": 8010061,
+      "verbund": null
+    },
+    "BRI": {
+      "name": "Brilon Wald",
+      "ibnrSuffix": 54,
+      "ibnr": 8000054,
+      "verbund": "VRL"
+    },
+    "BRIT": {
+      "name": "Britz",
+      "ibnrSuffix": 10064,
+      "ibnr": 8010064,
+      "verbund": "VBB"
+    },
+    "BROI": {
+      "name": "Lengede-Broistedt",
+      "ibnrSuffix": 1188,
+      "ibnr": 8001188,
+      "verbund": "VRB"
+    },
+    "BRT": {
+      "name": "Bretten",
+      "ibnrSuffix": 53,
+      "ibnr": 8000053,
+      "verbund": "KVV"
+    },
+    "BRV": {
+      "name": "Bremervörde",
+      "ibnrSuffix": 1171,
+      "ibnr": 8001171,
+      "verbund": "HVV"
+    },
+    "BS": {
+      "name": "Braunschweig Hbf",
+      "ibnrSuffix": 49,
+      "ibnr": 8000049,
+      "verbund": "VRB"
+    },
+    "BSFL": {
+      "name": "Schönefeld (b.Bln.)",
+      "ibnrSuffix": 10109,
+      "ibnr": 8010109,
+      "verbund": "VBB"
+    },
+    "BSK": {
+      "name": "Berlin Südkreuz",
+      "ibnrSuffix": 11113,
+      "ibnr": 8011113,
+      "verbund": "VBB"
+    },
+    "BSP": {
+      "name": "Berlin-Spandau",
+      "ibnrSuffix": 10404,
+      "ibnr": 8010404,
+      "verbund": "VBB"
+    },
+    "BSU": {
+      "name": "Bad Schandau",
+      "ibnrSuffix": 10022,
+      "ibnr": 8010022,
+      "verbund": "VVO"
+    },
+    "BT": {
+      "name": "Bayreuth Hbf",
+      "ibnrSuffix": 28,
+      "ibnr": 8000028,
+      "verbund": "VGN"
+    },
+    "BTF": {
+      "name": "Bitterfeld",
+      "ibnrSuffix": 10050,
+      "ibnr": 8010050,
+      "verbund": "MDV"
+    },
+    "BUCH": {
+      "name": "Buchholz(Nordheide)",
+      "ibnrSuffix": 56,
+      "ibnr": 8000056,
+      "verbund": "HVV"
+    },
+    "BUE": {
+      "name": "Büchen",
+      "ibnrSuffix": 58,
+      "ibnr": 8000058,
+      "verbund": "HVV"
+    },
+    "BUEN": {
+      "name": "Bünde(Westf)",
+      "ibnrSuffix": 59,
+      "ibnr": 8000059,
+      "verbund": "OWL"
+    },
+    "BUEZ": {
+      "name": "Bützow",
+      "ibnrSuffix": 10066,
+      "ibnr": 8010066,
+      "verbund": "VVW"
+    },
+    "BULL": {
+      "name": "Bullay(DB)",
+      "ibnrSuffix": 1267,
+      "ibnr": 8001267,
+      "verbund": "VRM"
+    },
+    "BULO": {
+      "name": "Buchloe",
+      "ibnrSuffix": 57,
+      "ibnr": 8000057,
+      "verbund": null
+    },
+    "BUT": {
+      "name": "Buttstädt",
+      "ibnrSuffix": 11304,
+      "ibnr": 8011304,
+      "verbund": "VMT"
+    },
+    "BWA": {
+      "name": "Berlin-Wannsee",
+      "ibnrSuffix": 10405,
+      "ibnr": 8010405,
+      "verbund": "VBB"
+    },
+    "BWK": {
+      "name": "Berlin Westkreuz",
+      "ibnrSuffix": 11108,
+      "ibnr": 8011108,
+      "verbund": "VBB"
+    },
+    "BZ": {
+      "name": "Bautzen",
+      "ibnrSuffix": 10026,
+      "ibnr": 8010026,
+      "verbund": "VON"
+    },
+    "BZG": {
+      "name": "Berlin Zoolg. Garten",
+      "ibnrSuffix": 10406,
+      "ibnr": 8010406,
+      "verbund": "VBB"
+    },
+    "C": {
+      "name": "Chemnitz Hbf",
+      "ibnrSuffix": 10184,
+      "ibnr": 8010184,
+      "verbund": "VMS"
+    },
+    "CA": {
+      "name": "Calau(Nl)",
+      "ibnrSuffix": 10069,
+      "ibnr": 8010069,
+      "verbund": "VBB"
+    },
+    "CALO": {
+      "name": "Calbe(Saale) Ost",
+      "ibnrSuffix": 10070,
+      "ibnr": 8010070,
+      "verbund": "MAR"
+    },
+    "CALW": {
+      "name": "Calbe(Saale) West",
+      "ibnrSuffix": 10071,
+      "ibnr": 8010071,
+      "verbund": "MAR"
+    },
+    "CAMB": {
+      "name": "Camburg(Saale)",
+      "ibnrSuffix": 13474,
+      "ibnr": 8013474,
+      "verbund": "VMT"
+    },
+    "CB": {
+      "name": "Cottbus Hbf",
+      "ibnrSuffix": 10073,
+      "ibnr": 8010073,
+      "verbund": "VBB"
+    },
+    "CE": {
+      "name": "Celle",
+      "ibnrSuffix": 64,
+      "ibnr": 8000064,
+      "verbund": null
+    },
+    "CO": {
+      "name": "Coburg",
+      "ibnrSuffix": 1338,
+      "ibnr": 8001338,
+      "verbund": "VGN"
+    },
+    "COC": {
+      "name": "Cochem(Mosel)",
+      "ibnrSuffix": 1340,
+      "ibnr": 8001340,
+      "verbund": "VRM"
+    },
+    "COE": {
+      "name": "Coesfeld(Westf)",
+      "ibnrSuffix": 66,
+      "ibnr": 8000066,
+      "verbund": "VGM"
+    },
+    "COEL": {
+      "name": "Cölbe",
+      "ibnrSuffix": 65,
+      "ibnr": 8000065,
+      "verbund": "RMV"
+    },
+    "CON": {
+      "name": "Coburg Nord",
+      "ibnrSuffix": 1334,
+      "ibnr": 8001334,
+      "verbund": "VGN"
+    },
+    "COS": {
+      "name": "Coswig(Anh)",
+      "ibnrSuffix": 11322,
+      "ibnr": 8011322,
+      "verbund": "MDV"
+    },
+    "COSD": {
+      "name": "Coswig(b Dresden)",
+      "ibnrSuffix": 10072,
+      "ibnr": 8010072,
+      "verbund": "VVO"
+    },
+    "CR": {
+      "name": "Crailsheim",
+      "ibnrSuffix": 67,
+      "ibnr": 8000067,
+      "verbund": "VSH"
+    },
+    "CW": {
+      "name": "Calw",
+      "ibnrSuffix": 63,
+      "ibnr": 8000063,
+      "verbund": "VGC"
+    },
+    "D": {
+      "name": "Düsseldorf Hbf",
+      "ibnrSuffix": 85,
+      "ibnr": 8000085,
+      "verbund": "VRR"
+    },
+    "DA": {
+      "name": "Darmstadt Hbf",
+      "ibnrSuffix": 68,
+      "ibnr": 8000068,
+      "verbund": "RMV"
+    },
+    "DD": {
+      "name": "Dresden Hbf",
+      "ibnrSuffix": 10085,
+      "ibnr": 8010085,
+      "verbund": "VVO"
+    },
+    "DDN": {
+      "name": "Dresden-Neustadt",
+      "ibnrSuffix": 10089,
+      "ibnr": 8010089,
+      "verbund": "VVO"
+    },
+    "DE": {
+      "name": "Dessau Hbf",
+      "ibnrSuffix": 10077,
+      "ibnr": 8010077,
+      "verbund": "MDV"
+    },
+    "DEL": {
+      "name": "Delmenhorst",
+      "ibnrSuffix": 70,
+      "ibnr": 8000070,
+      "verbund": "VBN"
+    },
+    "DERN": {
+      "name": "Derneburg(Han)",
+      "ibnrSuffix": 71,
+      "ibnr": 8000071,
+      "verbund": null
+    },
+    "DFL": {
+      "name": "Düsseldorf Flugh.",
+      "ibnrSuffix": 82,
+      "ibnr": 8000082,
+      "verbund": "VRR"
+    },
+    "DH": {
+      "name": "Diepholz",
+      "ibnrSuffix": 1443,
+      "ibnr": 8001443,
+      "verbund": "VBN"
+    },
+    "DIL": {
+      "name": "Dillenburg",
+      "ibnrSuffix": 74,
+      "ibnr": 8000074,
+      "verbund": "RMV"
+    },
+    "DILL": {
+      "name": "Dillingen(Saar)",
+      "ibnrSuffix": 75,
+      "ibnr": 8000075,
+      "verbund": "SVV"
+    },
+    "DL": {
+      "name": "Döbeln Hbf",
+      "ibnrSuffix": 10080,
+      "ibnr": 8010080,
+      "verbund": "MDV"
+    },
+    "DN": {
+      "name": "Düren",
+      "ibnrSuffix": 84,
+      "ibnr": 8000084,
+      "verbund": "AVV"
+    },
+    "DO": {
+      "name": "Dortmund Hbf",
+      "ibnrSuffix": 80,
+      "ibnr": 8000080,
+      "verbund": "VRR"
+    },
+    "DOD": {
+      "name": "Dortmund-Dorstfeld",
+      "ibnrSuffix": 81,
+      "ibnr": 8000081,
+      "verbund": "VRR"
+    },
+    "DOKI": {
+      "name": "Doberlug-Kirchhain",
+      "ibnrSuffix": 10079,
+      "ibnr": 8010079,
+      "verbund": "VBB"
+    },
+    "DON": {
+      "name": "Donauwörth",
+      "ibnrSuffix": 78,
+      "ibnr": 8000078,
+      "verbund": "AVV"
+    },
+    "DOWH": {
+      "name": "Dortmund Signal Idu.",
+      "ibnrSuffix": 1522,
+      "ibnr": 8001522,
+      "verbund": "VRR"
+    },
+    "DOWW": {
+      "name": "Dortmund-Wickede W",
+      "ibnrSuffix": 3936,
+      "ibnr": 8003936,
+      "verbund": "VRR"
+    },
+    "DS": {
+      "name": "Donaueschingen",
+      "ibnrSuffix": 77,
+      "ibnr": 8000077,
+      "verbund": "MOV"
+    },
+    "DU": {
+      "name": "Duisburg Hbf",
+      "ibnrSuffix": 86,
+      "ibnr": 8000086,
+      "verbund": "VRR"
+    },
+    "DUED": {
+      "name": "Dürrröhrsdorf",
+      "ibnrSuffix": 10091,
+      "ibnr": 8010091,
+      "verbund": "VVO"
+    },
+    "DUEL": {
+      "name": "Dülmen",
+      "ibnrSuffix": 83,
+      "ibnr": 8000083,
+      "verbund": "VGM"
+    },
+    "DZ": {
+      "name": "Delitzsch",
+      "ibnrSuffix": 10076,
+      "ibnr": 8010076,
+      "verbund": "MDV"
+    },
+    "E": {
+      "name": "Essen Hbf",
+      "ibnrSuffix": 98,
+      "ibnr": 8000098,
+      "verbund": "VRR"
+    },
+    "EALT": {
+      "name": "Essen-Altenessen",
+      "ibnrSuffix": 1900,
+      "ibnr": 8001900,
+      "verbund": "VRR"
+    },
+    "EB": {
+      "name": "Eilenburg",
+      "ibnrSuffix": 10095,
+      "ibnr": 8010095,
+      "verbund": "MDV"
+    },
+    "EBB": {
+      "name": "Eberbach",
+      "ibnrSuffix": 369,
+      "ibnr": 8000369,
+      "verbund": "VRN"
+    },
+    "EF": {
+      "name": "Erfurt Hbf",
+      "ibnrSuffix": 10101,
+      "ibnr": 8010101,
+      "verbund": "VMT"
+    },
+    "EGID": {
+      "name": "St Egidien",
+      "ibnrSuffix": 10331,
+      "ibnr": 8010331,
+      "verbund": "VMS"
+    },
+    "EICH": {
+      "name": "Eichenberg",
+      "ibnrSuffix": 90,
+      "ibnr": 8000090,
+      "verbund": "NVV"
+    },
+    "EIL": {
+      "name": "Lutherstadt Eisleben",
+      "ibnrSuffix": 12279,
+      "ibnr": 8012279,
+      "verbund": null
+    },
+    "EILS": {
+      "name": "Eilsleben(Magdeb)",
+      "ibnrSuffix": 10096,
+      "ibnr": 8010096,
+      "verbund": "MAR"
+    },
+    "ELMS": {
+      "name": "Elmshorn",
+      "ibnrSuffix": 92,
+      "ibnr": 8000092,
+      "verbund": "HVV"
+    },
+    "ELW": {
+      "name": "Elsterwerda",
+      "ibnrSuffix": 10099,
+      "ibnr": 8010099,
+      "verbund": "VBB"
+    },
+    "ELXL": {
+      "name": "Elxleben",
+      "ibnrSuffix": 11489,
+      "ibnr": 8011489,
+      "verbund": "VMT"
+    },
+    "ELZE": {
+      "name": "Elze(Han)",
+      "ibnrSuffix": 93,
+      "ibnr": 8000093,
+      "verbund": null
+    },
+    "EMD": {
+      "name": "Emden Hbf",
+      "ibnrSuffix": 1768,
+      "ibnr": 8001768,
+      "verbund": null
+    },
+    "EMM": {
+      "name": "Emmerich",
+      "ibnrSuffix": 1773,
+      "ibnr": 8001773,
+      "verbund": "VRR"
+    },
+    "EMMG": {
+      "name": "Emmerich(Gr)",
+      "ibnrSuffix": 1774,
+      "ibnr": 8001774,
+      "verbund": "VRR"
+    },
+    "ENG": {
+      "name": "Engers",
+      "ibnrSuffix": 94,
+      "ibnr": 8000094,
+      "verbund": "VRM"
+    },
+    "ER": {
+      "name": "Erlangen",
+      "ibnrSuffix": 1844,
+      "ibnr": 8001844,
+      "verbund": "VGN"
+    },
+    "ERK": {
+      "name": "Erkelenz",
+      "ibnrSuffix": 1839,
+      "ibnr": 8001839,
+      "verbund": "AVV"
+    },
+    "ESA": {
+      "name": "Eisenach Hbf",
+      "ibnrSuffix": 10097,
+      "ibnr": 8010097,
+      "verbund": "VMT"
+    },
+    "ESW": {
+      "name": "Eschwege-Niederhone",
+      "ibnrSuffix": 1895,
+      "ibnr": 8001895,
+      "verbund": "NVV"
+    },
+    "ESWE": {
+      "name": "Eschwege",
+      "ibnrSuffix": 1884,
+      "ibnr": 8001884,
+      "verbund": "NVV"
+    },
+    "EU": {
+      "name": "Euskirchen",
+      "ibnrSuffix": 100,
+      "ibnr": 8000100,
+      "verbund": "VRS"
+    },
+    "EUTG": {
+      "name": "Eutingen im Gäu",
+      "ibnrSuffix": 101,
+      "ibnr": 8000101,
+      "verbund": "VGF"
+    },
+    "EW": {
+      "name": "Eberswalde Hbf",
+      "ibnrSuffix": 10093,
+      "ibnr": 8010093,
+      "verbund": "VBB"
+    },
+    "F": {
+      "name": "Frankfurt(Main)Hbf",
+      "ibnrSuffix": 105,
+      "ibnr": 8000105,
+      "verbund": "RMV"
+    },
+    "FB": {
+      "name": "Friedberg(Hess)",
+      "ibnrSuffix": 111,
+      "ibnr": 8000111,
+      "verbund": "RMV"
+    },
+    "FBE": {
+      "name": "Falkenberg(Elster)",
+      "ibnrSuffix": 10103,
+      "ibnr": 8010103,
+      "verbund": "VBB"
+    },
+    "FD": {
+      "name": "Fulda",
+      "ibnrSuffix": 115,
+      "ibnr": 8000115,
+      "verbund": "RMV"
+    },
+    "FDS": {
+      "name": "Freudenstadt Hbf",
+      "ibnrSuffix": 110,
+      "ibnr": 8000110,
+      "verbund": "VGF"
+    },
+    "FF": {
+      "name": "Frankfurt(Oder)",
+      "ibnrSuffix": 10113,
+      "ibnr": 8010113,
+      "verbund": "VBB"
+    },
+    "FFMF": {
+      "name": "Frankfurt(M)Flugh.",
+      "ibnrSuffix": 281,
+      "ibnr": 8000281,
+      "verbund": "RMV"
+    },
+    "FFMN": {
+      "name": "Frankfurt-Niederrad",
+      "ibnrSuffix": 2050,
+      "ibnr": 8002050,
+      "verbund": "RMV"
+    },
+    "FFMS": {
+      "name": "Frankfurt(Main)Süd",
+      "ibnrSuffix": 2041,
+      "ibnr": 8002041,
+      "verbund": "RMV"
+    },
+    "FG": {
+      "name": "Freiberg(Sachs)",
+      "ibnrSuffix": 10115,
+      "ibnr": 8010115,
+      "verbund": "VMS"
+    },
+    "FH": {
+      "name": "Frankfurt-Höchst",
+      "ibnrSuffix": 106,
+      "ibnr": 8000106,
+      "verbund": "RMV"
+    },
+    "FIN": {
+      "name": "Finnentrop",
+      "ibnrSuffix": 102,
+      "ibnr": 8000102,
+      "verbund": "VGW"
+    },
+    "FINK": {
+      "name": "Finkenkrug",
+      "ibnrSuffix": 11541,
+      "ibnr": 8011541,
+      "verbund": "VBB"
+    },
+    "FIW": {
+      "name": "Finsterwalde(Nl)",
+      "ibnrSuffix": 11542,
+      "ibnr": 8011542,
+      "verbund": "VBB"
+    },
+    "FKB": {
+      "name": "Frankenberg(Eder)",
+      "ibnrSuffix": 104,
+      "ibnr": 8000104,
+      "verbund": "NVV"
+    },
+    "FL": {
+      "name": "Flensburg",
+      "ibnrSuffix": 103,
+      "ibnr": 8000103,
+      "verbund": "SHT"
+    },
+    "FLOE": {
+      "name": "Flöha",
+      "ibnrSuffix": 10108,
+      "ibnr": 8010108,
+      "verbund": "VMS"
+    },
+    "FN": {
+      "name": "Friedrichshafen St.",
+      "ibnrSuffix": 112,
+      "ibnr": 8000112,
+      "verbund": "BOD"
+    },
+    "FOER": {
+      "name": "Förderstedt",
+      "ibnrSuffix": 11549,
+      "ibnr": 8011549,
+      "verbund": "MAR"
+    },
+    "FOFR": {
+      "name": "Forbach(fr)",
+      "ibnrSuffix": 2021,
+      "ibnr": 8002021,
+      "verbund": null
+    },
+    "FOR": {
+      "name": "Forst(Lausitz)",
+      "ibnrSuffix": 10111,
+      "ibnr": 8010111,
+      "verbund": "VBB"
+    },
+    "FR": {
+      "name": "Freiburg(Brsg)Hbf",
+      "ibnrSuffix": 107,
+      "ibnr": 8000107,
+      "verbund": "RVF"
+    },
+    "FREI": {
+      "name": "Freilassing",
+      "ibnrSuffix": 108,
+      "ibnr": 8000108,
+      "verbund": null
+    },
+    "FRIJ": {
+      "name": "Bad Friedrichsh Hbf",
+      "ibnrSuffix": 17,
+      "ibnr": 8000017,
+      "verbund": "HNV"
+    },
+    "FROE": {
+      "name": "Fröndenberg",
+      "ibnrSuffix": 113,
+      "ibnr": 8000113,
+      "verbund": "VRL"
+    },
+    "FROS": {
+      "name": "Frose",
+      "ibnrSuffix": 10119,
+      "ibnr": 8010119,
+      "verbund": "MAR"
+    },
+    "FRT": {
+      "name": "Frankenthal Hbf",
+      "ibnrSuffix": 332,
+      "ibnr": 8000332,
+      "verbund": "VRN"
+    },
+    "FRW": {
+      "name": "Bad Freienwalde",
+      "ibnrSuffix": 10017,
+      "ibnr": 8010017,
+      "verbund": "VBB"
+    },
+    "FS": {
+      "name": "Freising",
+      "ibnrSuffix": 2078,
+      "ibnr": 8002078,
+      "verbund": "MVV"
+    },
+    "FSTD": {
+      "name": "Frankfurt(M)Stadion",
+      "ibnrSuffix": 2040,
+      "ibnr": 8002040,
+      "verbund": "RMV"
+    },
+    "FUB": {
+      "name": "Fürstenberg(Havel)",
+      "ibnrSuffix": 10399,
+      "ibnr": 8010399,
+      "verbund": "VBB"
+    },
+    "FUE": {
+      "name": "Fürth(Bay)Hbf",
+      "ibnrSuffix": 114,
+      "ibnr": 8000114,
+      "verbund": "VGN"
+    },
+    "FUGR": {
+      "name": "Furth im Wald(Gr)",
+      "ibnrSuffix": 3,
+      "ibnr": 8000003,
+      "verbund": null
+    },
+    "FW": {
+      "name": "Fürstenwalde(Spree)",
+      "ibnrSuffix": 10120,
+      "ibnr": 8010120,
+      "verbund": "VBB"
+    },
+    "G": {
+      "name": "Gera Hbf",
+      "ibnrSuffix": 10125,
+      "ibnr": 8010125,
+      "verbund": "VMT"
+    },
+    "GAI": {
+      "name": "Gaimersheim",
+      "ibnrSuffix": 2171,
+      "ibnr": 8002171,
+      "verbund": null
+    },
+    "GAM": {
+      "name": "Gammertingen",
+      "ibnrSuffix": 2178,
+      "ibnr": 8002178,
+      "verbund": "NAL"
+    },
+    "GAP": {
+      "name": "Garmisch-Partenk.",
+      "ibnrSuffix": 2187,
+      "ibnr": 8002187,
+      "verbund": "MVV"
+    },
+    "GC": {
+      "name": "Glauchau(Sachs)",
+      "ibnrSuffix": 10129,
+      "ibnr": 8010129,
+      "verbund": "VMS"
+    },
+    "GE": {
+      "name": "Gelsenkirchen Hbf",
+      "ibnrSuffix": 118,
+      "ibnr": 8000118,
+      "verbund": "VRR"
+    },
+    "GEES": {
+      "name": "Geestgottberg",
+      "ibnrSuffix": 10121,
+      "ibnr": 8010121,
+      "verbund": null
+    },
+    "GELN": {
+      "name": "Gelnhausen",
+      "ibnrSuffix": 117,
+      "ibnr": 8000117,
+      "verbund": "RMV"
+    },
+    "GELT": {
+      "name": "Geltendorf",
+      "ibnrSuffix": 119,
+      "ibnr": 8000119,
+      "verbund": "MVV"
+    },
+    "GEM": {
+      "name": "Gemünden(Main)",
+      "ibnrSuffix": 120,
+      "ibnr": 8000120,
+      "verbund": "NVM"
+    },
+    "GER": {
+      "name": "Germersheim",
+      "ibnrSuffix": 376,
+      "ibnr": 8000376,
+      "verbund": "KVV"
+    },
+    "GERO": {
+      "name": "Gerolstein",
+      "ibnrSuffix": 123,
+      "ibnr": 8000123,
+      "verbund": "VRT"
+    },
+    "GERS": {
+      "name": "Gerstungen",
+      "ibnrSuffix": 11629,
+      "ibnr": 8011629,
+      "verbund": null
+    },
+    "GF": {
+      "name": "Gifhorn",
+      "ibnrSuffix": 185,
+      "ibnr": 8000185,
+      "verbund": "VRB"
+    },
+    "GG": {
+      "name": "Groß Gerau",
+      "ibnrSuffix": 136,
+      "ibnr": 8000136,
+      "verbund": "RMV"
+    },
+    "GHA": {
+      "name": "Geithain",
+      "ibnrSuffix": 10122,
+      "ibnr": 8010122,
+      "verbund": "MDV"
+    },
+    "GHCB": {
+      "name": "Großenhain Cottb Bf",
+      "ibnrSuffix": 11749,
+      "ibnr": 8011749,
+      "verbund": "VVO"
+    },
+    "GHW": {
+      "name": "Gensingen-Horrweiler",
+      "ibnrSuffix": 121,
+      "ibnr": 8000121,
+      "verbund": "RNN"
+    },
+    "GI": {
+      "name": "Gießen",
+      "ibnrSuffix": 124,
+      "ibnr": 8000124,
+      "verbund": "RMV"
+    },
+    "GLA": {
+      "name": "Gladbeck West",
+      "ibnrSuffix": 125,
+      "ibnr": 8000125,
+      "verbund": "VRR"
+    },
+    "GLK": {
+      "name": "Geilenkirchen",
+      "ibnrSuffix": 2206,
+      "ibnr": 8002206,
+      "verbund": "AVV"
+    },
+    "GNT": {
+      "name": "Genthin",
+      "ibnrSuffix": 10123,
+      "ibnr": 8010123,
+      "verbund": "MAR"
+    },
+    "GO": {
+      "name": "Gokels",
+      "ibnrSuffix": 2319,
+      "ibnr": 8002319,
+      "verbund": "SHT"
+    },
+    "GODE": {
+      "name": "Riedstadt-Goddelau",
+      "ibnrSuffix": 126,
+      "ibnr": 8000126,
+      "verbund": "RMV"
+    },
+    "GOE": {
+      "name": "Göttingen",
+      "ibnrSuffix": 128,
+      "ibnr": 8000128,
+      "verbund": "VSN"
+    },
+    "GOES": {
+      "name": "Gößnitz",
+      "ibnrSuffix": 10134,
+      "ibnr": 8010134,
+      "verbund": "MDV"
+    },
+    "GOLM": {
+      "name": "Golm",
+      "ibnrSuffix": 13481,
+      "ibnr": 8013481,
+      "verbund": "VBB"
+    },
+    "GP": {
+      "name": "Göppingen",
+      "ibnrSuffix": 127,
+      "ibnr": 8000127,
+      "verbund": "VVS"
+    },
+    "GR": {
+      "name": "Görlitz",
+      "ibnrSuffix": 10131,
+      "ibnr": 8010131,
+      "verbund": "VON"
+    },
+    "GRAB": {
+      "name": "Graben-Neudorf",
+      "ibnrSuffix": 131,
+      "ibnr": 8000131,
+      "verbund": "KVV"
+    },
+    "GRAG": {
+      "name": "Grambow(Gr)",
+      "ibnrSuffix": 10138,
+      "ibnr": 8010138,
+      "verbund": null
+    },
+    "GRAS": {
+      "name": "Grasellenbach",
+      "ibnrSuffix": 6731,
+      "ibnr": 8006731,
+      "verbund": "VRN"
+    },
+    "GRB": {
+      "name": "Großbothen",
+      "ibnrSuffix": 10144,
+      "ibnr": 8010144,
+      "verbund": "MDV"
+    },
+    "GREV": {
+      "name": "Grevenbroich",
+      "ibnrSuffix": 133,
+      "ibnr": 8000133,
+      "verbund": "VRR"
+    },
+    "GRIM": {
+      "name": "Grimmenthal",
+      "ibnrSuffix": 10142,
+      "ibnr": 8010142,
+      "verbund": null
+    },
+    "GRK": {
+      "name": "Großkorbetha",
+      "ibnrSuffix": 10146,
+      "ibnr": 8010146,
+      "verbund": "MDV"
+    },
+    "GRS": {
+      "name": "Gransee",
+      "ibnrSuffix": 11691,
+      "ibnr": 8011691,
+      "verbund": "VBB"
+    },
+    "GRUE": {
+      "name": "Grünstadt",
+      "ibnrSuffix": 137,
+      "ibnr": 8000137,
+      "verbund": "VRN"
+    },
+    "GRUI": {
+      "name": "Haan-Gruiten",
+      "ibnrSuffix": 138,
+      "ibnr": 8000138,
+      "verbund": "VRR"
+    },
+    "GRUN": {
+      "name": "Grunow(Nl)",
+      "ibnrSuffix": 10150,
+      "ibnr": 8010150,
+      "verbund": "VBB"
+    },
+    "GRZ": {
+      "name": "Greiz",
+      "ibnrSuffix": 10140,
+      "ibnr": 8010140,
+      "verbund": null
+    },
+    "GS": {
+      "name": "Goslar",
+      "ibnrSuffix": 130,
+      "ibnr": 8000130,
+      "verbund": "VRB"
+    },
+    "GSN": {
+      "name": "Güsen(b Genthin)",
+      "ibnrSuffix": 10151,
+      "ibnr": 8010151,
+      "verbund": "MAR"
+    },
+    "GT": {
+      "name": "Gütersloh Hbf",
+      "ibnrSuffix": 2461,
+      "ibnr": 8002461,
+      "verbund": "OWL"
+    },
+    "GTH": {
+      "name": "Gotha",
+      "ibnrSuffix": 10136,
+      "ibnr": 8010136,
+      "verbund": "VMT"
+    },
+    "GUE": {
+      "name": "Güstrow",
+      "ibnrSuffix": 10153,
+      "ibnr": 8010153,
+      "verbund": "VVW"
+    },
+    "GUET": {
+      "name": "Güterglück",
+      "ibnrSuffix": 10154,
+      "ibnr": 8010154,
+      "verbund": "MDV"
+    },
+    "GUNT": {
+      "name": "Baunatal-Guntershaus",
+      "ibnrSuffix": 140,
+      "ibnr": 8000140,
+      "verbund": "NVV"
+    },
+    "GUS": {
+      "name": "Güsten",
+      "ibnrSuffix": 10152,
+      "ibnr": 8010152,
+      "verbund": "MAR"
+    },
+    "GUT": {
+      "name": "Gutenfürst",
+      "ibnrSuffix": 11790,
+      "ibnr": 8011790,
+      "verbund": "VVV"
+    },
+    "GWZ": {
+      "name": "Jena-Göschwitz",
+      "ibnrSuffix": 10133,
+      "ibnr": 8010133,
+      "verbund": "VMT"
+    },
+    "GZ": {
+      "name": "Günzburg",
+      "ibnrSuffix": 139,
+      "ibnr": 8000139,
+      "verbund": null
+    },
+    "H": {
+      "name": "Hannover Hbf",
+      "ibnrSuffix": 152,
+      "ibnr": 8000152,
+      "verbund": "GVH"
+    },
+    "HA": {
+      "name": "Hagen Hbf",
+      "ibnrSuffix": 142,
+      "ibnr": 8000142,
+      "verbund": "VRR"
+    },
+    "HAGL": {
+      "name": "Hagenow Land",
+      "ibnrSuffix": 10156,
+      "ibnr": 8010156,
+      "verbund": null
+    },
+    "HAL": {
+      "name": "Halle(Saale)Hbf",
+      "ibnrSuffix": 10159,
+      "ibnr": 8010159,
+      "verbund": "MDV"
+    },
+    "HALA": {
+      "name": "Halle-Ammendorf",
+      "ibnrSuffix": 10162,
+      "ibnr": 8010162,
+      "verbund": "MDV"
+    },
+    "HALN": {
+      "name": "Halle-Neustadt",
+      "ibnrSuffix": 10160,
+      "ibnr": 8010160,
+      "verbund": "MDV"
+    },
+    "HALT": {
+      "name": "Haltern am See",
+      "ibnrSuffix": 145,
+      "ibnr": 8000145,
+      "verbund": "VRR"
+    },
+    "HAM": {
+      "name": "Hamm(Westf)Hbf",
+      "ibnrSuffix": 149,
+      "ibnr": 8000149,
+      "verbund": "VRL"
+    },
+    "HAR": {
+      "name": "Hamburg-Harburg",
+      "ibnrSuffix": 147,
+      "ibnr": 8000147,
+      "verbund": "HVV"
+    },
+    "HARZ": {
+      "name": "Bad Harzburg",
+      "ibnrSuffix": 19,
+      "ibnr": 8000019,
+      "verbund": "VRB"
+    },
+    "HAST": {
+      "name": "Haste",
+      "ibnrSuffix": 2634,
+      "ibnr": 8002634,
+      "verbund": "GVH"
+    },
+    "HAUS": {
+      "name": "Hausach",
+      "ibnrSuffix": 333,
+      "ibnr": 8000333,
+      "verbund": "TGO"
+    },
+    "HB": {
+      "name": "Bremen Hbf",
+      "ibnrSuffix": 50,
+      "ibnr": 8000050,
+      "verbund": "VBN"
+    },
+    "HBS": {
+      "name": "Halberstadt Hbf",
+      "ibnrSuffix": 10157,
+      "ibnr": 8010157,
+      "verbund": null
+    },
+    "HCH": {
+      "name": "Hechingen",
+      "ibnrSuffix": 2673,
+      "ibnr": 8002673,
+      "verbund": "NAL"
+    },
+    "HD": {
+      "name": "Heidelberg Hbf",
+      "ibnrSuffix": 156,
+      "ibnr": 8000156,
+      "verbund": "VRN"
+    },
+    "HDL": {
+      "name": "Haldensleben",
+      "ibnrSuffix": 10158,
+      "ibnr": 8010158,
+      "verbund": "MAR"
+    },
+    "HDO": {
+      "name": "Holzdorf(Elster)",
+      "ibnrSuffix": 11909,
+      "ibnr": 8011909,
+      "verbund": "VBB"
+    },
+    "HE": {
+      "name": "Helmstedt",
+      "ibnrSuffix": 159,
+      "ibnr": 8000159,
+      "verbund": "VRB"
+    },
+    "HEBO": {
+      "name": "Herborn(Dillkr)",
+      "ibnrSuffix": 161,
+      "ibnr": 8000161,
+      "verbund": "RMV"
+    },
+    "HEI": {
+      "name": "Heide(Holst)",
+      "ibnrSuffix": 155,
+      "ibnr": 8000155,
+      "verbund": "SHT"
+    },
+    "HENN": {
+      "name": "Hennigsdorf(b Bln)",
+      "ibnrSuffix": 13483,
+      "ibnr": 8013483,
+      "verbund": "VBB"
+    },
+    "HER": {
+      "name": "Herne",
+      "ibnrSuffix": 164,
+      "ibnr": 8000164,
+      "verbund": "VRR"
+    },
+    "HERB": {
+      "name": "Herbertingen",
+      "ibnrSuffix": 160,
+      "ibnr": 8000160,
+      "verbund": "NAL"
+    },
+    "HERL": {
+      "name": "Herlasgrün",
+      "ibnrSuffix": 10166,
+      "ibnr": 8010166,
+      "verbund": "VVV"
+    },
+    "HERP": {
+      "name": "Hersbruck(r Pegnitz)",
+      "ibnrSuffix": 2794,
+      "ibnr": 8002794,
+      "verbund": "VGN"
+    },
+    "HERS": {
+      "name": "Bad Hersfeld",
+      "ibnrSuffix": 20,
+      "ibnr": 8000020,
+      "verbund": "NVV"
+    },
+    "HERV": {
+      "name": "Hervest-Dorsten",
+      "ibnrSuffix": 165,
+      "ibnr": 8000165,
+      "verbund": "VRR"
+    },
+    "HERZ": {
+      "name": "Herzogenrath",
+      "ibnrSuffix": 2806,
+      "ibnr": 8002806,
+      "verbund": "AVV"
+    },
+    "HESE": {
+      "name": "Hesepe",
+      "ibnrSuffix": 167,
+      "ibnr": 8000167,
+      "verbund": null
+    },
+    "HET": {
+      "name": "Hettstedt",
+      "ibnrSuffix": 10168,
+      "ibnr": 8010168,
+      "verbund": null
+    },
+    "HF": {
+      "name": "Herford",
+      "ibnrSuffix": 162,
+      "ibnr": 8000162,
+      "verbund": "OWL"
+    },
+    "HH": {
+      "name": "Hamburg-Sternschanze",
+      "ibnrSuffix": 146,
+      "ibnr": 8000146,
+      "verbund": "HVV"
+    },
+    "HHAL": {
+      "name": "Hamburg-Altona",
+      "ibnrSuffix": 2553,
+      "ibnr": 8002553,
+      "verbund": "HVV"
+    },
+    "HHBD": {
+      "name": "Hamburg-Bergedorf",
+      "ibnrSuffix": 2554,
+      "ibnr": 8002554,
+      "verbund": "HVV"
+    },
+    "HHDA": {
+      "name": "Hamburg Dammtor",
+      "ibnrSuffix": 2548,
+      "ibnr": 8002548,
+      "verbund": "HVV"
+    },
+    "HHH": {
+      "name": "Hamburg Hbf",
+      "ibnrSuffix": 2549,
+      "ibnr": 8002549,
+      "verbund": "HVV"
+    },
+    "HI": {
+      "name": "Hildesheim Hbf",
+      "ibnrSuffix": 169,
+      "ibnr": 8000169,
+      "verbund": null
+    },
+    "HIDH": {
+      "name": "Hiddenh.-Schweicheln",
+      "ibnrSuffix": 2824,
+      "ibnr": 8002824,
+      "verbund": "OWL"
+    },
+    "HL": {
+      "name": "Lübeck Hbf",
+      "ibnrSuffix": 237,
+      "ibnr": 8000237,
+      "verbund": "SHT"
+    },
+    "HM": {
+      "name": "Hameln",
+      "ibnrSuffix": 148,
+      "ibnr": 8000148,
+      "verbund": null
+    },
+    "HML": {
+      "name": "HannoverMesseLaatzen",
+      "ibnrSuffix": 3487,
+      "ibnr": 8003487,
+      "verbund": "GVH"
+    },
+    "HN": {
+      "name": "Heilbronn Hbf",
+      "ibnrSuffix": 157,
+      "ibnr": 8000157,
+      "verbund": "HNV"
+    },
+    "HNB": {
+      "name": "Herrnburg",
+      "ibnrSuffix": 11864,
+      "ibnr": 8011864,
+      "verbund": null
+    },
+    "HO": {
+      "name": "Hof Hbf",
+      "ibnrSuffix": 2924,
+      "ibnr": 8002924,
+      "verbund": "VGN"
+    },
+    "HOCK": {
+      "name": "Hockeroda",
+      "ibnrSuffix": 10170,
+      "ibnr": 8010170,
+      "verbund": "VMT"
+    },
+    "HOE": {
+      "name": "Höchst(Odenw)",
+      "ibnrSuffix": 172,
+      "ibnr": 8000172,
+      "verbund": "RMV"
+    },
+    "HOLT": {
+      "name": "Holthusen",
+      "ibnrSuffix": 10173,
+      "ibnr": 8010173,
+      "verbund": null
+    },
+    "HOLZ": {
+      "name": "Holzminden",
+      "ibnrSuffix": 391,
+      "ibnr": 8000391,
+      "verbund": "VSN"
+    },
+    "HOM": {
+      "name": "Homburg(Saar)Hbf",
+      "ibnrSuffix": 176,
+      "ibnr": 8000176,
+      "verbund": "SVV"
+    },
+    "HOR": {
+      "name": "Horb",
+      "ibnrSuffix": 177,
+      "ibnr": 8000177,
+      "verbund": "VGF"
+    },
+    "HORK": {
+      "name": "Horka",
+      "ibnrSuffix": 10174,
+      "ibnr": 8010174,
+      "verbund": "VON"
+    },
+    "HORR": {
+      "name": "Horrem",
+      "ibnrSuffix": 178,
+      "ibnr": 8000178,
+      "verbund": "VRS"
+    },
+    "HOS": {
+      "name": "Hosena",
+      "ibnrSuffix": 10171,
+      "ibnr": 8010171,
+      "verbund": "VBB"
+    },
+    "HOSP": {
+      "name": "Hochspeyer",
+      "ibnrSuffix": 2875,
+      "ibnr": 8002875,
+      "verbund": "VRN"
+    },
+    "HRB": {
+      "name": "Herrenberg",
+      "ibnrSuffix": 2785,
+      "ibnr": 8002785,
+      "verbund": "VVS"
+    },
+    "HRO": {
+      "name": "Rostock Hbf",
+      "ibnrSuffix": 10304,
+      "ibnr": 8010304,
+      "verbund": "VVW"
+    },
+    "HST": {
+      "name": "Stralsund Hbf",
+      "ibnrSuffix": 10338,
+      "ibnr": 8010338,
+      "verbund": null
+    },
+    "HU": {
+      "name": "Hanau Hbf",
+      "ibnrSuffix": 150,
+      "ibnr": 8000150,
+      "verbund": "RMV"
+    },
+    "HUS": {
+      "name": "Husum",
+      "ibnrSuffix": 181,
+      "ibnr": 8000181,
+      "verbund": "SHT"
+    },
+    "HY": {
+      "name": "Hoyerswerda",
+      "ibnrSuffix": 10177,
+      "ibnr": 8010177,
+      "verbund": "VVO"
+    },
+    "HZ": {
+      "name": "Herzberg(Harz)",
+      "ibnrSuffix": 166,
+      "ibnr": 8000166,
+      "verbund": "VSN"
+    },
+    "IBB": {
+      "name": "Ibbenbüren",
+      "ibnrSuffix": 3036,
+      "ibnr": 8003036,
+      "verbund": "VGM"
+    },
+    "IGGR": {
+      "name": "Igel(Gr)",
+      "ibnrSuffix": 303,
+      "ibnr": 8000303,
+      "verbund": null
+    },
+    "IMM": {
+      "name": "Immendingen",
+      "ibnrSuffix": 182,
+      "ibnr": 8000182,
+      "verbund": "MOV"
+    },
+    "IN": {
+      "name": "Ingolstadt Hbf",
+      "ibnrSuffix": 183,
+      "ibnr": 8000183,
+      "verbund": null
+    },
+    "IS": {
+      "name": "Iserlohn",
+      "ibnrSuffix": 186,
+      "ibnr": 8000186,
+      "verbund": "VRL"
+    },
+    "IZ": {
+      "name": "Itzehoe",
+      "ibnrSuffix": 3102,
+      "ibnr": 8003102,
+      "verbund": "HVV"
+    },
+    "JB": {
+      "name": "Jüterbog",
+      "ibnrSuffix": 10182,
+      "ibnr": 8010182,
+      "verbund": "VBB"
+    },
+    "JE": {
+      "name": "Jessen(Elster)",
+      "ibnrSuffix": 11960,
+      "ibnr": 8011960,
+      "verbund": "MDV"
+    },
+    "JP": {
+      "name": "Jena Paradies",
+      "ibnrSuffix": 11956,
+      "ibnr": 8011956,
+      "verbund": "VMT"
+    },
+    "JS": {
+      "name": "Jena Saalbf",
+      "ibnrSuffix": 11058,
+      "ibnr": 8011058,
+      "verbund": "VMT"
+    },
+    "JUEB": {
+      "name": "Jübek",
+      "ibnrSuffix": 334,
+      "ibnr": 8000334,
+      "verbund": "SHT"
+    },
+    "JW": {
+      "name": "Jena West",
+      "ibnrSuffix": 11957,
+      "ibnr": 8011957,
+      "verbund": "VMT"
+    },
+    "K": {
+      "name": "Köln Hbf",
+      "ibnrSuffix": 207,
+      "ibnr": 8000207,
+      "verbund": "VRS"
+    },
+    "KA": {
+      "name": "Karlsruhe Hbf",
+      "ibnrSuffix": 191,
+      "ibnr": 8000191,
+      "verbund": "KVV"
+    },
+    "KADU": {
+      "name": "Karlsruhe-Durlach",
+      "ibnrSuffix": 3184,
+      "ibnr": 8003184,
+      "verbund": "KVV"
+    },
+    "KAHL": {
+      "name": "Kahl(Main)",
+      "ibnrSuffix": 3143,
+      "ibnr": 8003143,
+      "verbund": "VAB"
+    },
+    "KALD": {
+      "name": "Kaldenkirchen",
+      "ibnrSuffix": 190,
+      "ibnr": 8000190,
+      "verbund": "VRR"
+    },
+    "KAM": {
+      "name": "Kamen",
+      "ibnrSuffix": 3168,
+      "ibnr": 8003168,
+      "verbund": "VRL"
+    },
+    "KAMZ": {
+      "name": "Kamenz(Sachs)",
+      "ibnrSuffix": 11988,
+      "ibnr": 8011988,
+      "verbund": "VVO"
+    },
+    "KAUF": {
+      "name": "Kaufering",
+      "ibnrSuffix": 195,
+      "ibnr": 8000195,
+      "verbund": "MVV"
+    },
+    "KB": {
+      "name": "Korbach Hbf",
+      "ibnrSuffix": 210,
+      "ibnr": 8000210,
+      "verbund": "NVV"
+    },
+    "KBFL": {
+      "name": "Köln/Bonn Flughafen",
+      "ibnrSuffix": 3330,
+      "ibnr": 8003330,
+      "verbund": "VRS"
+    },
+    "KBR": {
+      "name": "Königsbrück",
+      "ibnrSuffix": 12067,
+      "ibnr": 8012067,
+      "verbund": "VVO"
+    },
+    "KDEU": {
+      "name": "Köln Messe/Deutz",
+      "ibnrSuffix": 3368,
+      "ibnr": 8003368,
+      "verbund": "VRS"
+    },
+    "KE": {
+      "name": "Kempten(Allgäu)Hbf",
+      "ibnrSuffix": 197,
+      "ibnr": 8000197,
+      "verbund": null
+    },
+    "KEGR": {
+      "name": "Kehl(Gr)",
+      "ibnrSuffix": 8,
+      "ibnr": 8000008,
+      "verbund": null
+    },
+    "KEHL": {
+      "name": "Kehl",
+      "ibnrSuffix": 3218,
+      "ibnr": 8003218,
+      "verbund": "TGO"
+    },
+    "KEHR": {
+      "name": "Köln-Ehrenfeld",
+      "ibnrSuffix": 208,
+      "ibnr": 8000208,
+      "verbund": "VRS"
+    },
+    "KF": {
+      "name": "Kaufbeuren",
+      "ibnrSuffix": 194,
+      "ibnr": 8000194,
+      "verbund": null
+    },
+    "KH": {
+      "name": "Bad Kreuznach",
+      "ibnrSuffix": 21,
+      "ibnr": 8000021,
+      "verbund": "RNN"
+    },
+    "KI": {
+      "name": "Kiel Hbf",
+      "ibnrSuffix": 199,
+      "ibnr": 8000199,
+      "verbund": "SHT"
+    },
+    "KL": {
+      "name": "Kaiserslautern Hbf",
+      "ibnrSuffix": 189,
+      "ibnr": 8000189,
+      "verbund": "VRN"
+    },
+    "KLB": {
+      "name": "Kirchenlaibach",
+      "ibnrSuffix": 201,
+      "ibnr": 8000201,
+      "verbund": "VGN"
+    },
+    "KLE": {
+      "name": "Kleve",
+      "ibnrSuffix": 205,
+      "ibnr": 8000205,
+      "verbund": "VRR"
+    },
+    "KLG": {
+      "name": "Kißlegg",
+      "ibnrSuffix": 203,
+      "ibnr": 8000203,
+      "verbund": "BOD"
+    },
+    "KO": {
+      "name": "Koblenz Hbf",
+      "ibnrSuffix": 206,
+      "ibnr": 8000206,
+      "verbund": "VRM"
+    },
+    "KOEB": {
+      "name": "Koblenz-Ehrenbreit.",
+      "ibnrSuffix": 3351,
+      "ibnr": 8003351,
+      "verbund": "VRM"
+    },
+    "KOEN": {
+      "name": "Königsbach(Baden)",
+      "ibnrSuffix": 3376,
+      "ibnr": 8003376,
+      "verbund": "VPE"
+    },
+    "KOET": {
+      "name": "Köthen",
+      "ibnrSuffix": 10195,
+      "ibnr": 8010195,
+      "verbund": "MDV"
+    },
+    "KOLZ": {
+      "name": "Koblenz-Lützel",
+      "ibnrSuffix": 3352,
+      "ibnr": 8003352,
+      "verbund": "VRM"
+    },
+    "KON": {
+      "name": "Könnern",
+      "ibnrSuffix": 10194,
+      "ibnr": 8010194,
+      "verbund": "MAR"
+    },
+    "KR": {
+      "name": "Krefeld Hbf",
+      "ibnrSuffix": 211,
+      "ibnr": 8000211,
+      "verbund": "VRR"
+    },
+    "KREI": {
+      "name": "Kreiensen",
+      "ibnrSuffix": 213,
+      "ibnr": 8000213,
+      "verbund": "VSN"
+    },
+    "KREU": {
+      "name": "Kreuztal",
+      "ibnrSuffix": 214,
+      "ibnr": 8000214,
+      "verbund": "VGW"
+    },
+    "KS": {
+      "name": "Kassel-Wilhelmshöhe",
+      "ibnrSuffix": 3200,
+      "ibnr": 8003200,
+      "verbund": "NVV"
+    },
+    "KSHB": {
+      "name": "Kassel Hbf",
+      "ibnrSuffix": 193,
+      "ibnr": 8000193,
+      "verbund": "NVV"
+    },
+    "KTW": {
+      "name": "Kettwig",
+      "ibnrSuffix": 198,
+      "ibnr": 8000198,
+      "verbund": "VRR"
+    },
+    "KUF": {
+      "name": "Kufstein",
+      "ibnrSuffix": 3475,
+      "ibnr": 8003475,
+      "verbund": "MVV"
+    },
+    "KW": {
+      "name": "Königs Wusterhausen",
+      "ibnrSuffix": 10193,
+      "ibnr": 8010193,
+      "verbund": "VBB"
+    },
+    "L": {
+      "name": "Leipzig Hbf",
+      "ibnrSuffix": 10205,
+      "ibnr": 8010205,
+      "verbund": "MDV"
+    },
+    "LA": {
+      "name": "Landshut(Bay)Hbf",
+      "ibnrSuffix": 217,
+      "ibnr": 8000217,
+      "verbund": "MVV"
+    },
+    "LAA": {
+      "name": "Laage(Meckl)",
+      "ibnrSuffix": 12143,
+      "ibnr": 8012143,
+      "verbund": "VVW"
+    },
+    "LAGE": {
+      "name": "Lage(Lippe)",
+      "ibnrSuffix": 215,
+      "ibnr": 8000215,
+      "verbund": "OWL"
+    },
+    "LAUD": {
+      "name": "Lauda",
+      "ibnrSuffix": 221,
+      "ibnr": 8000221,
+      "verbund": "VRN"
+    },
+    "LAUT": {
+      "name": "Lauterbach(Hess)Nord",
+      "ibnrSuffix": 222,
+      "ibnr": 8000222,
+      "verbund": "RMV"
+    },
+    "LAWL": {
+      "name": "Langwedel",
+      "ibnrSuffix": 586,
+      "ibnr": 8000586,
+      "verbund": "VBN"
+    },
+    "LB": {
+      "name": "Ludwigsburg",
+      "ibnrSuffix": 235,
+      "ibnr": 8000235,
+      "verbund": "VVS"
+    },
+    "LBB": {
+      "name": "Lübbenau(Spreewald)",
+      "ibnrSuffix": 10220,
+      "ibnr": 8010220,
+      "verbund": "VBB"
+    },
+    "LBG": {
+      "name": "Velbert-Langenberg",
+      "ibnrSuffix": 3529,
+      "ibnr": 8003529,
+      "verbund": "VRR"
+    },
+    "LCH": {
+      "name": "Laucha(Unstrut)",
+      "ibnrSuffix": 12167,
+      "ibnr": 8012167,
+      "verbund": "MDV"
+    },
+    "LD": {
+      "name": "Landau(Pfalz)Hbf",
+      "ibnrSuffix": 216,
+      "ibnr": 8000216,
+      "verbund": "KVV"
+    },
+    "LEES": {
+      "name": "Leese-Stolzenau",
+      "ibnrSuffix": 335,
+      "ibnr": 8000335,
+      "verbund": null
+    },
+    "LEHR": {
+      "name": "Lehrte",
+      "ibnrSuffix": 226,
+      "ibnr": 8000226,
+      "verbund": "GVH"
+    },
+    "LEIF": {
+      "name": "Leinefelde",
+      "ibnrSuffix": 10203,
+      "ibnr": 8010203,
+      "verbund": null
+    },
+    "LER": {
+      "name": "Leer(Ostfriesl)",
+      "ibnrSuffix": 225,
+      "ibnr": 8000225,
+      "verbund": null
+    },
+    "LETM": {
+      "name": "Iserlohn-Letmathe",
+      "ibnrSuffix": 227,
+      "ibnr": 8000227,
+      "verbund": "VRL"
+    },
+    "LEUT": {
+      "name": "Leutkirch",
+      "ibnrSuffix": 336,
+      "ibnr": 8000336,
+      "verbund": "BOD"
+    },
+    "LEVM": {
+      "name": "Leverkusen Mitte",
+      "ibnrSuffix": 6713,
+      "ibnr": 8006713,
+      "verbund": "VRS"
+    },
+    "LG": {
+      "name": "Lüneburg",
+      "ibnrSuffix": 238,
+      "ibnr": 8000238,
+      "verbund": "HVV"
+    },
+    "LHFL": {
+      "name": "Leipzig/Halle Flugh",
+      "ibnrSuffix": 12183,
+      "ibnr": 8012183,
+      "verbund": "MDV"
+    },
+    "LI": {
+      "name": "Lindau-Insel",
+      "ibnrSuffix": 230,
+      "ibnr": 8000230,
+      "verbund": "BOD"
+    },
+    "LIF": {
+      "name": "Lichtenfels",
+      "ibnrSuffix": 228,
+      "ibnr": 8000228,
+      "verbund": "VGN"
+    },
+    "LIPP": {
+      "name": "Lippstadt",
+      "ibnrSuffix": 571,
+      "ibnr": 8000571,
+      "verbund": "VRL"
+    },
+    "LIRE": {
+      "name": "Lindau-Reutin",
+      "ibnrSuffix": 3693,
+      "ibnr": 8003693,
+      "verbund": "BOD"
+    },
+    "LLEU": {
+      "name": "Leipzig-Leutzsch",
+      "ibnrSuffix": 10207,
+      "ibnr": 8010207,
+      "verbund": "MDV"
+    },
+    "LM": {
+      "name": "Limburg(Lahn)",
+      "ibnrSuffix": 229,
+      "ibnr": 8000229,
+      "verbund": "RMV"
+    },
+    "LMS": {
+      "name": "Limburg Süd",
+      "ibnrSuffix": 3680,
+      "ibnr": 8003680,
+      "verbund": "RMV"
+    },
+    "LN": {
+      "name": "Lübben(Spreewald)",
+      "ibnrSuffix": 10217,
+      "ibnr": 8010217,
+      "verbund": "VBB"
+    },
+    "LOEB": {
+      "name": "Löbau(Sachs)",
+      "ibnrSuffix": 10212,
+      "ibnr": 8010212,
+      "verbund": "VON"
+    },
+    "LOEH": {
+      "name": "Löhne(Westf)",
+      "ibnrSuffix": 233,
+      "ibnr": 8000233,
+      "verbund": "OWL"
+    },
+    "LOH": {
+      "name": "Lohmen",
+      "ibnrSuffix": 12249,
+      "ibnr": 8012249,
+      "verbund": "VVO"
+    },
+    "LOLL": {
+      "name": "Lollar",
+      "ibnrSuffix": 234,
+      "ibnr": 8000234,
+      "verbund": "RMV"
+    },
+    "LOW": {
+      "name": "Löwenberg(Mark)",
+      "ibnrSuffix": 10214,
+      "ibnr": 8010214,
+      "verbund": "VBB"
+    },
+    "LPLA": {
+      "name": "Leipzig-Plagwitz",
+      "ibnrSuffix": 10209,
+      "ibnr": 8010209,
+      "verbund": "MDV"
+    },
+    "LSZ": {
+      "name": "Bad Langensalza",
+      "ibnrSuffix": 10020,
+      "ibnr": 8010020,
+      "verbund": "VMT"
+    },
+    "LU": {
+      "name": "Ludwigshafen(Rh)Hbf",
+      "ibnrSuffix": 236,
+      "ibnr": 8000236,
+      "verbund": "VRN"
+    },
+    "LUEN": {
+      "name": "Lünen Hbf",
+      "ibnrSuffix": 239,
+      "ibnr": 8000239,
+      "verbund": "VRL"
+    },
+    "LUF": {
+      "name": "Ludwigsfelde",
+      "ibnrSuffix": 10215,
+      "ibnr": 8010215,
+      "verbund": "VBB"
+    },
+    "LWL": {
+      "name": "Ludwigslust",
+      "ibnrSuffix": 10216,
+      "ibnr": 8010216,
+      "verbund": null
+    },
+    "M": {
+      "name": "München Hbf",
+      "ibnrSuffix": 261,
+      "ibnr": 8000261,
+      "verbund": "MVV"
+    },
+    "MA": {
+      "name": "Mannheim Hbf",
+      "ibnrSuffix": 244,
+      "ibnr": 8000244,
+      "verbund": "VRN"
+    },
+    "MAK": {
+      "name": "Marktredwitz",
+      "ibnrSuffix": 247,
+      "ibnr": 8000247,
+      "verbund": "VGN"
+    },
+    "MALS": {
+      "name": "Malsfeld",
+      "ibnrSuffix": 243,
+      "ibnr": 8000243,
+      "verbund": "NVV"
+    },
+    "MARG": {
+      "name": "Markkleeberg-Großst",
+      "ibnrSuffix": 10228,
+      "ibnr": 8010228,
+      "verbund": "MDV"
+    },
+    "MCK": {
+      "name": "Mühlacker",
+      "ibnrSuffix": 339,
+      "ibnr": 8000339,
+      "verbund": "VPE"
+    },
+    "MD": {
+      "name": "Magdeburg Hbf",
+      "ibnrSuffix": 10224,
+      "ibnr": 8010224,
+      "verbund": "MAR"
+    },
+    "MDR": {
+      "name": "Magdeburg-Rothensee",
+      "ibnrSuffix": 10086,
+      "ibnr": 8010086,
+      "verbund": "MAR"
+    },
+    "MEHL": {
+      "name": "Mehltheuer",
+      "ibnrSuffix": 10229,
+      "ibnr": 8010229,
+      "verbund": "VVV"
+    },
+    "MEI": {
+      "name": "Meißen",
+      "ibnrSuffix": 12326,
+      "ibnr": 8012326,
+      "verbund": "VVO"
+    },
+    "MELL": {
+      "name": "Mellingen(Thür)",
+      "ibnrSuffix": 12332,
+      "ibnr": 8012332,
+      "verbund": "VMT"
+    },
+    "MER": {
+      "name": "Merseburg Hbf",
+      "ibnrSuffix": 10232,
+      "ibnr": 8010232,
+      "verbund": "MDV"
+    },
+    "MERK": {
+      "name": "Merklingen - S. Alb",
+      "ibnrSuffix": 3983,
+      "ibnr": 8003983,
+      "verbund": "DIN"
+    },
+    "MET": {
+      "name": "Mellrichstadt Bf",
+      "ibnrSuffix": 3959,
+      "ibnr": 8003959,
+      "verbund": "NVM"
+    },
+    "MG": {
+      "name": "Mönchengladbach Hbf",
+      "ibnrSuffix": 253,
+      "ibnr": 8000253,
+      "verbund": "VRR"
+    },
+    "MH": {
+      "name": "Mülheim(Ruhr)Hbf",
+      "ibnrSuffix": 259,
+      "ibnr": 8000259,
+      "verbund": "VRR"
+    },
+    "MI": {
+      "name": "Minden(Westf)",
+      "ibnrSuffix": 252,
+      "ibnr": 8000252,
+      "verbund": "OWL"
+    },
+    "MIDO": {
+      "name": "Michendorf",
+      "ibnrSuffix": 10233,
+      "ibnr": 8010233,
+      "verbund": "VBB"
+    },
+    "MIL": {
+      "name": "Miltenberg",
+      "ibnrSuffix": 640,
+      "ibnr": 8000640,
+      "verbund": "VAB"
+    },
+    "MIN": {
+      "name": "Mindelheim",
+      "ibnrSuffix": 338,
+      "ibnr": 8000338,
+      "verbund": null
+    },
+    "MIW": {
+      "name": "Mittweida",
+      "ibnrSuffix": 12369,
+      "ibnr": 8012369,
+      "verbund": "VMS"
+    },
+    "MM": {
+      "name": "Memmingen",
+      "ibnrSuffix": 249,
+      "ibnr": 8000249,
+      "verbund": null
+    },
+    "MOST": {
+      "name": "München Ost",
+      "ibnrSuffix": 262,
+      "ibnr": 8000262,
+      "verbund": "MVV"
+    },
+    "MPAS": {
+      "name": "München-Pasing",
+      "ibnrSuffix": 4158,
+      "ibnr": 8004158,
+      "verbund": "MVV"
+    },
+    "MR": {
+      "name": "Marburg(Lahn)",
+      "ibnrSuffix": 337,
+      "ibnr": 8000337,
+      "verbund": "RMV"
+    },
+    "MS": {
+      "name": "Münster(Westf)Hbf",
+      "ibnrSuffix": 263,
+      "ibnr": 8000263,
+      "verbund": "VGM"
+    },
+    "MT": {
+      "name": "Montabaur",
+      "ibnrSuffix": 667,
+      "ibnr": 8000667,
+      "verbund": null
+    },
+    "MUE": {
+      "name": "Mühldorf(Oberbay)",
+      "ibnrSuffix": 258,
+      "ibnr": 8000258,
+      "verbund": "MVV"
+    },
+    "MZ": {
+      "name": "Mainz Hbf",
+      "ibnrSuffix": 240,
+      "ibnr": 8000240,
+      "verbund": "RMV"
+    },
+    "MZBI": {
+      "name": "Mainz-Bischofsheim",
+      "ibnrSuffix": 241,
+      "ibnr": 8000241,
+      "verbund": "RMV"
+    },
+    "N": {
+      "name": "Nürnberg Hbf",
+      "ibnrSuffix": 284,
+      "ibnr": 8000284,
+      "verbund": "VGN"
+    },
+    "NAU": {
+      "name": "Nauen",
+      "ibnrSuffix": 10239,
+      "ibnr": 8010239,
+      "verbund": "VBB"
+    },
+    "NB": {
+      "name": "Neubrandenburg",
+      "ibnrSuffix": 10241,
+      "ibnr": 8010241,
+      "verbund": null
+    },
+    "NDD": {
+      "name": "Neudietendorf",
+      "ibnrSuffix": 10242,
+      "ibnr": 8010242,
+      "verbund": "VMT"
+    },
+    "NDF": {
+      "name": "Narsdorf",
+      "ibnrSuffix": 10238,
+      "ibnr": 8010238,
+      "verbund": "MDV"
+    },
+    "NDH": {
+      "name": "Nordhausen",
+      "ibnrSuffix": 10256,
+      "ibnr": 8010256,
+      "verbund": null
+    },
+    "NE": {
+      "name": "Neuss Hbf",
+      "ibnrSuffix": 274,
+      "ibnr": 8000274,
+      "verbund": "VRR"
+    },
+    "NEA": {
+      "name": "Neustadt(Aisch)Bahnh",
+      "ibnrSuffix": 4323,
+      "ibnr": 8004323,
+      "verbund": "VGN"
+    },
+    "NECK": {
+      "name": "Mosbach-Neckarelz",
+      "ibnrSuffix": 264,
+      "ibnr": 8000264,
+      "verbund": "VRN"
+    },
+    "NENN": {
+      "name": "Bad Nenndorf",
+      "ibnrSuffix": 22,
+      "ibnr": 8000022,
+      "verbund": "GVH"
+    },
+    "NEUD": {
+      "name": "Neustadt(Dosse)",
+      "ibnrSuffix": 10248,
+      "ibnr": 8010248,
+      "verbund": "VBB"
+    },
+    "NEUF": {
+      "name": "Neufahrn(Niederbay)",
+      "ibnrSuffix": 688,
+      "ibnr": 8000688,
+      "verbund": "MVV"
+    },
+    "NEUK": {
+      "name": "Neukieritzsch",
+      "ibnrSuffix": 10243,
+      "ibnr": 8010243,
+      "verbund": "MDV"
+    },
+    "NEUS": {
+      "name": "Neustadt(Sachs)",
+      "ibnrSuffix": 10249,
+      "ibnr": 8010249,
+      "verbund": "VVO"
+    },
+    "NEUZ": {
+      "name": "Neuzelle",
+      "ibnrSuffix": 12479,
+      "ibnr": 8012479,
+      "verbund": "VBB"
+    },
+    "NFS": {
+      "name": "Nürnberg Frankensta",
+      "ibnrSuffix": 4493,
+      "ibnr": 8004493,
+      "verbund": "VGN"
+    },
+    "NGM": {
+      "name": "Neckargemünd",
+      "ibnrSuffix": 265,
+      "ibnr": 8000265,
+      "verbund": "VRN"
+    },
+    "NHM": {
+      "name": "Bad Nauheim",
+      "ibnrSuffix": 728,
+      "ibnr": 8000728,
+      "verbund": "RMV"
+    },
+    "NI": {
+      "name": "Nienburg(Weser)",
+      "ibnrSuffix": 279,
+      "ibnr": 8000279,
+      "verbund": null
+    },
+    "NIDA": {
+      "name": "Nidderau",
+      "ibnrSuffix": 158,
+      "ibnr": 8000158,
+      "verbund": "RMV"
+    },
+    "NIDD": {
+      "name": "Nidda",
+      "ibnrSuffix": 277,
+      "ibnr": 8000277,
+      "verbund": "RMV"
+    },
+    "NIDH": {
+      "name": "Niedernhausen(Ts)",
+      "ibnrSuffix": 4400,
+      "ibnr": 8004400,
+      "verbund": "RMV"
+    },
+    "NILA": {
+      "name": "Niederlahnstein",
+      "ibnrSuffix": 278,
+      "ibnr": 8000278,
+      "verbund": "VRM"
+    },
+    "NK": {
+      "name": "Neunkirchen(Saar)Hbf",
+      "ibnrSuffix": 272,
+      "ibnr": 8000272,
+      "verbund": "SVV"
+    },
+    "NKN": {
+      "name": "Neukirchen(b Sulzb)",
+      "ibnrSuffix": 269,
+      "ibnr": 8000269,
+      "verbund": "VGN"
+    },
+    "NMB": {
+      "name": "Naumburg(Saale)Hbf",
+      "ibnrSuffix": 10240,
+      "ibnr": 8010240,
+      "verbund": "MDV"
+    },
+    "NMK": {
+      "name": "Neumark(Sachs)",
+      "ibnrSuffix": 10244,
+      "ibnr": 8010244,
+      "verbund": "VVV"
+    },
+    "NMO": {
+      "name": "Neumarkt(Oberpf)",
+      "ibnrSuffix": 4305,
+      "ibnr": 8004305,
+      "verbund": "VGN"
+    },
+    "NMS": {
+      "name": "Neumünster",
+      "ibnrSuffix": 271,
+      "ibnr": 8000271,
+      "verbund": "SHT"
+    },
+    "NMV": {
+      "name": "Neumarkt-St Veit",
+      "ibnrSuffix": 720,
+      "ibnr": 8000720,
+      "verbund": "MVV"
+    },
+    "NMW": {
+      "name": "Neuenmarkt-Wirsberg",
+      "ibnrSuffix": 267,
+      "ibnr": 8000267,
+      "verbund": "VGN"
+    },
+    "NOE": {
+      "name": "Nördlingen",
+      "ibnrSuffix": 280,
+      "ibnr": 8000280,
+      "verbund": "OAM"
+    },
+    "NOM": {
+      "name": "Northeim(Han)",
+      "ibnrSuffix": 283,
+      "ibnr": 8000283,
+      "verbund": "VSN"
+    },
+    "NOR": {
+      "name": "Norden",
+      "ibnrSuffix": 800,
+      "ibnr": 8000800,
+      "verbund": null
+    },
+    "NP": {
+      "name": "Neuruppin West",
+      "ibnrSuffix": 10246,
+      "ibnr": 8010246,
+      "verbund": "VBB"
+    },
+    "NR": {
+      "name": "Neuwied",
+      "ibnrSuffix": 276,
+      "ibnr": 8000276,
+      "verbund": "VRM"
+    },
+    "NST": {
+      "name": "Nordstemmen",
+      "ibnrSuffix": 282,
+      "ibnr": 8000282,
+      "verbund": null
+    },
+    "NW": {
+      "name": "Neustadt(Weinstr)Hbf",
+      "ibnrSuffix": 275,
+      "ibnr": 8000275,
+      "verbund": "VRN"
+    },
+    "NWAL": {
+      "name": "Niederwalgern",
+      "ibnrSuffix": 4417,
+      "ibnr": 8004417,
+      "verbund": "RMV"
+    },
+    "NZ": {
+      "name": "Neustrelitz Hbf",
+      "ibnrSuffix": 10250,
+      "ibnr": 8010250,
+      "verbund": null
+    },
+    "OB": {
+      "name": "Oberhausen Hbf",
+      "ibnrSuffix": 286,
+      "ibnr": 8000286,
+      "verbund": "VRR"
+    },
+    "OBRO": {
+      "name": "Rödermark-Ob.Roden",
+      "ibnrSuffix": 285,
+      "ibnr": 8000285,
+      "verbund": "RMV"
+    },
+    "OD": {
+      "name": "Bad Oldesloe",
+      "ibnrSuffix": 23,
+      "ibnr": 8000023,
+      "verbund": "HVV"
+    },
+    "OEB": {
+      "name": "Oebisfelde",
+      "ibnrSuffix": 10261,
+      "ibnr": 8010261,
+      "verbund": "MAR"
+    },
+    "OERL": {
+      "name": "Oerlinghausen",
+      "ibnrSuffix": 4630,
+      "ibnr": 8004630,
+      "verbund": "OWL"
+    },
+    "OEYN": {
+      "name": "Bad Oeynhausen",
+      "ibnrSuffix": 732,
+      "ibnr": 8000732,
+      "verbund": "OWL"
+    },
+    "OF": {
+      "name": "Offenbach(Main)Hbf",
+      "ibnrSuffix": 349,
+      "ibnr": 8000349,
+      "verbund": "RMV"
+    },
+    "OG": {
+      "name": "Offenburg",
+      "ibnrSuffix": 290,
+      "ibnr": 8000290,
+      "verbund": "TGO"
+    },
+    "OHA": {
+      "name": "Osterode a. H. Mitte",
+      "ibnrSuffix": 4704,
+      "ibnr": 8004704,
+      "verbund": "VSN"
+    },
+    "OKZ": {
+      "name": "Oberkotzau",
+      "ibnrSuffix": 287,
+      "ibnr": 8000287,
+      "verbund": "VGN"
+    },
+    "OL": {
+      "name": "Oldenburg(Oldb)Hbf",
+      "ibnrSuffix": 291,
+      "ibnr": 8000291,
+      "verbund": "VBN"
+    },
+    "OLD": {
+      "name": "Oldenburg(Holst)",
+      "ibnrSuffix": 4669,
+      "ibnr": 8004669,
+      "verbund": "SHT"
+    },
+    "OO": {
+      "name": "Oberoderwitz",
+      "ibnrSuffix": 10259,
+      "ibnr": 8010259,
+      "verbund": "VON"
+    },
+    "OR": {
+      "name": "Oranienburg",
+      "ibnrSuffix": 13487,
+      "ibnr": 8013487,
+      "verbund": "VBB"
+    },
+    "ORTR": {
+      "name": "Ortrand",
+      "ibnrSuffix": 12565,
+      "ibnr": 8012565,
+      "verbund": "VBB"
+    },
+    "OS": {
+      "name": "Osnabrück Hbf",
+      "ibnrSuffix": 294,
+      "ibnr": 8000294,
+      "verbund": null
+    },
+    "OST": {
+      "name": "Osterburken",
+      "ibnrSuffix": 295,
+      "ibnr": 8000295,
+      "verbund": "VRN"
+    },
+    "OZ": {
+      "name": "Oschatz",
+      "ibnrSuffix": 13461,
+      "ibnr": 8013461,
+      "verbund": "MDV"
+    },
+    "P": {
+      "name": "Potsdam Hbf",
+      "ibnrSuffix": 12666,
+      "ibnr": 8012666,
+      "verbund": "VBB"
+    },
+    "PA": {
+      "name": "Passau Hbf",
+      "ibnrSuffix": 298,
+      "ibnr": 8000298,
+      "verbund": "VLP"
+    },
+    "PB": {
+      "name": "Paderborn Hbf",
+      "ibnrSuffix": 297,
+      "ibnr": 8000297,
+      "verbund": "HST"
+    },
+    "PE": {
+      "name": "Peine",
+      "ibnrSuffix": 4760,
+      "ibnr": 8004760,
+      "verbund": "VRB"
+    },
+    "PEG": {
+      "name": "Pegnitz",
+      "ibnrSuffix": 4759,
+      "ibnr": 8004759,
+      "verbund": "VGN"
+    },
+    "PEGA": {
+      "name": "Pegau",
+      "ibnrSuffix": 10269,
+      "ibnr": 8010269,
+      "verbund": "MDV"
+    },
+    "PF": {
+      "name": "Pforzheim Hbf",
+      "ibnrSuffix": 299,
+      "ibnr": 8000299,
+      "verbund": "VPE"
+    },
+    "PIR": {
+      "name": "Pirna",
+      "ibnrSuffix": 10272,
+      "ibnr": 8010272,
+      "verbund": "VVO"
+    },
+    "PL": {
+      "name": "Plauen(Vogtl) ob Bf",
+      "ibnrSuffix": 10275,
+      "ibnr": 8010275,
+      "verbund": "VVV"
+    },
+    "PLA": {
+      "name": "Plaaz",
+      "ibnrSuffix": 10273,
+      "ibnr": 8010273,
+      "verbund": "VVW"
+    },
+    "PLAT": {
+      "name": "Plattling",
+      "ibnrSuffix": 301,
+      "ibnr": 8000301,
+      "verbund": null
+    },
+    "PLO": {
+      "name": "Plochingen",
+      "ibnrSuffix": 302,
+      "ibnr": 8000302,
+      "verbund": "VVS"
+    },
+    "PLTH": {
+      "name": "Plaue(Thür)",
+      "ibnrSuffix": 10274,
+      "ibnr": 8010274,
+      "verbund": null
+    },
+    "PPIR": {
+      "name": "Potsdam Pirschheide",
+      "ibnrSuffix": 10279,
+      "ibnr": 8010279,
+      "verbund": "VBB"
+    },
+    "PRIB": {
+      "name": "Priemerburg",
+      "ibnrSuffix": 10284,
+      "ibnr": 8010284,
+      "verbund": "VVW"
+    },
+    "PRIE": {
+      "name": "Priestewitz",
+      "ibnrSuffix": 10285,
+      "ibnr": 8010285,
+      "verbund": "VVO"
+    },
+    "PRO": {
+      "name": "Probstzella",
+      "ibnrSuffix": 10288,
+      "ibnr": 8010288,
+      "verbund": "VMT"
+    },
+    "PRWK": {
+      "name": "Pritzwalk",
+      "ibnrSuffix": 10287,
+      "ibnr": 8010287,
+      "verbund": "VBB"
+    },
+    "PS": {
+      "name": "Pirmasens Nord",
+      "ibnrSuffix": 876,
+      "ibnr": 8000876,
+      "verbund": "VRN"
+    },
+    "PULS": {
+      "name": "Pulsnitz",
+      "ibnrSuffix": 12685,
+      "ibnr": 8012685,
+      "verbund": "VVO"
+    },
+    "PUMS": {
+      "name": "Puttgarden(MS)",
+      "ibnrSuffix": 79,
+      "ibnr": 8000079,
+      "verbund": null
+    },
+    "PUTT": {
+      "name": "Puttgarden",
+      "ibnrSuffix": 4903,
+      "ibnr": 8004903,
+      "verbund": "SHT"
+    },
+    "PW": {
+      "name": "Pasewalk",
+      "ibnrSuffix": 10268,
+      "ibnr": 8010268,
+      "verbund": null
+    },
+    "PZ": {
+      "name": "Prenzlau",
+      "ibnrSuffix": 10282,
+      "ibnr": 8010282,
+      "verbund": "VBB"
+    },
+    "QFT": {
+      "name": "Querfurt",
+      "ibnrSuffix": 10291,
+      "ibnr": 8010291,
+      "verbund": "MDV"
+    },
+    "QLB": {
+      "name": "Quedlinburg",
+      "ibnrSuffix": 10290,
+      "ibnr": 8010290,
+      "verbund": null
+    },
+    "R": {
+      "name": "Regensburg Hbf",
+      "ibnrSuffix": 309,
+      "ibnr": 8000309,
+      "verbund": null
+    },
+    "RA": {
+      "name": "Rastatt",
+      "ibnrSuffix": 306,
+      "ibnr": 8000306,
+      "verbund": "KVV"
+    },
+    "RAT": {
+      "name": "Ratingen Ost",
+      "ibnrSuffix": 4948,
+      "ibnr": 8004948,
+      "verbund": "VRR"
+    },
+    "RCOL": {
+      "name": "Reichenbach(Ol)",
+      "ibnrSuffix": 12738,
+      "ibnr": 8012738,
+      "verbund": "VON"
+    },
+    "RCVO": {
+      "name": "Reichenbach(V) o Bf",
+      "ibnrSuffix": 12739,
+      "ibnr": 8012739,
+      "verbund": "VVV"
+    },
+    "RD": {
+      "name": "Rendsburg",
+      "ibnrSuffix": 312,
+      "ibnr": 8000312,
+      "verbund": "SHT"
+    },
+    "RDW": {
+      "name": "Radebeul-Kötzschenb",
+      "ibnrSuffix": 10293,
+      "ibnr": 8010293,
+      "verbund": "VVO"
+    },
+    "RE": {
+      "name": "Recklinghausen Hbf",
+      "ibnrSuffix": 307,
+      "ibnr": 8000307,
+      "verbund": "VRR"
+    },
+    "REM": {
+      "name": "Remagen",
+      "ibnrSuffix": 310,
+      "ibnr": 8000310,
+      "verbund": "VRM"
+    },
+    "RENN": {
+      "name": "Renningen",
+      "ibnrSuffix": 313,
+      "ibnr": 8000313,
+      "verbund": "VVS"
+    },
+    "RHED": {
+      "name": "Rheda-Wiedenbrück",
+      "ibnrSuffix": 315,
+      "ibnr": 8000315,
+      "verbund": "OWL"
+    },
+    "RHEI": {
+      "name": "Rheine",
+      "ibnrSuffix": 316,
+      "ibnr": 8000316,
+      "verbund": "VGM"
+    },
+    "RHH": {
+      "name": "Rheinhausen",
+      "ibnrSuffix": 317,
+      "ibnr": 8000317,
+      "verbund": "VRR"
+    },
+    "RIE": {
+      "name": "Riesa",
+      "ibnrSuffix": 10297,
+      "ibnr": 8010297,
+      "verbund": "VVO"
+    },
+    "RN": {
+      "name": "Rathenow",
+      "ibnrSuffix": 10296,
+      "ibnr": 8010296,
+      "verbund": "VBB"
+    },
+    "RO": {
+      "name": "Rosenheim",
+      "ibnrSuffix": 320,
+      "ibnr": 8000320,
+      "verbund": "MVV"
+    },
+    "ROBL": {
+      "name": "Röblingen am See",
+      "ibnrSuffix": 10299,
+      "ibnr": 8010299,
+      "verbund": null
+    },
+    "ROHR": {
+      "name": "Rohrbach(Saar)",
+      "ibnrSuffix": 319,
+      "ibnr": 8000319,
+      "verbund": "SVV"
+    },
+    "ROIL": {
+      "name": "Rohrbach(Ilm)",
+      "ibnrSuffix": 256,
+      "ibnr": 8000256,
+      "verbund": null
+    },
+    "RONN": {
+      "name": "Ronneburg(Thür)",
+      "ibnrSuffix": 10301,
+      "ibnr": 8010301,
+      "verbund": null
+    },
+    "ROTT": {
+      "name": "Rottenbach",
+      "ibnrSuffix": 10305,
+      "ibnr": 8010305,
+      "verbund": "VMT"
+    },
+    "ROW": {
+      "name": "Rotenburg(Wümme)",
+      "ibnrSuffix": 321,
+      "ibnr": 8000321,
+      "verbund": "VBN"
+    },
+    "RS": {
+      "name": "Remscheid Hbf",
+      "ibnrSuffix": 5033,
+      "ibnr": 8005033,
+      "verbund": "VRR"
+    },
+    "RSL": {
+      "name": "Roßlau(Elbe)",
+      "ibnrSuffix": 10302,
+      "ibnr": 8010302,
+      "verbund": "MDV"
+    },
+    "RT": {
+      "name": "Reutlingen Hbf",
+      "ibnrSuffix": 314,
+      "ibnr": 8000314,
+      "verbund": "NAL"
+    },
+    "RU": {
+      "name": "Rudolstadt(Thür)",
+      "ibnrSuffix": 10306,
+      "ibnr": 8010306,
+      "verbund": "VMT"
+    },
+    "RUHL": {
+      "name": "Ruhland",
+      "ibnrSuffix": 10308,
+      "ibnr": 8010308,
+      "verbund": "VBB"
+    },
+    "RW": {
+      "name": "Rottweil",
+      "ibnrSuffix": 322,
+      "ibnr": 8000322,
+      "verbund": "MOV"
+    },
+    "RY": {
+      "name": "Rheydt Hbf",
+      "ibnrSuffix": 318,
+      "ibnr": 8000318,
+      "verbund": "VRR"
+    },
+    "S": {
+      "name": "Stuttgart Hbf",
+      "ibnrSuffix": 96,
+      "ibnr": 8000096,
+      "verbund": "VVS"
+    },
+    "SAD": {
+      "name": "Schwandorf",
+      "ibnrSuffix": 27,
+      "ibnr": 8000027,
+      "verbund": "VLC"
+    },
+    "SALZ": {
+      "name": "Salzburg Hbf",
+      "ibnrSuffix": 5263,
+      "ibnr": 8005263,
+      "verbund": null
+    },
+    "SAW": {
+      "name": "Salzwedel",
+      "ibnrSuffix": 10310,
+      "ibnr": 8010310,
+      "verbund": null
+    },
+    "SB": {
+      "name": "Saarbrücken Hbf",
+      "ibnrSuffix": 323,
+      "ibnr": 8000323,
+      "verbund": "SVV"
+    },
+    "SBC": {
+      "name": "Stuttgart-Bad Cannst",
+      "ibnrSuffix": 5769,
+      "ibnr": 8005769,
+      "verbund": "VVS"
+    },
+    "SBG": {
+      "name": "Strasburg(Uckerm)",
+      "ibnrSuffix": 10339,
+      "ibnr": 8010339,
+      "verbund": null
+    },
+    "SBK": {
+      "name": "Schönebeck(Elbe)",
+      "ibnrSuffix": 10318,
+      "ibnr": 8010318,
+      "verbund": "MAR"
+    },
+    "SCHG": {
+      "name": "Schöna(Gr)",
+      "ibnrSuffix": 10316,
+      "ibnr": 8010316,
+      "verbund": null
+    },
+    "SCHH": {
+      "name": "Schaffhausen",
+      "ibnrSuffix": 24,
+      "ibnr": 8000024,
+      "verbund": null
+    },
+    "SCHL": {
+      "name": "Schlüchtern",
+      "ibnrSuffix": 891,
+      "ibnr": 8000891,
+      "verbund": "RMV"
+    },
+    "SCHM": {
+      "name": "Schwelm",
+      "ibnrSuffix": 33,
+      "ibnr": 8000033,
+      "verbund": "VRR"
+    },
+    "SCHW": {
+      "name": "Schwerte(Ruhr)",
+      "ibnrSuffix": 37,
+      "ibnr": 8000037,
+      "verbund": "VRL"
+    },
+    "SDH": {
+      "name": "Sondershausen",
+      "ibnrSuffix": 10329,
+      "ibnr": 8010329,
+      "verbund": null
+    },
+    "SDL": {
+      "name": "Stendal Hbf",
+      "ibnrSuffix": 10334,
+      "ibnr": 8010334,
+      "verbund": null
+    },
+    "SE": {
+      "name": "Bad Segeberg",
+      "ibnrSuffix": 751,
+      "ibnr": 8000751,
+      "verbund": "SHT"
+    },
+    "SECK": {
+      "name": "Seckach",
+      "ibnrSuffix": 42,
+      "ibnr": 8000042,
+      "verbund": "VRN"
+    },
+    "SEES": {
+      "name": "Seesen",
+      "ibnrSuffix": 43,
+      "ibnr": 8000043,
+      "verbund": "VRB"
+    },
+    "SFB": {
+      "name": "Senftenberg",
+      "ibnrSuffix": 10327,
+      "ibnr": 8010327,
+      "verbund": "VBB"
+    },
+    "SFT": {
+      "name": "Staßfurt",
+      "ibnrSuffix": 10332,
+      "ibnr": 8010332,
+      "verbund": "MAR"
+    },
+    "SG": {
+      "name": "Solingen Hbf",
+      "ibnrSuffix": 87,
+      "ibnr": 8000087,
+      "verbund": "VRR"
+    },
+    "SGH": {
+      "name": "Sangerhausen",
+      "ibnrSuffix": 10312,
+      "ibnr": 8010312,
+      "verbund": null
+    },
+    "SGM": {
+      "name": "Schwäbisch Gmünd",
+      "ibnrSuffix": 329,
+      "ibnr": 8000329,
+      "verbund": "OAM"
+    },
+    "SHA": {
+      "name": "Schwäb.Hall-Hessent",
+      "ibnrSuffix": 330,
+      "ibnr": 8000330,
+      "verbund": "VSH"
+    },
+    "SHL": {
+      "name": "Suhl",
+      "ibnrSuffix": 10345,
+      "ibnr": 8010345,
+      "verbund": null
+    },
+    "SHS": {
+      "name": "Schönhausen(Elbe)",
+      "ibnrSuffix": 10321,
+      "ibnr": 8010321,
+      "verbund": null
+    },
+    "SI": {
+      "name": "Siegen Hbf",
+      "ibnrSuffix": 46,
+      "ibnr": 8000046,
+      "verbund": "VGW"
+    },
+    "SIF": {
+      "name": "Schifferstadt",
+      "ibnrSuffix": 326,
+      "ibnr": 8000326,
+      "verbund": "VRN"
+    },
+    "SIG": {
+      "name": "Sigmaringen",
+      "ibnrSuffix": 69,
+      "ibnr": 8000069,
+      "verbund": "NAL"
+    },
+    "SIGB": {
+      "name": "Siegburg/Bonn",
+      "ibnrSuffix": 5556,
+      "ibnr": 8005556,
+      "verbund": "VRS"
+    },
+    "SIHA": {
+      "name": "Siershahn",
+      "ibnrSuffix": 60,
+      "ibnr": 8000060,
+      "verbund": null
+    },
+    "SIMB": {
+      "name": "Simbach(Inn)",
+      "ibnrSuffix": 72,
+      "ibnr": 8000072,
+      "verbund": "VRI"
+    },
+    "SIN": {
+      "name": "Singen(Hohentwiel)",
+      "ibnrSuffix": 73,
+      "ibnr": 8000073,
+      "verbund": "VHB"
+    },
+    "SINS": {
+      "name": "Sinsheim(Elsenz) Hbf",
+      "ibnrSuffix": 5578,
+      "ibnr": 8005578,
+      "verbund": "VRN"
+    },
+    "SLB": {
+      "name": "Sandersleben(Anh)",
+      "ibnrSuffix": 10311,
+      "ibnr": 8010311,
+      "verbund": "MAR"
+    },
+    "SLF": {
+      "name": "Saalfeld(Saale)",
+      "ibnrSuffix": 10309,
+      "ibnr": 8010309,
+      "verbund": "VMT"
+    },
+    "SLN": {
+      "name": "Schmölln(Thür)",
+      "ibnrSuffix": 12889,
+      "ibnr": 8012889,
+      "verbund": "MDV"
+    },
+    "SLZ": {
+      "name": "Bad Salzungen",
+      "ibnrSuffix": 10021,
+      "ibnr": 8010021,
+      "verbund": null
+    },
+    "SM": {
+      "name": "Schmalkalden",
+      "ibnrSuffix": 10315,
+      "ibnr": 8010315,
+      "verbund": null
+    },
+    "SN": {
+      "name": "Schwerin Hbf",
+      "ibnrSuffix": 10324,
+      "ibnr": 8010324,
+      "verbund": null
+    },
+    "SO": {
+      "name": "Soest",
+      "ibnrSuffix": 76,
+      "ibnr": 8000076,
+      "verbund": "VRL"
+    },
+    "SOEM": {
+      "name": "Sömmerda",
+      "ibnrSuffix": 10328,
+      "ibnr": 8010328,
+      "verbund": "VMT"
+    },
+    "SOL": {
+      "name": "Soltau(Han)",
+      "ibnrSuffix": 88,
+      "ibnr": 8000088,
+      "verbund": "HVV"
+    },
+    "SON": {
+      "name": "Sonneberg(Thür)Hbf",
+      "ibnrSuffix": 13008,
+      "ibnr": 8013008,
+      "verbund": "VGN"
+    },
+    "SPAI": {
+      "name": "Spaichingen",
+      "ibnrSuffix": 5616,
+      "ibnr": 8005616,
+      "verbund": "MOV"
+    },
+    "SR": {
+      "name": "Straubing",
+      "ibnrSuffix": 95,
+      "ibnr": 8000095,
+      "verbund": null
+    },
+    "STD": {
+      "name": "Stade",
+      "ibnrSuffix": 89,
+      "ibnr": 8000089,
+      "verbund": "HVV"
+    },
+    "STEI": {
+      "name": "Steinach(b Rothenb)",
+      "ibnrSuffix": 91,
+      "ibnr": 8000091,
+      "verbund": "VGN"
+    },
+    "STF": {
+      "name": "Straußfurt",
+      "ibnrSuffix": 10342,
+      "ibnr": 8010342,
+      "verbund": null
+    },
+    "STHM": {
+      "name": "Glauburg-Stockheim",
+      "ibnrSuffix": 347,
+      "ibnr": 8000347,
+      "verbund": "RMV"
+    },
+    "STOL": {
+      "name": "Stolpen",
+      "ibnrSuffix": 13057,
+      "ibnr": 8013057,
+      "verbund": "VVO"
+    },
+    "SW": {
+      "name": "Schweinfurt Hbf",
+      "ibnrSuffix": 32,
+      "ibnr": 8000032,
+      "verbund": "NVM"
+    },
+    "SWAA": {
+      "name": "Schwaan",
+      "ibnrSuffix": 10322,
+      "ibnr": 8010322,
+      "verbund": "VVW"
+    },
+    "SWB": {
+      "name": "Schwarzenberg(Erzg)",
+      "ibnrSuffix": 10323,
+      "ibnr": 8010323,
+      "verbund": "VMS"
+    },
+    "SZRI": {
+      "name": "Salzgitter-Ringelh.",
+      "ibnrSuffix": 325,
+      "ibnr": 8000325,
+      "verbund": "VRB"
+    },
+    "TANG": {
+      "name": "Tantow(Gr)",
+      "ibnrSuffix": 10346,
+      "ibnr": 8010346,
+      "verbund": null
+    },
+    "TBZ": {
+      "name": "Treuenbrietzen",
+      "ibnrSuffix": 13145,
+      "ibnr": 8013145,
+      "verbund": "VBB"
+    },
+    "TEL": {
+      "name": "Teltow",
+      "ibnrSuffix": 13100,
+      "ibnr": 8013100,
+      "verbund": "VBB"
+    },
+    "TEU": {
+      "name": "Teuchern",
+      "ibnrSuffix": 10349,
+      "ibnr": 8010349,
+      "verbund": "MDV"
+    },
+    "THEM": {
+      "name": "Themar",
+      "ibnrSuffix": 10350,
+      "ibnr": 8010350,
+      "verbund": null
+    },
+    "THH": {
+      "name": "Thalheim(Erzgeb)",
+      "ibnrSuffix": 13113,
+      "ibnr": 8013113,
+      "verbund": "VMS"
+    },
+    "TP": {
+      "name": "Templin",
+      "ibnrSuffix": 10347,
+      "ibnr": 8010347,
+      "verbund": "VBB"
+    },
+    "TR": {
+      "name": "Trier Hbf",
+      "ibnrSuffix": 134,
+      "ibnr": 8000134,
+      "verbund": "VRT"
+    },
+    "TREU": {
+      "name": "Treuchtlingen",
+      "ibnrSuffix": 122,
+      "ibnr": 8000122,
+      "verbund": "VGN"
+    },
+    "TREY": {
+      "name": "Treysa",
+      "ibnrSuffix": 129,
+      "ibnr": 8000129,
+      "verbund": "NVV"
+    },
+    "TRIP": {
+      "name": "Triptis",
+      "ibnrSuffix": 10352,
+      "ibnr": 8010352,
+      "verbund": "VMT"
+    },
+    "TROI": {
+      "name": "Troisdorf",
+      "ibnrSuffix": 135,
+      "ibnr": 8000135,
+      "verbund": "VRS"
+    },
+    "TRW": {
+      "name": "Trier West",
+      "ibnrSuffix": 5906,
+      "ibnr": 8005906,
+      "verbund": "VRT"
+    },
+    "TS": {
+      "name": "Traunstein",
+      "ibnrSuffix": 116,
+      "ibnr": 8000116,
+      "verbund": null
+    },
+    "TUE": {
+      "name": "Tübingen Hbf",
+      "ibnrSuffix": 141,
+      "ibnr": 8000141,
+      "verbund": "NAL"
+    },
+    "TUEH": {
+      "name": "Türkheim(Bay)Bf",
+      "ibnrSuffix": 144,
+      "ibnr": 8000144,
+      "verbund": null
+    },
+    "TUEM": {
+      "name": "Türkismühle",
+      "ibnrSuffix": 154,
+      "ibnr": 8000154,
+      "verbund": "SVV"
+    },
+    "TUT": {
+      "name": "Tuttlingen",
+      "ibnrSuffix": 163,
+      "ibnr": 8000163,
+      "verbund": "MOV"
+    },
+    "UCKR": {
+      "name": "Luckau-Uckro",
+      "ibnrSuffix": 10353,
+      "ibnr": 8010353,
+      "verbund": "VBB"
+    },
+    "UE": {
+      "name": "Uelzen",
+      "ibnrSuffix": 168,
+      "ibnr": 8000168,
+      "verbund": null
+    },
+    "UL": {
+      "name": "Ulm Hbf",
+      "ibnrSuffix": 170,
+      "ibnr": 8000170,
+      "verbund": "DIN"
+    },
+    "UN": {
+      "name": "Unna",
+      "ibnrSuffix": 171,
+      "ibnr": 8000171,
+      "verbund": "VRL"
+    },
+    "VAI": {
+      "name": "Vaihingen(Enz)",
+      "ibnrSuffix": 6053,
+      "ibnr": 8006053,
+      "verbund": "VVS"
+    },
+    "VER": {
+      "name": "Verden(Aller)",
+      "ibnrSuffix": 6076,
+      "ibnr": 8006076,
+      "verbund": "VBN"
+    },
+    "VIE": {
+      "name": "Viersen",
+      "ibnrSuffix": 174,
+      "ibnr": 8000174,
+      "verbund": "VRR"
+    },
+    "VIEN": {
+      "name": "Vienenburg",
+      "ibnrSuffix": 364,
+      "ibnr": 8000364,
+      "verbund": "VRB"
+    },
+    "VK": {
+      "name": "Völklingen",
+      "ibnrSuffix": 175,
+      "ibnr": 8000175,
+      "verbund": "SVV"
+    },
+    "VS": {
+      "name": "Villingen(Schwarzw)",
+      "ibnrSuffix": 366,
+      "ibnr": 8000366,
+      "verbund": "MOV"
+    },
+    "W": {
+      "name": "Wuppertal Hbf",
+      "ibnrSuffix": 266,
+      "ibnr": 8000266,
+      "verbund": "VRR"
+    },
+    "WAB": {
+      "name": "Wabern(Bz Kassel)",
+      "ibnrSuffix": 368,
+      "ibnr": 8000368,
+      "verbund": "NVV"
+    },
+    "WAF": {
+      "name": "Warendorf",
+      "ibnrSuffix": 6206,
+      "ibnr": 8006206,
+      "verbund": "VGM"
+    },
+    "WAL": {
+      "name": "Wallau(Lahn)",
+      "ibnrSuffix": 187,
+      "ibnr": 8000187,
+      "verbund": "RMV"
+    },
+    "WALK": {
+      "name": "Walkenried",
+      "ibnrSuffix": 6172,
+      "ibnr": 8006172,
+      "verbund": "VSN"
+    },
+    "WAN": {
+      "name": "He.-Wanne-Eickel Hbf",
+      "ibnrSuffix": 192,
+      "ibnr": 8000192,
+      "verbund": "VRR"
+    },
+    "WAR": {
+      "name": "Warburg(Westf)",
+      "ibnrSuffix": 196,
+      "ibnr": 8000196,
+      "verbund": "HST"
+    },
+    "WB": {
+      "name": "Luth. Wittenberg Hbf",
+      "ibnrSuffix": 10222,
+      "ibnr": 8010222,
+      "verbund": "MDV"
+    },
+    "WBE": {
+      "name": "Wittenberge",
+      "ibnrSuffix": 10382,
+      "ibnr": 8010382,
+      "verbund": "VBB"
+    },
+    "WBG": {
+      "name": "Wiesenburg(Mark)",
+      "ibnrSuffix": 10376,
+      "ibnr": 8010376,
+      "verbund": "VBB"
+    },
+    "WBR": {
+      "name": "Wüstenbrand",
+      "ibnrSuffix": 10388,
+      "ibnr": 8010388,
+      "verbund": "VMS"
+    },
+    "WDA": {
+      "name": "Werdau",
+      "ibnrSuffix": 10372,
+      "ibnr": 8010372,
+      "verbund": "VMS"
+    },
+    "WDH": {
+      "name": "Waldheim",
+      "ibnrSuffix": 10359,
+      "ibnr": 8010359,
+      "verbund": "MDV"
+    },
+    "WE": {
+      "name": "Weimar",
+      "ibnrSuffix": 10366,
+      "ibnr": 8010366,
+      "verbund": "VMT"
+    },
+    "WEB": {
+      "name": "Westerburg",
+      "ibnrSuffix": 245,
+      "ibnr": 8000245,
+      "verbund": null
+    },
+    "WEET": {
+      "name": "Weetzen",
+      "ibnrSuffix": 342,
+      "ibnr": 8000342,
+      "verbund": "GVH"
+    },
+    "WEID": {
+      "name": "Weida",
+      "ibnrSuffix": 10365,
+      "ibnr": 8010365,
+      "verbund": "VMT"
+    },
+    "WEIL": {
+      "name": "Weil der Stadt",
+      "ibnrSuffix": 6271,
+      "ibnr": 8006271,
+      "verbund": "VVS"
+    },
+    "WEIN": {
+      "name": "Weinheim(Bergstr)Hbf",
+      "ibnrSuffix": 377,
+      "ibnr": 8000377,
+      "verbund": "VRN"
+    },
+    "WEL": {
+      "name": "Weilburg",
+      "ibnrSuffix": 218,
+      "ibnr": 8000218,
+      "verbund": "RMV"
+    },
+    "WEN": {
+      "name": "Weiden(Oberpf)",
+      "ibnrSuffix": 204,
+      "ibnr": 8000204,
+      "verbund": "VGN"
+    },
+    "WERH": {
+      "name": "Werder(Havel)",
+      "ibnrSuffix": 10373,
+      "ibnr": 8010373,
+      "verbund": "VBB"
+    },
+    "WERL": {
+      "name": "Werl",
+      "ibnrSuffix": 6342,
+      "ibnr": 8006342,
+      "verbund": "VRL"
+    },
+    "WERN": {
+      "name": "Werneuchen",
+      "ibnrSuffix": 13285,
+      "ibnr": 8013285,
+      "verbund": "VBB"
+    },
+    "WERT": {
+      "name": "Wertheim",
+      "ibnrSuffix": 231,
+      "ibnr": 8000231,
+      "verbund": "VRN"
+    },
+    "WES": {
+      "name": "Wesel",
+      "ibnrSuffix": 242,
+      "ibnr": 8000242,
+      "verbund": "VRR"
+    },
+    "WEST": {
+      "name": "Westerland(Sylt)",
+      "ibnrSuffix": 6369,
+      "ibnr": 8006369,
+      "verbund": "SHT"
+    },
+    "WETZ": {
+      "name": "Wetzlar",
+      "ibnrSuffix": 383,
+      "ibnr": 8000383,
+      "verbund": "RMV"
+    },
+    "WF": {
+      "name": "Wolfenbüttel",
+      "ibnrSuffix": 255,
+      "ibnr": 8000255,
+      "verbund": "VRB"
+    },
+    "WHSN": {
+      "name": "Wernshausen",
+      "ibnrSuffix": 10375,
+      "ibnr": 8010375,
+      "verbund": null
+    },
+    "WI": {
+      "name": "Wiesbaden Hbf",
+      "ibnrSuffix": 250,
+      "ibnr": 8000250,
+      "verbund": "RMV"
+    },
+    "WIBI": {
+      "name": "Wiesbaden-Biebrich",
+      "ibnrSuffix": 288,
+      "ibnr": 8000288,
+      "verbund": "RMV"
+    },
+    "WINN": {
+      "name": "Winnweiler",
+      "ibnrSuffix": 6483,
+      "ibnr": 8006483,
+      "verbund": "VRN"
+    },
+    "WIT": {
+      "name": "Witten Hbf",
+      "ibnrSuffix": 251,
+      "ibnr": 8000251,
+      "verbund": "VRR"
+    },
+    "WITT": {
+      "name": "Wittingen",
+      "ibnrSuffix": 344,
+      "ibnr": 8000344,
+      "verbund": "VRB"
+    },
+    "WIWA": {
+      "name": "Wiesloch-Walldorf",
+      "ibnrSuffix": 6421,
+      "ibnr": 8006421,
+      "verbund": "VRN"
+    },
+    "WK": {
+      "name": "Wittstock(Dosse)",
+      "ibnrSuffix": 10384,
+      "ibnr": 8010384,
+      "verbund": "VBB"
+    },
+    "WM": {
+      "name": "Weilheim(Oberbay)",
+      "ibnrSuffix": 220,
+      "ibnr": 8000220,
+      "verbund": "MVV"
+    },
+    "WN": {
+      "name": "Waiblingen",
+      "ibnrSuffix": 180,
+      "ibnr": 8000180,
+      "verbund": "VVS"
+    },
+    "WO": {
+      "name": "Worms Hbf",
+      "ibnrSuffix": 257,
+      "ibnr": 8000257,
+      "verbund": "VRN"
+    },
+    "WOB": {
+      "name": "Wolfsburg Hbf",
+      "ibnrSuffix": 6552,
+      "ibnr": 8006552,
+      "verbund": "VRB"
+    },
+    "WOE": {
+      "name": "Wörth(Rhein)",
+      "ibnrSuffix": 254,
+      "ibnr": 8000254,
+      "verbund": "KVV"
+    },
+    "WRN": {
+      "name": "Waren(Müritz)",
+      "ibnrSuffix": 10361,
+      "ibnr": 8010361,
+      "verbund": null
+    },
+    "WSF": {
+      "name": "Weißenfels",
+      "ibnrSuffix": 10368,
+      "ibnr": 8010368,
+      "verbund": "MDV"
+    },
+    "WTH": {
+      "name": "Wilthen",
+      "ibnrSuffix": 10380,
+      "ibnr": 8010380,
+      "verbund": "VON"
+    },
+    "WTL": {
+      "name": "Wittlich Hbf",
+      "ibnrSuffix": 379,
+      "ibnr": 8000379,
+      "verbund": "VRT"
+    },
+    "WUE": {
+      "name": "Würzburg Hbf",
+      "ibnrSuffix": 260,
+      "ibnr": 8000260,
+      "verbund": "NVM"
+    },
+    "WUED": {
+      "name": "Wünschendorf(Elst.)",
+      "ibnrSuffix": 10387,
+      "ibnr": 8010387,
+      "verbund": null
+    },
+    "WUM": {
+      "name": "Wustermark",
+      "ibnrSuffix": 10389,
+      "ibnr": 8010389,
+      "verbund": "VBB"
+    },
+    "WUN": {
+      "name": "Wunsiedel-Holenbrunn",
+      "ibnrSuffix": 173,
+      "ibnr": 8000173,
+      "verbund": "VGN"
+    },
+    "WUNS": {
+      "name": "Wunstorf",
+      "ibnrSuffix": 268,
+      "ibnr": 8000268,
+      "verbund": "GVH"
+    },
+    "WWI": {
+      "name": "Weilerswist",
+      "ibnrSuffix": 6280,
+      "ibnr": 8006280,
+      "verbund": "VRS"
+    },
+    "WZN": {
+      "name": "Wriezen",
+      "ibnrSuffix": 10386,
+      "ibnr": 8010386,
+      "verbund": "VBB"
+    },
+    "Z": {
+      "name": "Zwickau(Sachs)Hbf",
+      "ibnrSuffix": 10397,
+      "ibnr": 8010397,
+      "verbund": "VMS"
+    },
+    "ZE": {
+      "name": "Zerbst/Anhalt",
+      "ibnrSuffix": 13389,
+      "ibnr": 8013389,
+      "verbund": "MDV"
+    },
+    "ZEUL": {
+      "name": "Zeulenroda unt Bf",
+      "ibnrSuffix": 13396,
+      "ibnr": 8013396,
+      "verbund": null
+    },
+    "ZGGR": {
+      "name": "Zgorzelec(Gr)",
+      "ibnrSuffix": 10132,
+      "ibnr": 8010132,
+      "verbund": null
+    },
+    "ZI": {
+      "name": "Zittau",
+      "ibnrSuffix": 10393,
+      "ibnr": 8010393,
+      "verbund": "VON"
+    },
+    "ZME": {
+      "name": "Zella-Mehlis",
+      "ibnrSuffix": 10391,
+      "ibnr": 8010391,
+      "verbund": null
+    },
+    "ZS": {
+      "name": "Zossen",
+      "ibnrSuffix": 10395,
+      "ibnr": 8010395,
+      "verbund": "VBB"
+    },
+    "ZZ": {
+      "name": "Zeitz",
+      "ibnrSuffix": 10390,
+      "ibnr": 8010390,
+      "verbund": "MDV"
+    }
+  }
+}

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Wegevorschrift</title>
+    <meta
+      name="description"
+      content="Decode, explain and map the route conditions (Wegevorschrift) on Deutsche Bahn tickets - fully in your browser."
+    />
+  </head>
+  <body>
+    <div id="app">
+      <a class="skip-link" href="#main-content" data-i18n="app.skipToContent"
+        >Zum Inhalt springen</a
+      >
+
+      <header class="app-header">
+        <div class="brand">
+          <h1 data-i18n="app.title">Wegevorschrift</h1>
+          <p data-i18n="app.subtitle">Streckenbindung auf DB-Fahrkarten entschlüsseln</p>
+        </div>
+        <label class="language">
+          <span class="visually-hidden" data-i18n="app.language">Sprache</span>
+          <select id="language-select"></select>
+        </label>
+      </header>
+
+      <main class="layout" id="main-content">
+        <div class="column column-left">
+          <section class="card">
+            <div class="field-head">
+              <label class="field-label" for="wegetext-input" data-i18n="input.label"
+                >Wegetext (Via-Angabe)</label
+              >
+              <button
+                id="clear-input"
+                type="button"
+                class="link-button"
+                hidden
+                data-i18n="input.clear"
+              ></button>
+            </div>
+            <textarea
+              id="wegetext-input"
+              rows="2"
+              spellcheck="false"
+              autocapitalize="off"
+              autocomplete="off"
+              data-i18n-placeholder="input.placeholder"
+            ></textarea>
+            <p id="gazetteer-status" class="hint" hidden data-i18n="gazetteer.loading"></p>
+            <p class="hint" data-i18n="input.hint"></p>
+
+            <div class="examples">
+              <span class="examples-label" data-i18n="input.examples">Beispiele</span>
+              <ul id="example-list"></ul>
+            </div>
+
+            <div class="od-grid">
+              <label class="field">
+                <span data-i18n="input.origin">Start (optional)</span>
+                <input
+                  id="origin-input"
+                  type="text"
+                  list="station-options"
+                  autocomplete="off"
+                  data-i18n-placeholder="input.originPlaceholder"
+                />
+              </label>
+              <label class="field">
+                <span data-i18n="input.destination">Ziel (optional)</span>
+                <input
+                  id="destination-input"
+                  type="text"
+                  list="station-options"
+                  autocomplete="off"
+                  data-i18n-placeholder="input.destinationPlaceholder"
+                />
+              </label>
+            </div>
+            <datalist id="station-options"></datalist>
+
+            <div id="diagnostics" class="diagnostics" aria-live="polite"></div>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <h2 data-i18n="result.title">Ergebnis</h2>
+              <div class="actions">
+                <button id="copy-ast" type="button" data-i18n="result.copyAst"></button>
+                <button id="copy-resolved" type="button" data-i18n="result.copyResolved"></button>
+                <button id="copy-link" type="button" data-i18n="result.copyLink"></button>
+              </div>
+            </div>
+            <div id="copy-status" class="visually-hidden" role="status" aria-live="polite"></div>
+            <h3 class="section-label" data-i18n="result.reading">Lesart</h3>
+            <p id="result-sentence" class="sentence"></p>
+            <h3
+              id="segments-label"
+              class="section-label"
+              data-i18n="result.segments"
+              hidden
+            >
+              Einzelabschnitte
+            </h3>
+            <div id="result-segments" class="segments"></div>
+          </section>
+        </div>
+
+        <div class="column column-right">
+          <section class="card map-card">
+            <div class="card-head">
+              <h2 data-i18n="map.title">Erlaubter Korridor</h2>
+            </div>
+            <div class="map-area">
+              <div id="map" hidden tabindex="-1" data-i18n-aria-label="map.title"></div>
+              <div
+                id="map-consent"
+                class="map-consent"
+                role="region"
+                aria-labelledby="map-consent-title"
+              >
+                <h3 id="map-consent-title" data-i18n="map.consent.title"></h3>
+                <p data-i18n="map.consent.text"></p>
+                <p class="hint">
+                  <span data-i18n="map.consent.providers"></span>
+                  <a
+                    href="https://wiki.osmfoundation.org/wiki/Privacy_Policy"
+                    target="_blank"
+                    rel="noopener"
+                    >OpenStreetMap Foundation</a
+                  >
+                  ·
+                  <a
+                    href="https://www.openrailwaymap.org/imprint-en.html"
+                    target="_blank"
+                    rel="noopener"
+                    >OpenRailwayMap</a
+                  >
+                </p>
+                <p class="hint" data-i18n="map.consent.storage"></p>
+                <div class="actions">
+                  <button
+                    id="map-consent-accept"
+                    type="button"
+                    class="primary"
+                    data-i18n="map.consent.accept"
+                  ></button>
+                  <button
+                    id="map-consent-decline"
+                    type="button"
+                    data-i18n="map.consent.decline"
+                  ></button>
+                </div>
+              </div>
+              <button
+                id="map-load"
+                type="button"
+                class="map-load"
+                hidden
+                data-i18n="map.consent.load"
+              ></button>
+            </div>
+            <p id="map-status" class="hint" hidden></p>
+            <ul class="legend" id="map-legend" hidden>
+              <li>
+                <span class="legend-line required"></span>
+                <span data-i18n="map.legend.required"></span>
+              </li>
+              <li>
+                <span class="legend-line room"></span>
+                <span data-i18n="map.legend.room"></span>
+              </li>
+              <li>
+                <span class="legend-dot"></span>
+                <span data-i18n="map.legend.station"></span>
+              </li>
+            </ul>
+            <label class="map-toggle">
+              <input type="checkbox" id="orm-toggle" disabled />
+              <span data-i18n="map.orm"></span>
+            </label>
+          </section>
+
+          <section class="card about">
+            <h2 data-i18n="about.title">Quellen &amp; Datenschutz</h2>
+            <p data-i18n="about.privacy"></p>
+            <p data-i18n="about.disclaimer"></p>
+            <h3 data-i18n="about.sources">Quellen</h3>
+            <ul>
+              <li>
+                <a href="https://www.bahn.de/agb" target="_blank" rel="noopener" data-i18n="about.db"></a>
+              </li>
+              <li>
+                <a
+                  href="https://www.openstreetmap.org/copyright"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="about.osm"
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="https://www.openrailwaymap.org/"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="about.orm"
+                ></a>
+              </li>
+            </ul>
+            <button
+              id="map-consent-reset"
+              type="button"
+              class="link-button"
+              hidden
+              data-i18n="map.consent.reset"
+            ></button>
+          </section>
+        </div>
+      </main>
+
+      <footer>
+        <p data-i18n="footer.privacy"></p>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

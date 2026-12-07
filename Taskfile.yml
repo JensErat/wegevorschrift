@@ -1,0 +1,159 @@
+version: '3'
+
+# Wegevorschrift build pipeline.
+#
+# Locally the task runner is installed as `go-task` (the `task` binary name
+# conflicts with Taskwarrior), e.g. `go-task release`. In CI the standard
+# `task` binary runs the very same file, so every task here must stay
+# non-interactive and environment independent.
+#
+# Cached downloads (official DB PDFs, OSM snapshots) live in `.cache/` and are
+# never committed. `go-task data:refresh` rebuilds them from scratch.
+
+vars:
+  VERSION:
+    sh: node -p "require('./package.json').version"
+
+tasks:
+  default:
+    desc: Show the available tasks
+    silent: true
+    cmds:
+      - |
+        echo "Wegevorschrift tasks:"
+        echo "  setup            install npm dependencies"
+        echo "  data             fetch + parse all official DB data"
+        echo "  data:leitpunkte  Leitpunktkürzel PDF -> src/data/leitpunkte.json"
+        echo "  data:stations    match Leitpunkte to OSM coordinates"
+        echo "  data:catalog     Wegetexte PDF -> .cache/generated/wegetexte.catalog.json"
+        echo "  data:citypoints  Gleichstellungen PDF -> src/data/city-points.json"
+        echo "  data:refresh     drop the cache and rebuild all data"
+        echo "  gazetteer        build international station gazetteer from cached OSM tiles"
+        echo "  gazetteer:refresh  re-download all OSM tiles (expensive)"
+        echo "  dev              start the Vite dev server"
+        echo "  test             run unit tests"
+        echo "  typecheck        TypeScript check"
+        echo "  build            production build into dist/"
+        echo "  release          test + typecheck + build + zip"
+        echo "  serve            serve the built dist/ locally"
+        echo "  ci               full pipeline as used by GitHub Actions"
+
+  setup:
+    desc: Install npm dependencies
+    cmds:
+      - npm ci
+    sources:
+      - package.json
+      - package-lock.json
+    generates:
+      - node_modules/.package-lock.json
+
+  data:leitpunkte:
+    desc: Parse the official Leitpunktkürzel PDF into src/data/leitpunkte.json
+    cmds:
+      - npx tsx tools/parse-leitpunkte.ts
+    status:
+      - test -f src/data/leitpunkte.json
+
+  data:stations:
+    desc: Match Leitpunkte to OSM station coordinates
+    deps:
+      - data:leitpunkte
+    cmds:
+      - npx tsx tools/geocode-stations.ts
+    status:
+      - test -f src/data/stations.geo.json
+
+  data:catalog:
+    desc: Fetch and parse the official Wegetexte catalog (PDF stays in .cache)
+    cmds:
+      - npx tsx tools/parse-wegetexte.ts
+    status:
+      - test -f .cache/generated/wegetexte.catalog.json
+
+  data:citypoints:
+    desc: Parse the official city collective names (Gleichstellungen PDF)
+    deps:
+      - data:leitpunkte
+    cmds:
+      - npx tsx tools/parse-city-points.ts
+    status:
+      - test -f src/data/city-points.json
+
+  data:
+    desc: Fetch and parse all official DB data
+    cmds:
+      - task: data:leitpunkte
+      - task: data:stations
+      - task: data:catalog
+      - task: data:citypoints
+
+  data:refresh:
+    desc: Drop the cache and rebuild every data file
+    cmds:
+      - rm -rf .cache
+      - task: data
+
+  gazetteer:
+    desc: Build the international station gazetteer from cached OSM tiles (fetches only missing tiles)
+    cmds:
+      - npx tsx tools/build-station-gazetteer.ts
+
+  gazetteer:refresh:
+    desc: Re-download all OSM tiles and rebuild the station gazetteer (expensive, uses the public Overpass API)
+    cmds:
+      - npx tsx tools/build-station-gazetteer.ts --refresh
+
+  fixtures:tickets:
+    desc: Extract Wegevorschriften from DB_Ticket_*.pdf into tests/fixtures/tickets.json (PDFs are not copied)
+    deps:
+      - data:leitpunkte
+    cmds:
+      - npx tsx tools/extract-ticket-fixtures.ts
+
+  dev:
+    desc: Start the Vite dev server
+    deps:
+      - data:leitpunkte
+      - data:stations
+    cmds:
+      - npm run dev
+
+  test:
+    desc: Run the unit tests
+    cmds:
+      - npm test
+
+  typecheck:
+    desc: TypeScript check
+    cmds:
+      - npm run typecheck
+
+  build:
+    desc: Production build into dist/
+    deps:
+      - data
+    cmds:
+      - npm run build
+
+  release:
+    desc: Build a deployable static release (dist/ + zip)
+    deps:
+      - test
+      - typecheck
+    cmds:
+      - task: build
+      - rm -f wegevorschrift-*.zip
+      - zip -qr wegevorschrift-{{.VERSION}}.zip dist
+      - 'echo "release: dist/ and wegevorschrift-{{.VERSION}}.zip"'
+
+  serve:
+    desc: Serve the built dist/ locally
+    cmds:
+      - npx vite preview --host 127.0.0.1
+
+  ci:
+    desc: Full pipeline as used by GitHub Actions
+    cmds:
+      - task: setup
+      - task: release

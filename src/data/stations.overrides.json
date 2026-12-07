@@ -1,0 +1,19 @@
+{
+  "schema": "stations-overrides/1",
+  "stations": {
+    "ASCH": { "name": "Ascheberg(Holst)", "lat": 54.14859, "lon": 10.34046, "osm": "node/4585243991" },
+    "ACSG": { "name": "Aachen Süd(Gr)", "lat": 50.7488625, "lon": 6.0707496, "osm": "node/4490512256" },
+    "BOK": { "name": "Berlin Ostkreuz", "lat": 52.50315, "lon": 13.46958, "osm": "node/670801913" },
+    "DFL": { "name": "Düsseldorf Flugh.", "lat": 51.29157, "lon": 6.78696, "osm": "node/3421260019" },
+    "ELZE": { "name": "Elze(Han)", "lat": 52.1204247, "lon": 9.7470208, "osm": "node/3059639304" },
+    "FFMF": { "name": "Frankfurt(M)Flugh.", "lat": 50.05293, "lon": 8.56991, "osm": "node/30221936" },
+    "HERP": { "name": "Hersbruck(r Pegnitz)", "lat": 49.51009, "lon": 11.4236, "osm": "node/6827190159" },
+    "HML": { "name": "HannoverMesseLaatzen", "lat": 52.31737, "lon": 9.79248, "osm": "node/250587750" },
+    "HH": { "name": "Hamburg-Sternschanze", "lat": 53.56383, "lon": 9.9678, "osm": "node/3129651718" },
+    "KOEB": { "name": "Koblenz-Ehrenbreit.", "lat": 50.36184, "lon": 7.60993, "osm": "node/4545701893" },
+    "PUMS": { "name": "Puttgarden(MS)", "lat": 54.50092, "lon": 11.22595, "osm": "node/10658399628" },
+    "PUTT": { "name": "Puttgarden", "lat": 54.50092, "lon": 11.22595, "osm": "node/10658399628" },
+    "SOL": { "name": "Soltau(Han)", "lat": 52.98315, "lon": 9.83239, "osm": "way/1268217089" },
+    "TUEH": { "name": "Türkheim(Bay)Bf", "lat": 48.04554, "lon": 10.61801, "osm": "node/4698892229" }
+  }
+}

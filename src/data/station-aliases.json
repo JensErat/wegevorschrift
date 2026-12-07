@@ -1,0 +1,19 @@
+{
+  "schema": "station-aliases/2",
+  "aliases": {
+    "Bonn SWB": { "station": "BN", "label": "Bonn SWB (Stadtwerke Bonn)" },
+    "Spittal-Millstsee": { "gazetteer": "Spittal-Millstättersee" },
+    "Velden": { "gazetteer": "Velden am Wörther See" },
+    "Velden/Woerthers.": { "gazetteer": "Velden am Wörther See" },
+    "Weststmk.": { "gazetteer": "Weststeiermark" },
+    "GRAZ": { "gazetteer": "Graz Hauptbahnhof" },
+    "Spielfeld(Gr)": { "gazetteer": "Spielfeld-Straß" },
+    "Ried/Innkreis": { "gazetteer": "Ried im Innkreis" },
+    "Breclav(Gr)": { "gazetteer": "Břeclav" },
+    "C.Trebova": { "gazetteer": "Česká Třebová" },
+    "Jesenice(Gr)": { "gazetteer": "Jesenice" },
+    "Bruxelles-Midi": { "gazetteer": "Bruxelles-Midi - Brussel-Zuid" },
+    "Bruxelles-Nord": { "gazetteer": "Bruxelles-Nord - Brussel-Noord" },
+    "Salzburg Stadtbf": { "gazetteer": "Salzburg Hauptbahnhof" }
+  }
+}

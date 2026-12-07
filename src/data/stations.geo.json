@@ -1,0 +1,6192 @@
+{
+  "schema": "stations-geo/1",
+  "source": {
+    "description": "OSM railway stations/halts matched by IBNR or fuzzy name matching; curated entries from stations.overrides.json",
+    "fetchedAt": "2026-12-05T21:24:18.107Z"
+  },
+  "stations": {
+    "A": {
+      "code": "A",
+      "name": "Augsburg Hbf",
+      "lat": 48.3654907,
+      "lon": 10.8856913,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1058668074"
+    },
+    "AA": {
+      "code": "AA",
+      "name": "Aalen Hbf",
+      "lat": 48.841004,
+      "lon": 10.0965113,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3158014541"
+    },
+    "AB": {
+      "code": "AB",
+      "name": "Aschaffenburg Hbf",
+      "lat": 49.9806657,
+      "lon": 9.1438818,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/30717143"
+    },
+    "ABG": {
+      "code": "ABG",
+      "name": "Altenburg",
+      "lat": 50.9973508,
+      "lon": 12.4437969,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3072712506"
+    },
+    "AC": {
+      "code": "AC",
+      "name": "Aachen Hbf",
+      "lat": 50.7677663,
+      "lon": 6.0913818,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3070631211"
+    },
+    "ACH": {
+      "code": "ACH",
+      "name": "Achern",
+      "lat": 48.6339021,
+      "lon": 8.0653792,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2572552393"
+    },
+    "ACSG": {
+      "code": "ACSG",
+      "name": "Aachen Süd(Gr)",
+      "lat": 50.7488625,
+      "lon": 6.0707496,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/4490512256"
+    },
+    "ADE": {
+      "code": "ADE",
+      "name": "Adelebsen",
+      "lat": 51.577649,
+      "lon": 9.7598925,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3600180681"
+    },
+    "AIC": {
+      "code": "AIC",
+      "name": "Aichach",
+      "lat": 48.4610898,
+      "lon": 11.1227874,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/850459066"
+    },
+    "ALL": {
+      "code": "ALL",
+      "name": "Allersberg(Rothsee)",
+      "lat": 49.2617946,
+      "lon": 11.2126676,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/130071462"
+    },
+    "ALT": {
+      "code": "ALT",
+      "name": "Altenbeken",
+      "lat": 51.7664557,
+      "lon": 8.9430232,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3493177832"
+    },
+    "AN": {
+      "code": "AN",
+      "name": "Ansbach",
+      "lat": 49.2979431,
+      "lon": 10.5777328,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/15431109"
+    },
+    "AND": {
+      "code": "AND",
+      "name": "Andernach",
+      "lat": 50.434477,
+      "lon": 7.4050667,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3322912824"
+    },
+    "ANG": {
+      "code": "ANG",
+      "name": "Angermünde",
+      "lat": 53.0158331,
+      "lon": 13.9959905,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3658775594"
+    },
+    "APO": {
+      "code": "APO",
+      "name": "Apolda",
+      "lat": 51.0309341,
+      "lon": 11.525872,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1716406577"
+    },
+    "ARD": {
+      "code": "ARD",
+      "name": "Arnsdorf(Dresden)",
+      "lat": 51.0930368,
+      "lon": 13.9817192,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2800281085"
+    },
+    "ARN": {
+      "code": "ARN",
+      "name": "Arnstadt Hbf",
+      "lat": 50.8421256,
+      "lon": 10.94806,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2700123181"
+    },
+    "ASCH": {
+      "code": "ASCH",
+      "name": "Ascheberg(Holst)",
+      "lat": 54.14859,
+      "lon": 10.34046,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/4585243991"
+    },
+    "ASL": {
+      "code": "ASL",
+      "name": "Aschersleben",
+      "lat": 51.7569838,
+      "lon": 11.4658067,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/344445860"
+    },
+    "AU": {
+      "code": "AU",
+      "name": "Aue(Sachs)",
+      "lat": 50.5917247,
+      "lon": 12.6985894,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/5521742808"
+    },
+    "AUL": {
+      "code": "AUL",
+      "name": "Aulendorf",
+      "lat": 47.9528813,
+      "lon": 9.643902,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4349314484"
+    },
+    "AUS": {
+      "code": "AUS",
+      "name": "Au(Sieg)",
+      "lat": 50.7737652,
+      "lon": 7.6566394,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1298632860"
+    },
+    "AZ": {
+      "code": "AZ",
+      "name": "Alzey",
+      "lat": 49.7503435,
+      "lon": 8.1097474,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/258940270"
+    },
+    "B": {
+      "code": "B",
+      "name": "Berlin Friedrichstr",
+      "lat": 52.5201744,
+      "lon": 13.3869884,
+      "source": "name",
+      "confidence": 0.676,
+      "osm": "node/530812080"
+    },
+    "BA": {
+      "code": "BA",
+      "name": "Bamberg",
+      "lat": 49.9006357,
+      "lon": 10.8997336,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2835627177"
+    },
+    "BAAL": {
+      "code": "BAAL",
+      "name": "Baalberge",
+      "lat": 51.7631304,
+      "lon": 11.7844645,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/5521742804"
+    },
+    "BAB": {
+      "code": "BAB",
+      "name": "Babenhausen(Hess)",
+      "lat": 49.9577877,
+      "lon": 8.9573605,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/258872932"
+    },
+    "BACK": {
+      "code": "BACK",
+      "name": "Backnang",
+      "lat": 48.9427565,
+      "lon": 9.426126,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3060765256"
+    },
+    "BAD": {
+      "code": "BAD",
+      "name": "Baden-Baden",
+      "lat": 48.7904421,
+      "lon": 8.1910627,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2931245709"
+    },
+    "BALI": {
+      "code": "BALI",
+      "name": "Bad Liebenwerda",
+      "lat": 51.5184186,
+      "lon": 13.4028276,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/154488204"
+    },
+    "BAS": {
+      "code": "BAS",
+      "name": "Basel Bad Bf",
+      "lat": 47.5674616,
+      "lon": 7.6073096,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3080746010"
+    },
+    "BB": {
+      "code": "BB",
+      "name": "Böblingen",
+      "lat": 48.688044,
+      "lon": 9.0047319,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2711388096"
+    },
+    "BBG": {
+      "code": "BBG",
+      "name": "Bernburg Hbf",
+      "lat": 51.7961756,
+      "lon": 11.7514838,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/300685360"
+    },
+    "BCH": {
+      "code": "BCH",
+      "name": "Berlin-Charlottenbg.",
+      "lat": 52.5043157,
+      "lon": 13.3026447,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/254087661"
+    },
+    "BEB": {
+      "code": "BEB",
+      "name": "Bebra",
+      "lat": 50.9689967,
+      "lon": 9.7982159,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/475564605"
+    },
+    "BED": {
+      "code": "BED",
+      "name": "Bedburg(Erft)",
+      "lat": 50.9870556,
+      "lon": 6.5729516,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2719476432"
+    },
+    "BEGR": {
+      "code": "BEGR",
+      "name": "Bad Bentheim(Gr)",
+      "lat": 52.3097332,
+      "lon": 7.1582889,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/4530820008"
+    },
+    "BELZ": {
+      "code": "BELZ",
+      "name": "Bad Belzig",
+      "lat": 52.1360071,
+      "lon": 12.5950321,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2742631991"
+    },
+    "BENS": {
+      "code": "BENS",
+      "name": "Bensheim",
+      "lat": 49.680791,
+      "lon": 8.616808,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/17658630"
+    },
+    "BENT": {
+      "code": "BENT",
+      "name": "Bad Bentheim",
+      "lat": 52.3097332,
+      "lon": 7.1582889,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4530820008"
+    },
+    "BER": {
+      "code": "BER",
+      "name": "Bernau(b Berlin)",
+      "lat": 52.6753854,
+      "lon": 13.5919415,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/28830153"
+    },
+    "BETZ": {
+      "code": "BETZ",
+      "name": "Betzdorf(Sieg)",
+      "lat": 50.7894729,
+      "lon": 7.8695235,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1465088383"
+    },
+    "BF": {
+      "code": "BF",
+      "name": "Steinfurt-Burgstein.",
+      "lat": 52.147275,
+      "lon": 7.3295686,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/4173507266"
+    },
+    "BGS": {
+      "code": "BGS",
+      "name": "Berlin Gesundbrunnen",
+      "lat": 52.5486453,
+      "lon": 13.3902169,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/459277140"
+    },
+    "BHBF": {
+      "code": "BHBF",
+      "name": "Berlin Hbf",
+      "lat": 52.5249451,
+      "lon": 13.3696614,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3856100103"
+    },
+    "BHS": {
+      "code": "BHS",
+      "name": "Berlin-Hohenschönh.",
+      "lat": 52.5661794,
+      "lon": 13.5122261,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/538255546"
+    },
+    "BHV": {
+      "code": "BHV",
+      "name": "Bremerhaven Hbf",
+      "lat": 53.5350147,
+      "lon": 8.5993743,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/26562398"
+    },
+    "BI": {
+      "code": "BI",
+      "name": "Bielefeld Hbf",
+      "lat": 52.0293323,
+      "lon": 8.5327135,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1874501382"
+    },
+    "BIET": {
+      "code": "BIET",
+      "name": "Bietigheim-Bissingen",
+      "lat": 48.9479046,
+      "lon": 9.1371243,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/26195653"
+    },
+    "BILL": {
+      "code": "BILL",
+      "name": "Billerbeck",
+      "lat": 51.9811645,
+      "lon": 7.2976007,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4129057262"
+    },
+    "BIN": {
+      "code": "BIN",
+      "name": "Bingen(Rhein) Hbf",
+      "lat": 49.9688103,
+      "lon": 7.8834854,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/27464973"
+    },
+    "BIW": {
+      "code": "BIW",
+      "name": "Bischofswerda",
+      "lat": 51.1254718,
+      "lon": 14.1858675,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2799929605"
+    },
+    "BIZ": {
+      "code": "BIZ",
+      "name": "Biederitz",
+      "lat": 52.1527796,
+      "lon": 11.7164557,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/307422637"
+    },
+    "BKH": {
+      "code": "BKH",
+      "name": "Berlin-Karlshorst",
+      "lat": 52.4804671,
+      "lon": 13.527279,
+      "source": "name",
+      "confidence": 0.648,
+      "osm": "node/523045806"
+    },
+    "BKL": {
+      "code": "BKL",
+      "name": "Bad Kleinen",
+      "lat": 53.7666849,
+      "lon": 11.4661982,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/252097111"
+    },
+    "BLAM": {
+      "code": "BLAM",
+      "name": "Blankenberg(Meckl)",
+      "lat": 53.7723504,
+      "lon": 11.7146716,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/60463394"
+    },
+    "BLF": {
+      "code": "BLF",
+      "name": "Blankenf(Teltow-Fl)",
+      "lat": 52.3369695,
+      "lon": 13.4161222,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3401706881"
+    },
+    "BLG": {
+      "code": "BLG",
+      "name": "Bad Blankenburg(Th)",
+      "lat": 50.6825643,
+      "lon": 11.2751689,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3059034109"
+    },
+    "BLH": {
+      "code": "BLH",
+      "name": "Blankenheim(Sangerh)",
+      "lat": 51.5027941,
+      "lon": 11.4265552,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3051029336"
+    },
+    "BLI": {
+      "code": "BLI",
+      "name": "Berlin-Lichtenberg",
+      "lat": 52.5097832,
+      "lon": 13.4961404,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/29805967"
+    },
+    "BN": {
+      "code": "BN",
+      "name": "Bonn Hbf",
+      "lat": 50.7320436,
+      "lon": 7.0967647,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2713060210"
+    },
+    "BNBE": {
+      "code": "BNBE",
+      "name": "Bonn-Beuel",
+      "lat": 50.7385235,
+      "lon": 7.1276816,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1271017705"
+    },
+    "BNG": {
+      "code": "BNG",
+      "name": "Burg-u.Ndr Gemünden",
+      "lat": 50.690785,
+      "lon": 9.0475446,
+      "source": "name",
+      "confidence": 0.638,
+      "osm": "node/434118396"
+    },
+    "BNGO": {
+      "code": "BNGO",
+      "name": "Bonn-Bad Godesberg",
+      "lat": 50.6838092,
+      "lon": 7.1596754,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2428355974"
+    },
+    "BO": {
+      "code": "BO",
+      "name": "Bochum Hbf",
+      "lat": 51.4785335,
+      "lon": 7.2232341,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1578683190"
+    },
+    "BOB": {
+      "code": "BOB",
+      "name": "Berlin Ostbahnhof",
+      "lat": 52.5107448,
+      "lon": 13.4351709,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2837556546"
+    },
+    "BOH": {
+      "code": "BOH",
+      "name": "Bocholt",
+      "lat": 51.8340575,
+      "lon": 6.6203238,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/278280206"
+    },
+    "BOK": {
+      "code": "BOK",
+      "name": "Berlin Ostkreuz",
+      "lat": 52.50315,
+      "lon": 13.46958,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/670801913"
+    },
+    "BOP": {
+      "code": "BOP",
+      "name": "Boppard Hbf",
+      "lat": 50.2314019,
+      "lon": 7.5860131,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/482840686"
+    },
+    "BOR": {
+      "code": "BOR",
+      "name": "Borken(Westf)",
+      "lat": 51.8479254,
+      "lon": 6.8666835,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/205288256"
+    },
+    "BORS": {
+      "code": "BORS",
+      "name": "Borsdorf(Sachs)",
+      "lat": 51.3457561,
+      "lon": 12.5411263,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1992533333"
+    },
+    "BOT": {
+      "code": "BOT",
+      "name": "Bottrop Hbf",
+      "lat": 51.5094892,
+      "lon": 6.9367187,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3153879289"
+    },
+    "BR": {
+      "code": "BR",
+      "name": "Bruchsal",
+      "lat": 49.1244292,
+      "lon": 8.5897927,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/25436271"
+    },
+    "BRAC": {
+      "code": "BRAC",
+      "name": "Bielefeld-Brackwede",
+      "lat": 51.9972661,
+      "lon": 8.4984841,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1874626916"
+    },
+    "BRB": {
+      "code": "BRB",
+      "name": "Brandenburg Hbf",
+      "lat": 52.4004813,
+      "lon": 12.5657504,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/286639857"
+    },
+    "BRE": {
+      "code": "BRE",
+      "name": "Bretleben",
+      "lat": 51.3407357,
+      "lon": 11.2409522,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1719372849"
+    },
+    "BRI": {
+      "code": "BRI",
+      "name": "Brilon Wald",
+      "lat": 51.3500349,
+      "lon": 8.5765113,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3781811105"
+    },
+    "BRIT": {
+      "code": "BRIT",
+      "name": "Britz",
+      "lat": 52.872664,
+      "lon": 13.8200845,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/272069963"
+    },
+    "BROI": {
+      "code": "BROI",
+      "name": "Lengede-Broistedt",
+      "lat": 52.1971082,
+      "lon": 10.3209954,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/9045729330"
+    },
+    "BRT": {
+      "code": "BRT",
+      "name": "Bretten",
+      "lat": 49.0368581,
+      "lon": 8.6931971,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2965489987"
+    },
+    "BRV": {
+      "code": "BRV",
+      "name": "Bremervörde",
+      "lat": 53.4830339,
+      "lon": 9.1401462,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1027865206"
+    },
+    "BS": {
+      "code": "BS",
+      "name": "Braunschweig Hbf",
+      "lat": 52.2521444,
+      "lon": 10.5403354,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/333165742"
+    },
+    "BSFL": {
+      "code": "BSFL",
+      "name": "Schönefeld (b.Bln.)",
+      "lat": 52.3909067,
+      "lon": 13.5130469,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3541526943"
+    },
+    "BSK": {
+      "code": "BSK",
+      "name": "Berlin Südkreuz",
+      "lat": 52.4765716,
+      "lon": 13.3660396,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/267379240"
+    },
+    "BSP": {
+      "code": "BSP",
+      "name": "Berlin-Spandau",
+      "lat": 52.5347694,
+      "lon": 13.1956287,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3101920259"
+    },
+    "BSU": {
+      "code": "BSU",
+      "name": "Bad Schandau",
+      "lat": 50.9189214,
+      "lon": 14.1389302,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2736023837"
+    },
+    "BT": {
+      "code": "BT",
+      "name": "Bayreuth Hbf",
+      "lat": 49.9498313,
+      "lon": 11.5798173,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/31485922"
+    },
+    "BTF": {
+      "code": "BTF",
+      "name": "Bitterfeld",
+      "lat": 51.6225986,
+      "lon": 12.3168951,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2480240101"
+    },
+    "BUCH": {
+      "code": "BUCH",
+      "name": "Buchholz(Nordheide)",
+      "lat": 53.3243628,
+      "lon": 9.8749387,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/5521742779"
+    },
+    "BUE": {
+      "code": "BUE",
+      "name": "Büchen",
+      "lat": 53.4741982,
+      "lon": 10.6243802,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3360122846"
+    },
+    "BUEN": {
+      "code": "BUEN",
+      "name": "Bünde(Westf)",
+      "lat": 52.202246,
+      "lon": 8.5743329,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/21303996"
+    },
+    "BUEZ": {
+      "code": "BUEZ",
+      "name": "Bützow",
+      "lat": 53.8372304,
+      "lon": 11.998196,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/252086216"
+    },
+    "BULL": {
+      "code": "BULL",
+      "name": "Bullay(DB)",
+      "lat": 50.0542825,
+      "lon": 7.1346641,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/30209270"
+    },
+    "BULO": {
+      "code": "BULO",
+      "name": "Buchloe",
+      "lat": 48.0332558,
+      "lon": 10.7161158,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4530820014"
+    },
+    "BUT": {
+      "code": "BUT",
+      "name": "Buttstädt",
+      "lat": 51.1267096,
+      "lon": 11.4178768,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1717074886"
+    },
+    "BWA": {
+      "code": "BWA",
+      "name": "Berlin-Wannsee",
+      "lat": 52.421199,
+      "lon": 13.1800603,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/455501170"
+    },
+    "BWK": {
+      "code": "BWK",
+      "name": "Berlin Westkreuz",
+      "lat": 48.1488968,
+      "lon": 11.4437634,
+      "source": "name",
+      "confidence": 0.648,
+      "osm": "node/2499527320"
+    },
+    "BZ": {
+      "code": "BZ",
+      "name": "Bautzen",
+      "lat": 51.1731249,
+      "lon": 14.4287344,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2796772650"
+    },
+    "BZG": {
+      "code": "BZG",
+      "name": "Berlin Zoolg. Garten",
+      "lat": 52.5074342,
+      "lon": 13.3325608,
+      "source": "name",
+      "confidence": 0.648,
+      "osm": "node/27556933"
+    },
+    "C": {
+      "code": "C",
+      "name": "Chemnitz Hbf",
+      "lat": 50.8395789,
+      "lon": 12.9305892,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3607858763"
+    },
+    "CA": {
+      "code": "CA",
+      "name": "Calau(Nl)",
+      "lat": 51.7380784,
+      "lon": 13.9796759,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2592038688"
+    },
+    "CALO": {
+      "code": "CALO",
+      "name": "Calbe(Saale) Ost",
+      "lat": 51.9206223,
+      "lon": 11.810498,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/32879635"
+    },
+    "CALW": {
+      "code": "CALW",
+      "name": "Calbe(Saale) West",
+      "lat": 51.905266,
+      "lon": 11.7579527,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/312755973"
+    },
+    "CAMB": {
+      "code": "CAMB",
+      "name": "Camburg(Saale)",
+      "lat": 51.0510574,
+      "lon": 11.7048581,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3059751448"
+    },
+    "CB": {
+      "code": "CB",
+      "name": "Cottbus Hbf",
+      "lat": 51.7512991,
+      "lon": 14.3223077,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2599505466"
+    },
+    "CE": {
+      "code": "CE",
+      "name": "Celle",
+      "lat": 52.6209837,
+      "lon": 10.0625843,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/252367716"
+    },
+    "CO": {
+      "code": "CO",
+      "name": "Coburg",
+      "lat": 50.2627593,
+      "lon": 10.9575111,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/102871249"
+    },
+    "COC": {
+      "code": "COC",
+      "name": "Cochem(Mosel)",
+      "lat": 50.1530731,
+      "lon": 7.1667697,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/30892154"
+    },
+    "COE": {
+      "code": "COE",
+      "name": "Coesfeld(Westf)",
+      "lat": 51.9395544,
+      "lon": 7.1637764,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4134436349"
+    },
+    "COEL": {
+      "code": "COEL",
+      "name": "Cölbe",
+      "lat": 50.8484219,
+      "lon": 8.7876819,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4564050380"
+    },
+    "CON": {
+      "code": "CON",
+      "name": "Coburg Nord",
+      "lat": 50.2715399,
+      "lon": 10.9649355,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1339639861"
+    },
+    "COS": {
+      "code": "COS",
+      "name": "Coswig(Anh)",
+      "lat": 51.8878356,
+      "lon": 12.4587523,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2923528550"
+    },
+    "COSD": {
+      "code": "COSD",
+      "name": "Coswig(b Dresden)",
+      "lat": 51.1228234,
+      "lon": 13.5794596,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1055406062"
+    },
+    "CR": {
+      "code": "CR",
+      "name": "Crailsheim",
+      "lat": 49.138268,
+      "lon": 10.0642947,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/33648231"
+    },
+    "CW": {
+      "code": "CW",
+      "name": "Calw",
+      "lat": 48.714667,
+      "lon": 8.7417802,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/492064073"
+    },
+    "D": {
+      "code": "D",
+      "name": "Düsseldorf Hbf",
+      "lat": 51.219734,
+      "lon": 6.7943015,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1880180223"
+    },
+    "DA": {
+      "code": "DA",
+      "name": "Darmstadt Hbf",
+      "lat": 49.8728528,
+      "lon": 8.6294113,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3175310444"
+    },
+    "DD": {
+      "code": "DD",
+      "name": "Dresden Hbf",
+      "lat": 51.0402452,
+      "lon": 13.7320768,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/25397500"
+    },
+    "DDN": {
+      "code": "DDN",
+      "name": "Dresden-Neustadt",
+      "lat": 51.0658669,
+      "lon": 13.7405404,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3723386251"
+    },
+    "DE": {
+      "code": "DE",
+      "name": "Dessau Hbf",
+      "lat": 51.8398819,
+      "lon": 12.2347891,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2844061660"
+    },
+    "DEL": {
+      "code": "DEL",
+      "name": "Delmenhorst",
+      "lat": 53.0528092,
+      "lon": 8.6294626,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/26490141"
+    },
+    "DERN": {
+      "code": "DERN",
+      "name": "Derneburg(Han)",
+      "lat": 52.096916,
+      "lon": 10.143654,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3327132463"
+    },
+    "DFL": {
+      "code": "DFL",
+      "name": "Düsseldorf Flugh.",
+      "lat": 51.29157,
+      "lon": 6.78696,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/3421260019"
+    },
+    "DH": {
+      "code": "DH",
+      "name": "Diepholz",
+      "lat": 52.6049309,
+      "lon": 8.3805296,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/293424465"
+    },
+    "DIL": {
+      "code": "DIL",
+      "name": "Dillenburg",
+      "lat": 50.7349252,
+      "lon": 8.2945961,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/43502740"
+    },
+    "DILL": {
+      "code": "DILL",
+      "name": "Dillingen(Saar)",
+      "lat": 49.3525268,
+      "lon": 6.7221171,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/701384734"
+    },
+    "DL": {
+      "code": "DL",
+      "name": "Döbeln Hbf",
+      "lat": 51.1265525,
+      "lon": 13.0946476,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3648007025"
+    },
+    "DN": {
+      "code": "DN",
+      "name": "Düren",
+      "lat": 50.8100625,
+      "lon": 6.4831958,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3416627720"
+    },
+    "DO": {
+      "code": "DO",
+      "name": "Dortmund Hbf",
+      "lat": 51.5178935,
+      "lon": 7.4592831,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1458488633"
+    },
+    "DOD": {
+      "code": "DOD",
+      "name": "Dortmund-Dorstfeld",
+      "lat": 51.5092739,
+      "lon": 7.4242947,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3376700270"
+    },
+    "DOKI": {
+      "code": "DOKI",
+      "name": "Doberlug-Kirchhain",
+      "lat": 51.620608,
+      "lon": 13.5642259,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2585405406"
+    },
+    "DON": {
+      "code": "DON",
+      "name": "Donauwörth",
+      "lat": 48.7140911,
+      "lon": 10.7715611,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1379035216"
+    },
+    "DOWH": {
+      "code": "DOWH",
+      "name": "Dortmund Signal Idu.",
+      "lat": 51.4907602,
+      "lon": 7.457874,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/720777125"
+    },
+    "DOWW": {
+      "code": "DOWW",
+      "name": "Dortmund-Wickede W",
+      "lat": 51.5339563,
+      "lon": 7.6247415,
+      "source": "name",
+      "confidence": 0.905,
+      "osm": "node/246207624"
+    },
+    "DS": {
+      "code": "DS",
+      "name": "Donaueschingen",
+      "lat": 47.9479723,
+      "lon": 8.4987559,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3750401727"
+    },
+    "DU": {
+      "code": "DU",
+      "name": "Duisburg Hbf",
+      "lat": 51.4296701,
+      "lon": 6.7761771,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2970328245"
+    },
+    "DUED": {
+      "code": "DUED",
+      "name": "Dürrröhrsdorf",
+      "lat": 51.0282123,
+      "lon": 14.0076368,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/253983643"
+    },
+    "DUEL": {
+      "code": "DUEL",
+      "name": "Dülmen",
+      "lat": 51.827701,
+      "lon": 7.2949425,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4168147466"
+    },
+    "DZ": {
+      "code": "DZ",
+      "name": "Delitzsch",
+      "lat": 51.5248643,
+      "lon": 12.3455891,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/447584234"
+    },
+    "E": {
+      "code": "E",
+      "name": "Essen Hbf",
+      "lat": 51.4514769,
+      "lon": 7.0144679,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3010827615"
+    },
+    "EALT": {
+      "code": "EALT",
+      "name": "Essen-Altenessen",
+      "lat": 51.4842762,
+      "lon": 7.0068439,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2970328247"
+    },
+    "EB": {
+      "code": "EB",
+      "name": "Eilenburg",
+      "lat": 51.4518015,
+      "lon": 12.6368329,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/32520446"
+    },
+    "EBB": {
+      "code": "EBB",
+      "name": "Eberbach",
+      "lat": 49.4659529,
+      "lon": 8.9838634,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3148879412"
+    },
+    "EF": {
+      "code": "EF",
+      "name": "Erfurt Hbf",
+      "lat": 50.9722853,
+      "lon": 11.0380824,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2700123189"
+    },
+    "EGID": {
+      "code": "EGID",
+      "name": "St Egidien",
+      "lat": 50.789375,
+      "lon": 12.6227775,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/265486533"
+    },
+    "EICH": {
+      "code": "EICH",
+      "name": "Eichenberg",
+      "lat": 51.3747797,
+      "lon": 9.9214507,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3074882891"
+    },
+    "EIL": {
+      "code": "EIL",
+      "name": "Lutherstadt Eisleben",
+      "lat": 51.5182996,
+      "lon": 11.5509676,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/280147477"
+    },
+    "EILS": {
+      "code": "EILS",
+      "name": "Eilsleben(Magdeb)",
+      "lat": 52.1503655,
+      "lon": 11.2162551,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2775989766"
+    },
+    "ELMS": {
+      "code": "ELMS",
+      "name": "Elmshorn",
+      "lat": 53.7542251,
+      "lon": 9.6592636,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4053198947"
+    },
+    "ELW": {
+      "code": "ELW",
+      "name": "Elsterwerda",
+      "lat": 51.4598135,
+      "lon": 13.516501,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2773783022"
+    },
+    "ELXL": {
+      "code": "ELXL",
+      "name": "Elxleben",
+      "lat": 51.0432302,
+      "lon": 10.9466666,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/7997941866"
+    },
+    "ELZE": {
+      "code": "ELZE",
+      "name": "Elze(Han)",
+      "lat": 52.1204247,
+      "lon": 9.7470208,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/3059639304"
+    },
+    "EMD": {
+      "code": "EMD",
+      "name": "Emden Hbf",
+      "lat": 53.3690779,
+      "lon": 7.1951814,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/8850875841"
+    },
+    "EMM": {
+      "code": "EMM",
+      "name": "Emmerich",
+      "lat": 51.8342608,
+      "lon": 6.2556203,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4314773596"
+    },
+    "EMMG": {
+      "code": "EMMG",
+      "name": "Emmerich(Gr)",
+      "lat": 51.8342608,
+      "lon": 6.2556203,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/4314773596"
+    },
+    "ENG": {
+      "code": "ENG",
+      "name": "Engers",
+      "lat": 50.4260015,
+      "lon": 7.5468561,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/59781221"
+    },
+    "ER": {
+      "code": "ER",
+      "name": "Erlangen",
+      "lat": 49.5960693,
+      "lon": 11.0015908,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4530820005"
+    },
+    "ERK": {
+      "code": "ERK",
+      "name": "Erkelenz",
+      "lat": 51.076552,
+      "lon": 6.3215151,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3486999437"
+    },
+    "ESA": {
+      "code": "ESA",
+      "name": "Eisenach Hbf",
+      "lat": 50.9768973,
+      "lon": 10.3319937,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3061947220"
+    },
+    "ESW": {
+      "code": "ESW",
+      "name": "Eschwege-Niederhone",
+      "lat": 51.1963066,
+      "lon": 10.008346,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/13461256790"
+    },
+    "ESWE": {
+      "code": "ESWE",
+      "name": "Eschwege",
+      "lat": 51.1918201,
+      "lon": 10.0427456,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2315563270"
+    },
+    "EU": {
+      "code": "EU",
+      "name": "Euskirchen",
+      "lat": 50.657786,
+      "lon": 6.7921979,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3047893978"
+    },
+    "EUTG": {
+      "code": "EUTG",
+      "name": "Eutingen im Gäu",
+      "lat": 48.4797489,
+      "lon": 8.7823041,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/254909957"
+    },
+    "EW": {
+      "code": "EW",
+      "name": "Eberswalde Hbf",
+      "lat": 52.8341138,
+      "lon": 13.7971952,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/29366548"
+    },
+    "F": {
+      "code": "F",
+      "name": "Frankfurt(Main)Hbf",
+      "lat": 50.1066539,
+      "lon": 8.6625808,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/205364328"
+    },
+    "FB": {
+      "code": "FB",
+      "name": "Friedberg(Hess)",
+      "lat": 50.3326909,
+      "lon": 8.761258,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4238186252"
+    },
+    "FBE": {
+      "code": "FBE",
+      "name": "Falkenberg(Elster)",
+      "lat": 51.5835919,
+      "lon": 13.2472604,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3627819074"
+    },
+    "FD": {
+      "code": "FD",
+      "name": "Fulda",
+      "lat": 50.5547541,
+      "lon": 9.6843823,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1600298350"
+    },
+    "FDS": {
+      "code": "FDS",
+      "name": "Freudenstadt Hbf",
+      "lat": 48.460296,
+      "lon": 8.4287108,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/25813183"
+    },
+    "FF": {
+      "code": "FF",
+      "name": "Frankfurt(Oder)",
+      "lat": 52.3365359,
+      "lon": 14.5466945,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/321555238"
+    },
+    "FFMF": {
+      "code": "FFMF",
+      "name": "Frankfurt(M)Flugh.",
+      "lat": 50.05293,
+      "lon": 8.56991,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/30221936"
+    },
+    "FFMN": {
+      "code": "FFMN",
+      "name": "Frankfurt-Niederrad",
+      "lat": 50.0807744,
+      "lon": 8.6372448,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/653330036"
+    },
+    "FFMS": {
+      "code": "FFMS",
+      "name": "Frankfurt(Main)Süd",
+      "lat": 50.099356,
+      "lon": 8.6863016,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2553727757"
+    },
+    "FG": {
+      "code": "FG",
+      "name": "Freiberg(Sachs)",
+      "lat": 50.9086704,
+      "lon": 13.3445784,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2749430565"
+    },
+    "FH": {
+      "code": "FH",
+      "name": "Frankfurt-Höchst",
+      "lat": 50.1027438,
+      "lon": 8.5420871,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1704683949"
+    },
+    "FIN": {
+      "code": "FIN",
+      "name": "Finnentrop",
+      "lat": 51.1731935,
+      "lon": 7.9645839,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1994668495"
+    },
+    "FINK": {
+      "code": "FINK",
+      "name": "Finkenkrug",
+      "lat": 52.5697219,
+      "lon": 13.050976,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4208763232"
+    },
+    "FIW": {
+      "code": "FIW",
+      "name": "Finsterwalde(Nl)",
+      "lat": 51.6369946,
+      "lon": 13.710383,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/5272794041"
+    },
+    "FKB": {
+      "code": "FKB",
+      "name": "Frankenberg(Eder)",
+      "lat": 51.0545392,
+      "lon": 8.789194,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/246801873"
+    },
+    "FL": {
+      "code": "FL",
+      "name": "Flensburg",
+      "lat": 54.7741124,
+      "lon": 9.4365273,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/4189000814"
+    },
+    "FLOE": {
+      "code": "FLOE",
+      "name": "Flöha",
+      "lat": 50.854228,
+      "lon": 13.0752808,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/495588972"
+    },
+    "FN": {
+      "code": "FN",
+      "name": "Friedrichshafen St.",
+      "lat": 47.6532337,
+      "lon": 9.4737004,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/29530137"
+    },
+    "FOER": {
+      "code": "FOER",
+      "name": "Förderstedt",
+      "lat": 51.9017071,
+      "lon": 11.6319083,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/312760352"
+    },
+    "FOFR": {
+      "code": "FOFR",
+      "name": "Forbach(fr)",
+      "lat": 49.1894859,
+      "lon": 6.9010985,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/4451861574"
+    },
+    "FOR": {
+      "code": "FOR",
+      "name": "Forst(Lausitz)",
+      "lat": 51.7389354,
+      "lon": 14.637064,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/5546585675"
+    },
+    "FR": {
+      "code": "FR",
+      "name": "Freiburg(Brsg)Hbf",
+      "lat": 47.9977308,
+      "lon": 7.8412948,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/21769883"
+    },
+    "FREI": {
+      "code": "FREI",
+      "name": "Freilassing",
+      "lat": 47.8368894,
+      "lon": 12.9767167,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3508395174"
+    },
+    "FRIJ": {
+      "code": "FRIJ",
+      "name": "Bad Friedrichsh Hbf",
+      "lat": 49.2313702,
+      "lon": 9.1999497,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/27385329"
+    },
+    "FROE": {
+      "code": "FROE",
+      "name": "Fröndenberg",
+      "lat": 51.471343,
+      "lon": 7.7617558,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/995951643"
+    },
+    "FROS": {
+      "code": "FROS",
+      "name": "Frose",
+      "lat": 51.7935093,
+      "lon": 11.3750795,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/274856656"
+    },
+    "FRT": {
+      "code": "FRT",
+      "name": "Frankenthal Hbf",
+      "lat": 49.535617,
+      "lon": 8.3497405,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/34022470"
+    },
+    "FRW": {
+      "code": "FRW",
+      "name": "Bad Freienwalde",
+      "lat": 52.7899345,
+      "lon": 14.0359247,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/5213148701"
+    },
+    "FS": {
+      "code": "FS",
+      "name": "Freising",
+      "lat": 48.3951508,
+      "lon": 11.7445653,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/260406611"
+    },
+    "FSTD": {
+      "code": "FSTD",
+      "name": "Frankfurt(M)Stadion",
+      "lat": 50.0682137,
+      "lon": 8.6330468,
+      "source": "name",
+      "confidence": 0.623,
+      "osm": "node/656535241"
+    },
+    "FUB": {
+      "code": "FUB",
+      "name": "Fürstenberg(Havel)",
+      "lat": 53.1867756,
+      "lon": 13.1393746,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/269532400"
+    },
+    "FUE": {
+      "code": "FUE",
+      "name": "Fürth(Bay)Hbf",
+      "lat": 48.0359048,
+      "lon": 11.5937406,
+      "source": "name",
+      "confidence": 0.9,
+      "osm": "node/2478865164"
+    },
+    "FUGR": {
+      "code": "FUGR",
+      "name": "Furth im Wald(Gr)",
+      "lat": 49.3099593,
+      "lon": 12.839485,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/2704171778"
+    },
+    "FW": {
+      "code": "FW",
+      "name": "Fürstenwalde(Spree)",
+      "lat": 52.3671912,
+      "lon": 14.0584217,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1138478892"
+    },
+    "G": {
+      "code": "G",
+      "name": "Gera Hbf",
+      "lat": 50.883322,
+      "lon": 12.0772428,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1840958277"
+    },
+    "GAI": {
+      "code": "GAI",
+      "name": "Gaimersheim",
+      "lat": 48.7987477,
+      "lon": 11.3698713,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2098398076"
+    },
+    "GAM": {
+      "code": "GAM",
+      "name": "Gammertingen",
+      "lat": 48.2505969,
+      "lon": 9.2174441,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/252848840"
+    },
+    "GAP": {
+      "code": "GAP",
+      "name": "Garmisch-Partenk.",
+      "lat": 47.4915407,
+      "lon": 11.0970176,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/13927006"
+    },
+    "GC": {
+      "code": "GC",
+      "name": "Glauchau(Sachs)",
+      "lat": 50.8287631,
+      "lon": 12.54872,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1859341892"
+    },
+    "GE": {
+      "code": "GE",
+      "name": "Gelsenkirchen Hbf",
+      "lat": 51.5047677,
+      "lon": 7.1022983,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/554461146"
+    },
+    "GEES": {
+      "code": "GEES",
+      "name": "Geestgottberg",
+      "lat": 52.9557938,
+      "lon": 11.7372673,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/30226697"
+    },
+    "GELN": {
+      "code": "GELN",
+      "name": "Gelnhausen",
+      "lat": 50.1963557,
+      "lon": 9.1891404,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/10890708900"
+    },
+    "GELT": {
+      "code": "GELT",
+      "name": "Geltendorf",
+      "lat": 48.1060414,
+      "lon": 11.0373735,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2487955317"
+    },
+    "GEM": {
+      "code": "GEM",
+      "name": "Gemünden(Main)",
+      "lat": 50.0495975,
+      "lon": 9.7004066,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4739626257"
+    },
+    "GER": {
+      "code": "GER",
+      "name": "Germersheim",
+      "lat": 49.2258963,
+      "lon": 8.3646891,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/25480391"
+    },
+    "GERO": {
+      "code": "GERO",
+      "name": "Gerolstein",
+      "lat": 50.2239216,
+      "lon": 6.6603576,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/696806658"
+    },
+    "GERS": {
+      "code": "GERS",
+      "name": "Gerstungen",
+      "lat": 50.964608,
+      "lon": 10.0651642,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3077589060"
+    },
+    "GF": {
+      "code": "GF",
+      "name": "Gifhorn",
+      "lat": 52.4559484,
+      "lon": 10.546143,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3123334793"
+    },
+    "GG": {
+      "code": "GG",
+      "name": "Groß Gerau",
+      "lat": 49.9248254,
+      "lon": 8.4858477,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/35989258"
+    },
+    "GHA": {
+      "code": "GHA",
+      "name": "Geithain",
+      "lat": 51.0582035,
+      "lon": 12.6976207,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3911497592"
+    },
+    "GHCB": {
+      "code": "GHCB",
+      "name": "Großenhain Cottb Bf",
+      "lat": 51.2916811,
+      "lon": 13.5239417,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3645272184"
+    },
+    "GHW": {
+      "code": "GHW",
+      "name": "Gensingen-Horrweiler",
+      "lat": 49.8977123,
+      "lon": 7.9382466,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/287345179"
+    },
+    "GI": {
+      "code": "GI",
+      "name": "Gießen",
+      "lat": 50.5798685,
+      "lon": 8.6622116,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2821098770"
+    },
+    "GLA": {
+      "code": "GLA",
+      "name": "Gladbeck West",
+      "lat": 51.5748875,
+      "lon": 6.9763484,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/256328937"
+    },
+    "GLK": {
+      "code": "GLK",
+      "name": "Geilenkirchen",
+      "lat": 50.9609951,
+      "lon": 6.1244361,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4302112263"
+    },
+    "GNT": {
+      "code": "GNT",
+      "name": "Genthin",
+      "lat": 52.4034411,
+      "lon": 12.1565378,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2056353835"
+    },
+    "GO": {
+      "code": "GO",
+      "name": "Gokels",
+      "lat": 54.1187617,
+      "lon": 9.4699352,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/12954781461"
+    },
+    "GODE": {
+      "code": "GODE",
+      "name": "Riedstadt-Goddelau",
+      "lat": 49.833299,
+      "lon": 8.4893924,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/30343549"
+    },
+    "GOE": {
+      "code": "GOE",
+      "name": "Göttingen",
+      "lat": 51.5367827,
+      "lon": 9.9258967,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3059639306"
+    },
+    "GOES": {
+      "code": "GOES",
+      "name": "Gößnitz",
+      "lat": 50.8933179,
+      "lon": 12.4293618,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1834514415"
+    },
+    "GOLM": {
+      "code": "GOLM",
+      "name": "Golm",
+      "lat": 52.4097952,
+      "lon": 12.9718767,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/30231539"
+    },
+    "GP": {
+      "code": "GP",
+      "name": "Göppingen",
+      "lat": 48.7003489,
+      "lon": 9.6522617,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4349314485"
+    },
+    "GR": {
+      "code": "GR",
+      "name": "Görlitz",
+      "lat": 51.1467944,
+      "lon": 14.9782967,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1438696887"
+    },
+    "GRAB": {
+      "code": "GRAB",
+      "name": "Graben-Neudorf",
+      "lat": 49.1617062,
+      "lon": 8.4905665,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2827599605"
+    },
+    "GRAG": {
+      "code": "GRAG",
+      "name": "Grambow(Gr)",
+      "lat": 53.4172209,
+      "lon": 14.3472931,
+      "source": "name",
+      "confidence": 0.905,
+      "osm": "node/719740651"
+    },
+    "GRB": {
+      "code": "GRB",
+      "name": "Großbothen",
+      "lat": 51.1840611,
+      "lon": 12.7594673,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1841633302"
+    },
+    "GREV": {
+      "code": "GREV",
+      "name": "Grevenbroich",
+      "lat": 51.0937713,
+      "lon": 6.5805114,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2725732468"
+    },
+    "GRIM": {
+      "code": "GRIM",
+      "name": "Grimmenthal",
+      "lat": 50.5327711,
+      "lon": 10.4506681,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3059296467"
+    },
+    "GRK": {
+      "code": "GRK",
+      "name": "Großkorbetha",
+      "lat": 51.2671869,
+      "lon": 12.0220357,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1831270104"
+    },
+    "GRS": {
+      "code": "GRS",
+      "name": "Gransee",
+      "lat": 53.0022995,
+      "lon": 13.1684982,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/246143719"
+    },
+    "GRUE": {
+      "code": "GRUE",
+      "name": "Grünstadt",
+      "lat": 49.5645317,
+      "lon": 8.1677547,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2034542156"
+    },
+    "GRUI": {
+      "code": "GRUI",
+      "name": "Haan-Gruiten",
+      "lat": 51.2144579,
+      "lon": 7.0110839,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/452075437"
+    },
+    "GRUN": {
+      "code": "GRUN",
+      "name": "Grunow(Nl)",
+      "lat": 52.1651306,
+      "lon": 14.378711,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1399518633"
+    },
+    "GRZ": {
+      "code": "GRZ",
+      "name": "Greiz",
+      "lat": 50.6525578,
+      "lon": 12.1943074,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3072655841"
+    },
+    "GS": {
+      "code": "GS",
+      "name": "Goslar",
+      "lat": 51.911729,
+      "lon": 10.4207245,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3070866965"
+    },
+    "GSN": {
+      "code": "GSN",
+      "name": "Güsen(b Genthin)",
+      "lat": 52.3342108,
+      "lon": 11.9764602,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2776195489"
+    },
+    "GT": {
+      "code": "GT",
+      "name": "Gütersloh Hbf",
+      "lat": 51.9069041,
+      "lon": 8.3849458,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3450444902"
+    },
+    "GTH": {
+      "code": "GTH",
+      "name": "Gotha",
+      "lat": 50.939047,
+      "lon": 10.712378,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1781376484"
+    },
+    "GUE": {
+      "code": "GUE",
+      "name": "Güstrow",
+      "lat": 53.8008459,
+      "lon": 12.1725806,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/597155800"
+    },
+    "GUET": {
+      "code": "GUET",
+      "name": "Güterglück",
+      "lat": 51.9931591,
+      "lon": 11.9872627,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/447727888"
+    },
+    "GUNT": {
+      "code": "GUNT",
+      "name": "Baunatal-Guntershaus",
+      "lat": 51.2299435,
+      "lon": 9.4671259,
+      "source": "name",
+      "confidence": 0.742,
+      "osm": "node/3701373548"
+    },
+    "GUS": {
+      "code": "GUS",
+      "name": "Güsten",
+      "lat": 51.7931795,
+      "lon": 11.6018062,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/5521742778"
+    },
+    "GUT": {
+      "code": "GUT",
+      "name": "Gutenfürst",
+      "lat": 50.4187761,
+      "lon": 11.9609136,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/32125320"
+    },
+    "GWZ": {
+      "code": "GWZ",
+      "name": "Jena-Göschwitz",
+      "lat": 50.8837843,
+      "lon": 11.5932515,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/262650799"
+    },
+    "GZ": {
+      "code": "GZ",
+      "name": "Günzburg",
+      "lat": 48.4604337,
+      "lon": 10.2786722,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4214795601"
+    },
+    "H": {
+      "code": "H",
+      "name": "Hannover Hbf",
+      "lat": 52.3769504,
+      "lon": 9.7416533,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3059639307"
+    },
+    "HA": {
+      "code": "HA",
+      "name": "Hagen Hbf",
+      "lat": 51.36296,
+      "lon": 7.4606062,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2397306450"
+    },
+    "HAGL": {
+      "code": "HAGL",
+      "name": "Hagenow Land",
+      "lat": 53.4134275,
+      "lon": 11.2153217,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1242349730"
+    },
+    "HAL": {
+      "code": "HAL",
+      "name": "Halle(Saale)Hbf",
+      "lat": 51.4774872,
+      "lon": 11.9872964,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/250082941"
+    },
+    "HALA": {
+      "code": "HALA",
+      "name": "Halle-Ammendorf",
+      "lat": 51.4241501,
+      "lon": 11.9878916,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3646752440"
+    },
+    "HALN": {
+      "code": "HALN",
+      "name": "Halle-Neustadt",
+      "lat": 51.4800708,
+      "lon": 11.9206514,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4183634619"
+    },
+    "HALT": {
+      "code": "HALT",
+      "name": "Haltern am See",
+      "lat": 51.7369659,
+      "lon": 7.1828829,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1453632158"
+    },
+    "HAM": {
+      "code": "HAM",
+      "name": "Hamm(Westf)Hbf",
+      "lat": 51.6785747,
+      "lon": 7.807713,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2146217850"
+    },
+    "HAR": {
+      "code": "HAR",
+      "name": "Hamburg-Harburg",
+      "lat": 53.4557227,
+      "lon": 9.9917669,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4725309875"
+    },
+    "HARZ": {
+      "code": "HARZ",
+      "name": "Bad Harzburg",
+      "lat": 51.888559,
+      "lon": 10.5539741,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3354851490"
+    },
+    "HAST": {
+      "code": "HAST",
+      "name": "Haste",
+      "lat": 52.3796851,
+      "lon": 9.3890908,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/57821469"
+    },
+    "HAUS": {
+      "code": "HAUS",
+      "name": "Hausach",
+      "lat": 48.2849133,
+      "lon": 8.181713,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3079177755"
+    },
+    "HB": {
+      "code": "HB",
+      "name": "Bremen Hbf",
+      "lat": 53.0832972,
+      "lon": 8.8137576,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/8041901931"
+    },
+    "HBS": {
+      "code": "HBS",
+      "name": "Halberstadt Hbf",
+      "lat": 51.8993839,
+      "lon": 11.0733468,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/266897444"
+    },
+    "HCH": {
+      "code": "HCH",
+      "name": "Hechingen",
+      "lat": 48.3595617,
+      "lon": 8.9686729,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/267112164"
+    },
+    "HD": {
+      "code": "HD",
+      "name": "Heidelberg Hbf",
+      "lat": 49.4034737,
+      "lon": 8.6754223,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2820941790"
+    },
+    "HDL": {
+      "code": "HDL",
+      "name": "Haldensleben",
+      "lat": 52.2849888,
+      "lon": 11.4062942,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4618527604"
+    },
+    "HDO": {
+      "code": "HDO",
+      "name": "Holzdorf(Elster)",
+      "lat": 51.7804605,
+      "lon": 13.1141772,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/252873702"
+    },
+    "HE": {
+      "code": "HE",
+      "name": "Helmstedt",
+      "lat": 52.2220442,
+      "lon": 11.0105302,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/34706932"
+    },
+    "HEBO": {
+      "code": "HEBO",
+      "name": "Herborn(Dillkr)",
+      "lat": 50.6845372,
+      "lon": 8.3080615,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/140372254"
+    },
+    "HEI": {
+      "code": "HEI",
+      "name": "Heide(Holst)",
+      "lat": 54.1927818,
+      "lon": 9.1011051,
+      "source": "name",
+      "confidence": 0.644,
+      "osm": "node/1787116074"
+    },
+    "HENN": {
+      "code": "HENN",
+      "name": "Hennigsdorf(b Bln)",
+      "lat": 52.6388926,
+      "lon": 13.2052516,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/340181309"
+    },
+    "HER": {
+      "code": "HER",
+      "name": "Herne",
+      "lat": 51.5435523,
+      "lon": 7.2176455,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/8530016832"
+    },
+    "HERB": {
+      "code": "HERB",
+      "name": "Herbertingen",
+      "lat": 48.0636721,
+      "lon": 9.4141131,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1185737116"
+    },
+    "HERL": {
+      "code": "HERL",
+      "name": "Herlasgrün",
+      "lat": 50.5705892,
+      "lon": 12.2351655,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1786390625"
+    },
+    "HERP": {
+      "code": "HERP",
+      "name": "Hersbruck(r Pegnitz)",
+      "lat": 49.51009,
+      "lon": 11.4236,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/6827190159"
+    },
+    "HERS": {
+      "code": "HERS",
+      "name": "Bad Hersfeld",
+      "lat": 50.8698885,
+      "lon": 9.7166403,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1720505511"
+    },
+    "HERV": {
+      "code": "HERV",
+      "name": "Hervest-Dorsten",
+      "lat": 51.6718234,
+      "lon": 6.9741456,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/566633319"
+    },
+    "HERZ": {
+      "code": "HERZ",
+      "name": "Herzogenrath",
+      "lat": 50.8714326,
+      "lon": 6.094601,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/36492131"
+    },
+    "HESE": {
+      "code": "HESE",
+      "name": "Hesepe",
+      "lat": 52.4393852,
+      "lon": 7.9675222,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/296247953"
+    },
+    "HET": {
+      "code": "HET",
+      "name": "Hettstedt",
+      "lat": 51.636971,
+      "lon": 11.5132778,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/12960059018"
+    },
+    "HF": {
+      "code": "HF",
+      "name": "Herford",
+      "lat": 52.1196393,
+      "lon": 8.6637749,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3735046925"
+    },
+    "HH": {
+      "code": "HH",
+      "name": "Hamburg-Sternschanze",
+      "lat": 53.56383,
+      "lon": 9.9678,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/3129651718"
+    },
+    "HHAL": {
+      "code": "HHAL",
+      "name": "Hamburg-Altona",
+      "lat": 53.5538295,
+      "lon": 9.9351453,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3183841635"
+    },
+    "HHBD": {
+      "code": "HHBD",
+      "name": "Hamburg-Bergedorf",
+      "lat": 53.4898442,
+      "lon": 10.2065766,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3372160761"
+    },
+    "HHDA": {
+      "code": "HHDA",
+      "name": "Hamburg Dammtor",
+      "lat": 53.5611812,
+      "lon": 9.9890232,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3255993297"
+    },
+    "HHH": {
+      "code": "HHH",
+      "name": "Hamburg Hbf",
+      "lat": 53.5531993,
+      "lon": 10.0064364,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1680910488"
+    },
+    "HI": {
+      "code": "HI",
+      "name": "Hildesheim Hbf",
+      "lat": 52.1607208,
+      "lon": 9.9542033,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3616040153"
+    },
+    "HIDH": {
+      "code": "HIDH",
+      "name": "Hiddenh.-Schweicheln",
+      "lat": 52.1585358,
+      "lon": 8.6682967,
+      "source": "name",
+      "confidence": 0.648,
+      "osm": "node/1248816490"
+    },
+    "HL": {
+      "code": "HL",
+      "name": "Lübeck Hbf",
+      "lat": 53.8675937,
+      "lon": 10.6698551,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/25149874"
+    },
+    "HM": {
+      "code": "HM",
+      "name": "Hameln",
+      "lat": 52.1017806,
+      "lon": 9.3756863,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2691929445"
+    },
+    "HML": {
+      "code": "HML",
+      "name": "HannoverMesseLaatzen",
+      "lat": 52.31737,
+      "lon": 9.79248,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/250587750"
+    },
+    "HN": {
+      "code": "HN",
+      "name": "Heilbronn Hbf",
+      "lat": 49.1431403,
+      "lon": 9.2076637,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/27385328"
+    },
+    "HNB": {
+      "code": "HNB",
+      "name": "Herrnburg",
+      "lat": 53.8377199,
+      "lon": 10.7597958,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/332785625"
+    },
+    "HO": {
+      "code": "HO",
+      "name": "Hof Hbf",
+      "lat": 50.3080628,
+      "lon": 11.923314,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/539318253"
+    },
+    "HOCK": {
+      "code": "HOCK",
+      "name": "Hockeroda",
+      "lat": 50.5973955,
+      "lon": 11.4340892,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3072294051"
+    },
+    "HOE": {
+      "code": "HOE",
+      "name": "Höchst(Odenw)",
+      "lat": 49.794509,
+      "lon": 8.9885596,
+      "source": "name",
+      "confidence": 0.645,
+      "osm": "node/258872896"
+    },
+    "HOLT": {
+      "code": "HOLT",
+      "name": "Holthusen",
+      "lat": 53.556497,
+      "lon": 11.3658914,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3607507615"
+    },
+    "HOLZ": {
+      "code": "HOLZ",
+      "name": "Holzminden",
+      "lat": 51.8202064,
+      "lon": 9.4538193,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/290247419"
+    },
+    "HOM": {
+      "code": "HOM",
+      "name": "Homburg(Saar)Hbf",
+      "lat": 49.3278137,
+      "lon": 7.3365309,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/117552968"
+    },
+    "HOR": {
+      "code": "HOR",
+      "name": "Horb",
+      "lat": 48.441813,
+      "lon": 8.6889737,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2848020286"
+    },
+    "HORK": {
+      "code": "HORK",
+      "name": "Horka",
+      "lat": 51.3039041,
+      "lon": 14.9020848,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2805153632"
+    },
+    "HORR": {
+      "code": "HORR",
+      "name": "Horrem",
+      "lat": 50.9163462,
+      "lon": 6.7133399,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4538174597"
+    },
+    "HOS": {
+      "code": "HOS",
+      "name": "Hosena",
+      "lat": 51.4547472,
+      "lon": 14.0158266,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3110208785"
+    },
+    "HOSP": {
+      "code": "HOSP",
+      "name": "Hochspeyer",
+      "lat": 49.4440123,
+      "lon": 7.903399,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/269393203"
+    },
+    "HRB": {
+      "code": "HRB",
+      "name": "Herrenberg",
+      "lat": 48.594059,
+      "lon": 8.8629217,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1449139682"
+    },
+    "HRO": {
+      "code": "HRO",
+      "name": "Rostock Hbf",
+      "lat": 54.0781503,
+      "lon": 12.1311246,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/987773654"
+    },
+    "HST": {
+      "code": "HST",
+      "name": "Stralsund Hbf",
+      "lat": 54.3088727,
+      "lon": 13.0777309,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/277350630"
+    },
+    "HU": {
+      "code": "HU",
+      "name": "Hanau Hbf",
+      "lat": 50.1210733,
+      "lon": 8.9292147,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/33640346"
+    },
+    "HUS": {
+      "code": "HUS",
+      "name": "Husum",
+      "lat": 54.4720689,
+      "lon": 9.0560508,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3632945747"
+    },
+    "HY": {
+      "code": "HY",
+      "name": "Hoyerswerda",
+      "lat": 51.4327781,
+      "lon": 14.2311222,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3028759519"
+    },
+    "HZ": {
+      "code": "HZ",
+      "name": "Herzberg(Harz)",
+      "lat": 51.6437945,
+      "lon": 10.3298518,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/11494411687"
+    },
+    "IBB": {
+      "code": "IBB",
+      "name": "Ibbenbüren",
+      "lat": 52.27689,
+      "lon": 7.7214524,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/510601695"
+    },
+    "IGGR": {
+      "code": "IGGR",
+      "name": "Igel(Gr)",
+      "lat": 49.7075341,
+      "lon": 6.5501168,
+      "source": "name",
+      "confidence": 0.91,
+      "osm": "node/700960967"
+    },
+    "IMM": {
+      "code": "IMM",
+      "name": "Immendingen",
+      "lat": 47.9364338,
+      "lon": 8.7293273,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1001455338"
+    },
+    "IN": {
+      "code": "IN",
+      "name": "Ingolstadt Hbf",
+      "lat": 48.7443901,
+      "lon": 11.4374071,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3543804400"
+    },
+    "IS": {
+      "code": "IS",
+      "name": "Iserlohn",
+      "lat": 51.3732913,
+      "lon": 7.6913602,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/441581619"
+    },
+    "IZ": {
+      "code": "IZ",
+      "name": "Itzehoe",
+      "lat": 53.9242344,
+      "lon": 9.5100452,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3679469445"
+    },
+    "JB": {
+      "code": "JB",
+      "name": "Jüterbog",
+      "lat": 51.9974208,
+      "lon": 13.0540462,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/249568608"
+    },
+    "JE": {
+      "code": "JE",
+      "name": "Jessen(Elster)",
+      "lat": 51.7927537,
+      "lon": 12.9546955,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2923528557"
+    },
+    "JP": {
+      "code": "JP",
+      "name": "Jena Paradies",
+      "lat": 50.924932,
+      "lon": 11.5876601,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1126168394"
+    },
+    "JS": {
+      "code": "JS",
+      "name": "Jena Saalbf",
+      "lat": 50.9367569,
+      "lon": 11.5936451,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3056230864"
+    },
+    "JUEB": {
+      "code": "JUEB",
+      "name": "Jübek",
+      "lat": 54.5589408,
+      "lon": 9.405124,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3167159118"
+    },
+    "JW": {
+      "code": "JW",
+      "name": "Jena West",
+      "lat": 50.9231871,
+      "lon": 11.5777991,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3056230865"
+    },
+    "K": {
+      "code": "K",
+      "name": "Köln Hbf",
+      "lat": 50.9427839,
+      "lon": 6.9590705,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2399559029"
+    },
+    "KA": {
+      "code": "KA",
+      "name": "Karlsruhe Hbf",
+      "lat": 48.9936164,
+      "lon": 8.4020518,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2574283615"
+    },
+    "KADU": {
+      "code": "KADU",
+      "name": "Karlsruhe-Durlach",
+      "lat": 49.0020956,
+      "lon": 8.4622543,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2958859136"
+    },
+    "KAHL": {
+      "code": "KAHL",
+      "name": "Kahl(Main)",
+      "lat": 50.0765616,
+      "lon": 9.0054828,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2990369235"
+    },
+    "KALD": {
+      "code": "KALD",
+      "name": "Kaldenkirchen",
+      "lat": 51.3272758,
+      "lon": 6.2031729,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3428788689"
+    },
+    "KAM": {
+      "code": "KAM",
+      "name": "Kamen",
+      "lat": 51.5852133,
+      "lon": 7.6611059,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/293548081"
+    },
+    "KAMZ": {
+      "code": "KAMZ",
+      "name": "Kamenz(Sachs)",
+      "lat": 51.2740509,
+      "lon": 14.0921657,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2874334710"
+    },
+    "KAUF": {
+      "code": "KAUF",
+      "name": "Kaufering",
+      "lat": 48.0812007,
+      "lon": 10.8548739,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/13796529"
+    },
+    "KB": {
+      "code": "KB",
+      "name": "Korbach Hbf",
+      "lat": 51.2789035,
+      "lon": 8.8726688,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4529161946"
+    },
+    "KBFL": {
+      "code": "KBFL",
+      "name": "Köln/Bonn Flughafen",
+      "lat": 50.8790802,
+      "lon": 7.1193621,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4530820016"
+    },
+    "KBR": {
+      "code": "KBR",
+      "name": "Königsbrück",
+      "lat": 51.2601564,
+      "lon": 13.8999851,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2839403405"
+    },
+    "KDEU": {
+      "code": "KDEU",
+      "name": "Köln Messe/Deutz",
+      "lat": 50.9409887,
+      "lon": 6.9751312,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/74880878"
+    },
+    "KE": {
+      "code": "KE",
+      "name": "Kempten(Allgäu)Hbf",
+      "lat": 47.7119399,
+      "lon": 10.3176518,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4530820004"
+    },
+    "KEGR": {
+      "code": "KEGR",
+      "name": "Kehl(Gr)",
+      "lat": 48.5768371,
+      "lon": 7.8071226,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/2931354552"
+    },
+    "KEHL": {
+      "code": "KEHL",
+      "name": "Kehl",
+      "lat": 48.5768371,
+      "lon": 7.8071226,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2931354552"
+    },
+    "KEHR": {
+      "code": "KEHR",
+      "name": "Köln-Ehrenfeld",
+      "lat": 50.9515024,
+      "lon": 6.9165293,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4551541317"
+    },
+    "KF": {
+      "code": "KF",
+      "name": "Kaufbeuren",
+      "lat": 47.8756167,
+      "lon": 10.6297629,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1026998131"
+    },
+    "KH": {
+      "code": "KH",
+      "name": "Bad Kreuznach",
+      "lat": 49.8428494,
+      "lon": 7.8667379,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/27358967"
+    },
+    "KI": {
+      "code": "KI",
+      "name": "Kiel Hbf",
+      "lat": 54.3134463,
+      "lon": 10.1310136,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4257641280"
+    },
+    "KL": {
+      "code": "KL",
+      "name": "Kaiserslautern Hbf",
+      "lat": 49.4359851,
+      "lon": 7.7689299,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/30959690"
+    },
+    "KLB": {
+      "code": "KLB",
+      "name": "Kirchenlaibach",
+      "lat": 49.8699667,
+      "lon": 11.7763403,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/32127148"
+    },
+    "KLE": {
+      "code": "KLE",
+      "name": "Kleve",
+      "lat": 51.789684,
+      "lon": 6.1462027,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2639048632"
+    },
+    "KLG": {
+      "code": "KLG",
+      "name": "Kißlegg",
+      "lat": 47.7935805,
+      "lon": 9.8817723,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/99951106"
+    },
+    "KO": {
+      "code": "KO",
+      "name": "Koblenz Hbf",
+      "lat": 50.3508227,
+      "lon": 7.5892636,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3524305897"
+    },
+    "KOEB": {
+      "code": "KOEB",
+      "name": "Koblenz-Ehrenbreit.",
+      "lat": 50.36184,
+      "lon": 7.60993,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/4545701893"
+    },
+    "KOEN": {
+      "code": "KOEN",
+      "name": "Königsbach(Baden)",
+      "lat": 48.9626255,
+      "lon": 8.6087349,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1420864259"
+    },
+    "KOET": {
+      "code": "KOET",
+      "name": "Köthen",
+      "lat": 51.7523008,
+      "lon": 11.9892892,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2975991455"
+    },
+    "KOLZ": {
+      "code": "KOLZ",
+      "name": "Koblenz-Lützel",
+      "lat": 50.3675506,
+      "lon": 7.5915732,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3086422124"
+    },
+    "KON": {
+      "code": "KON",
+      "name": "Könnern",
+      "lat": 51.6741196,
+      "lon": 11.7797781,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/359969892"
+    },
+    "KR": {
+      "code": "KR",
+      "name": "Krefeld Hbf",
+      "lat": 51.3257368,
+      "lon": 6.5701629,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2576190023"
+    },
+    "KREI": {
+      "code": "KREI",
+      "name": "Kreiensen",
+      "lat": 51.8513638,
+      "lon": 9.9675102,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3059639308"
+    },
+    "KREU": {
+      "code": "KREU",
+      "name": "Kreuztal",
+      "lat": 50.9556286,
+      "lon": 7.992342,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4563438035"
+    },
+    "KS": {
+      "code": "KS",
+      "name": "Kassel-Wilhelmshöhe",
+      "lat": 51.3113881,
+      "lon": 9.4477049,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/260716557"
+    },
+    "KSHB": {
+      "code": "KSHB",
+      "name": "Kassel Hbf",
+      "lat": 51.3183386,
+      "lon": 9.4896007,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/206670863"
+    },
+    "KTW": {
+      "code": "KTW",
+      "name": "Kettwig",
+      "lat": 51.3635478,
+      "lon": 6.9540871,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3459168296"
+    },
+    "KUF": {
+      "code": "KUF",
+      "name": "Kufstein",
+      "lat": 47.5829718,
+      "lon": 12.165727,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1364686371"
+    },
+    "KW": {
+      "code": "KW",
+      "name": "Königs Wusterhausen",
+      "lat": 52.2967046,
+      "lon": 13.631528,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3508978355"
+    },
+    "L": {
+      "code": "L",
+      "name": "Leipzig Hbf",
+      "lat": 51.3465518,
+      "lon": 12.3830858,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/376142577"
+    },
+    "LA": {
+      "code": "LA",
+      "name": "Landshut(Bay)Hbf",
+      "lat": 48.5475468,
+      "lon": 12.1360812,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/534753716"
+    },
+    "LAA": {
+      "code": "LAA",
+      "name": "Laage(Meckl)",
+      "lat": 53.9194744,
+      "lon": 12.3395388,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1329847655"
+    },
+    "LAGE": {
+      "code": "LAGE",
+      "name": "Lage(Lippe)",
+      "lat": 51.9916163,
+      "lon": 8.8013296,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2015926135"
+    },
+    "LAUD": {
+      "code": "LAUD",
+      "name": "Lauda",
+      "lat": 49.5656248,
+      "lon": 9.7094441,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3176948218"
+    },
+    "LAUT": {
+      "code": "LAUT",
+      "name": "Lauterbach(Hess)Nord",
+      "lat": 50.6438852,
+      "lon": 9.4067939,
+      "source": "name",
+      "confidence": 0.775,
+      "osm": "node/295909543"
+    },
+    "LAWL": {
+      "code": "LAWL",
+      "name": "Langwedel",
+      "lat": 52.977957,
+      "lon": 9.1947349,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/347475804"
+    },
+    "LB": {
+      "code": "LB",
+      "name": "Ludwigsburg",
+      "lat": 48.8922609,
+      "lon": 9.1852056,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3057125121"
+    },
+    "LBB": {
+      "code": "LBB",
+      "name": "Lübbenau(Spreewald)",
+      "lat": 51.8620528,
+      "lon": 13.9611658,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2319624842"
+    },
+    "LBG": {
+      "code": "LBG",
+      "name": "Velbert-Langenberg",
+      "lat": 51.354968,
+      "lon": 7.122484,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2174217422"
+    },
+    "LCH": {
+      "code": "LCH",
+      "name": "Laucha(Unstrut)",
+      "lat": 51.2219966,
+      "lon": 11.6789059,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2831483155"
+    },
+    "LD": {
+      "code": "LD",
+      "name": "Landau(Pfalz)Hbf",
+      "lat": 49.1979317,
+      "lon": 8.1261523,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/117372662"
+    },
+    "LEES": {
+      "code": "LEES",
+      "name": "Leese-Stolzenau",
+      "lat": 52.5093677,
+      "lon": 9.1099414,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/174045577"
+    },
+    "LEHR": {
+      "code": "LEHR",
+      "name": "Lehrte",
+      "lat": 52.3764871,
+      "lon": 9.9742264,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/21306328"
+    },
+    "LEIF": {
+      "code": "LEIF",
+      "name": "Leinefelde",
+      "lat": 51.3887935,
+      "lon": 10.3287244,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3074120081"
+    },
+    "LER": {
+      "code": "LER",
+      "name": "Leer(Ostfriesl)",
+      "lat": 53.2313892,
+      "lon": 7.4651589,
+      "source": "name",
+      "confidence": 0.674,
+      "osm": "node/4530820003"
+    },
+    "LETM": {
+      "code": "LETM",
+      "name": "Iserlohn-Letmathe",
+      "lat": 51.3628127,
+      "lon": 7.6183327,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/259047139"
+    },
+    "LEUT": {
+      "code": "LEUT",
+      "name": "Leutkirch",
+      "lat": 47.8263961,
+      "lon": 10.0162238,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/283176045"
+    },
+    "LEVM": {
+      "code": "LEVM",
+      "name": "Leverkusen Mitte",
+      "lat": 51.031774,
+      "lon": 6.9916768,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2640970110"
+    },
+    "LG": {
+      "code": "LG",
+      "name": "Lüneburg",
+      "lat": 53.2497728,
+      "lon": 10.4197721,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3594997072"
+    },
+    "LHFL": {
+      "code": "LHFL",
+      "name": "Leipzig/Halle Flugh",
+      "lat": 51.4233121,
+      "lon": 12.2236458,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3602155783"
+    },
+    "LI": {
+      "code": "LI",
+      "name": "Lindau-Insel",
+      "lat": 47.544202,
+      "lon": 9.6808298,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/13801901"
+    },
+    "LIF": {
+      "code": "LIF",
+      "name": "Lichtenfels",
+      "lat": 50.1462694,
+      "lon": 11.0589522,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/21438697"
+    },
+    "LIPP": {
+      "code": "LIPP",
+      "name": "Lippstadt",
+      "lat": 51.6706881,
+      "lon": 8.3483173,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4310127539"
+    },
+    "LIRE": {
+      "code": "LIRE",
+      "name": "Lindau-Reutin",
+      "lat": 47.5524552,
+      "lon": 9.7031148,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4815522994"
+    },
+    "LLEU": {
+      "code": "LLEU",
+      "name": "Leipzig-Leutzsch",
+      "lat": 51.3540526,
+      "lon": 12.3048951,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2536347483"
+    },
+    "LM": {
+      "code": "LM",
+      "name": "Limburg(Lahn)",
+      "lat": 50.3844765,
+      "lon": 8.0621441,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3041262555"
+    },
+    "LMS": {
+      "code": "LMS",
+      "name": "Limburg Süd",
+      "lat": 50.3824887,
+      "lon": 8.0960966,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4530820013"
+    },
+    "LN": {
+      "code": "LN",
+      "name": "Lübben(Spreewald)",
+      "lat": 51.940029,
+      "lon": 13.8765309,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2319615682"
+    },
+    "LOEB": {
+      "code": "LOEB",
+      "name": "Löbau(Sachs)",
+      "lat": 51.0993856,
+      "lon": 14.671919,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2793052360"
+    },
+    "LOEH": {
+      "code": "LOEH",
+      "name": "Löhne(Westf)",
+      "lat": 52.1965102,
+      "lon": 8.7139521,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/26112734"
+    },
+    "LOH": {
+      "code": "LOH",
+      "name": "Lohmen",
+      "lat": 50.9891773,
+      "lon": 13.9876892,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/253983582"
+    },
+    "LOLL": {
+      "code": "LOLL",
+      "name": "Lollar",
+      "lat": 50.6476616,
+      "lon": 8.7011207,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/12736899303"
+    },
+    "LOW": {
+      "code": "LOW",
+      "name": "Löwenberg(Mark)",
+      "lat": 52.8967303,
+      "lon": 13.1899592,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3827714922"
+    },
+    "LPLA": {
+      "code": "LPLA",
+      "name": "Leipzig-Plagwitz",
+      "lat": 51.3280581,
+      "lon": 12.3220577,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3997898906"
+    },
+    "LSZ": {
+      "code": "LSZ",
+      "name": "Bad Langensalza",
+      "lat": 51.1015362,
+      "lon": 10.64077,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3074080872"
+    },
+    "LU": {
+      "code": "LU",
+      "name": "Ludwigshafen(Rh)Hbf",
+      "lat": 49.4775595,
+      "lon": 8.4341483,
+      "source": "name",
+      "confidence": 0.738,
+      "osm": "node/66795510"
+    },
+    "LUEN": {
+      "code": "LUEN",
+      "name": "Lünen Hbf",
+      "lat": 51.6170577,
+      "lon": 7.529423,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1293240517"
+    },
+    "LUF": {
+      "code": "LUF",
+      "name": "Ludwigsfelde",
+      "lat": 52.2983507,
+      "lon": 13.267456,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1852095850"
+    },
+    "LWL": {
+      "code": "LWL",
+      "name": "Ludwigslust",
+      "lat": 53.334718,
+      "lon": 11.4945852,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/99994278"
+    },
+    "M": {
+      "code": "M",
+      "name": "München Hbf",
+      "lat": 48.1407253,
+      "lon": 11.5569426,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2470201868"
+    },
+    "MA": {
+      "code": "MA",
+      "name": "Mannheim Hbf",
+      "lat": 49.4792363,
+      "lon": 8.4694107,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/25439439"
+    },
+    "MAK": {
+      "code": "MAK",
+      "name": "Marktredwitz",
+      "lat": 50.0044648,
+      "lon": 12.082401,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/13896024"
+    },
+    "MALS": {
+      "code": "MALS",
+      "name": "Malsfeld",
+      "lat": 51.0973506,
+      "lon": 9.534792,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/456815746"
+    },
+    "MARG": {
+      "code": "MARG",
+      "name": "Markkleeberg-Großst",
+      "lat": 51.2625137,
+      "lon": 12.3763105,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1834231122"
+    },
+    "MCK": {
+      "code": "MCK",
+      "name": "Mühlacker",
+      "lat": 48.9530851,
+      "lon": 8.8458301,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/26617815"
+    },
+    "MD": {
+      "code": "MD",
+      "name": "Magdeburg Hbf",
+      "lat": 52.1305167,
+      "lon": 11.6267187,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3087634633"
+    },
+    "MDR": {
+      "code": "MDR",
+      "name": "Magdeburg-Rothensee",
+      "lat": 52.1865553,
+      "lon": 11.6479324,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/5682467384"
+    },
+    "MEHL": {
+      "code": "MEHL",
+      "name": "Mehltheuer",
+      "lat": 50.5440614,
+      "lon": 12.0364612,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2154645945"
+    },
+    "MEI": {
+      "code": "MEI",
+      "name": "Meißen",
+      "lat": 51.1630024,
+      "lon": 13.4829412,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2702296184"
+    },
+    "MELL": {
+      "code": "MELL",
+      "name": "Mellingen(Thür)",
+      "lat": 50.9499988,
+      "lon": 11.3944296,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3059743770"
+    },
+    "MER": {
+      "code": "MER",
+      "name": "Merseburg Hbf",
+      "lat": 51.3568506,
+      "lon": 11.9904345,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/248220535"
+    },
+    "MERK": {
+      "code": "MERK",
+      "name": "Merklingen - S. Alb",
+      "lat": 48.5211319,
+      "lon": 9.7410035,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4549139114"
+    },
+    "MET": {
+      "code": "MET",
+      "name": "Mellrichstadt Bf",
+      "lat": 50.4244694,
+      "lon": 10.3066804,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/30903112"
+    },
+    "MG": {
+      "code": "MG",
+      "name": "Mönchengladbach Hbf",
+      "lat": 51.1967199,
+      "lon": 6.4462733,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2631683231"
+    },
+    "MH": {
+      "code": "MH",
+      "name": "Mülheim(Ruhr)Hbf",
+      "lat": 51.4313214,
+      "lon": 6.8865323,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3229712459"
+    },
+    "MI": {
+      "code": "MI",
+      "name": "Minden(Westf)",
+      "lat": 52.2905618,
+      "lon": 8.9344598,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1202746817"
+    },
+    "MIDO": {
+      "code": "MIDO",
+      "name": "Michendorf",
+      "lat": 52.3165997,
+      "lon": 13.0309886,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3417780794"
+    },
+    "MIL": {
+      "code": "MIL",
+      "name": "Miltenberg",
+      "lat": 49.70641,
+      "lon": 9.2486447,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3175310458"
+    },
+    "MIN": {
+      "code": "MIN",
+      "name": "Mindelheim",
+      "lat": 48.0449169,
+      "lon": 10.5016383,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/14017109"
+    },
+    "MIW": {
+      "code": "MIW",
+      "name": "Mittweida",
+      "lat": 50.9872313,
+      "lon": 12.9598711,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/6860485360"
+    },
+    "MM": {
+      "code": "MM",
+      "name": "Memmingen",
+      "lat": 47.985407,
+      "lon": 10.1869867,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/13620866"
+    },
+    "MOST": {
+      "code": "MOST",
+      "name": "München Ost",
+      "lat": 48.1277214,
+      "lon": 11.6055187,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2465304880"
+    },
+    "MPAS": {
+      "code": "MPAS",
+      "name": "München-Pasing",
+      "lat": 48.1499561,
+      "lon": 11.4617667,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2476438979"
+    },
+    "MR": {
+      "code": "MR",
+      "name": "Marburg(Lahn)",
+      "lat": 50.8192169,
+      "lon": 8.7750878,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2821118190"
+    },
+    "MS": {
+      "code": "MS",
+      "name": "Münster(Westf)Hbf",
+      "lat": 51.9564055,
+      "lon": 7.635792,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3374898279"
+    },
+    "MT": {
+      "code": "MT",
+      "name": "Montabaur",
+      "lat": 50.4448297,
+      "lon": 7.8252239,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2453992382"
+    },
+    "MUE": {
+      "code": "MUE",
+      "name": "Mühldorf(Oberbay)",
+      "lat": 48.2482939,
+      "lon": 12.5196179,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1696214717"
+    },
+    "MZ": {
+      "code": "MZ",
+      "name": "Mainz Hbf",
+      "lat": 50.001113,
+      "lon": 8.258723,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/7141879068"
+    },
+    "MZBI": {
+      "code": "MZBI",
+      "name": "Mainz-Bischofsheim",
+      "lat": 49.9931,
+      "lon": 8.3578777,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4371485220"
+    },
+    "N": {
+      "code": "N",
+      "name": "Nürnberg Hbf",
+      "lat": 49.4468617,
+      "lon": 11.0818486,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2616227985"
+    },
+    "NAU": {
+      "code": "NAU",
+      "name": "Nauen",
+      "lat": 52.6127314,
+      "lon": 12.8855858,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/260374327"
+    },
+    "NB": {
+      "code": "NB",
+      "name": "Neubrandenburg",
+      "lat": 53.5618868,
+      "lon": 13.2615857,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/248929513"
+    },
+    "NDD": {
+      "code": "NDD",
+      "name": "Neudietendorf",
+      "lat": 50.9138874,
+      "lon": 10.9097617,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/7997941881"
+    },
+    "NDF": {
+      "code": "NDF",
+      "name": "Narsdorf",
+      "lat": 51.0092809,
+      "lon": 12.7134777,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3911497600"
+    },
+    "NDH": {
+      "code": "NDH",
+      "name": "Nordhausen",
+      "lat": 51.49281,
+      "lon": 10.7891523,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3074826105"
+    },
+    "NE": {
+      "code": "NE",
+      "name": "Neuss Hbf",
+      "lat": 51.2044376,
+      "lon": 6.6846709,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1868965214"
+    },
+    "NEA": {
+      "code": "NEA",
+      "name": "Neustadt(Aisch)Bahnh",
+      "lat": 49.5767278,
+      "lon": 10.588158,
+      "source": "name",
+      "confidence": 0.742,
+      "osm": "node/4151906289"
+    },
+    "NECK": {
+      "code": "NECK",
+      "name": "Mosbach-Neckarelz",
+      "lat": 49.3487566,
+      "lon": 9.1129764,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1606633179"
+    },
+    "NENN": {
+      "code": "NENN",
+      "name": "Bad Nenndorf",
+      "lat": 52.3437445,
+      "lon": 9.3785729,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3284803078"
+    },
+    "NEUD": {
+      "code": "NEUD",
+      "name": "Neustadt(Dosse)",
+      "lat": 52.8533306,
+      "lon": 12.4500127,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/30229471"
+    },
+    "NEUF": {
+      "code": "NEUF",
+      "name": "Neufahrn(Niederbay)",
+      "lat": 48.7299318,
+      "lon": 12.1903603,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/35707428"
+    },
+    "NEUK": {
+      "code": "NEUK",
+      "name": "Neukieritzsch",
+      "lat": 51.1508549,
+      "lon": 12.4127504,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1931317878"
+    },
+    "NEUS": {
+      "code": "NEUS",
+      "name": "Neustadt(Sachs)",
+      "lat": 51.0213807,
+      "lon": 14.213475,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/253993527"
+    },
+    "NEUZ": {
+      "code": "NEUZ",
+      "name": "Neuzelle",
+      "lat": 52.0992016,
+      "lon": 14.6486565,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2399607852"
+    },
+    "NFS": {
+      "code": "NFS",
+      "name": "Nürnberg Frankensta",
+      "lat": 49.4309138,
+      "lon": 11.129835,
+      "source": "name",
+      "confidence": 0.676,
+      "osm": "node/2975445573"
+    },
+    "NGM": {
+      "code": "NGM",
+      "name": "Neckargemünd",
+      "lat": 49.3938234,
+      "lon": 8.7883033,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1910960334"
+    },
+    "NHM": {
+      "code": "NHM",
+      "name": "Bad Nauheim",
+      "lat": 50.3680459,
+      "lon": 8.7491579,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3605950200"
+    },
+    "NI": {
+      "code": "NI",
+      "name": "Nienburg(Weser)",
+      "lat": 52.6453759,
+      "lon": 9.2178273,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4530820001"
+    },
+    "NIDA": {
+      "code": "NIDA",
+      "name": "Nidderau",
+      "lat": 50.2310258,
+      "lon": 8.8800504,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/36308672"
+    },
+    "NIDD": {
+      "code": "NIDD",
+      "name": "Nidda",
+      "lat": 50.4112514,
+      "lon": 8.9991565,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/12104066298"
+    },
+    "NIDH": {
+      "code": "NIDH",
+      "name": "Niedernhausen(Ts)",
+      "lat": 50.1600642,
+      "lon": 8.3126015,
+      "source": "name",
+      "confidence": 0.655,
+      "osm": "node/660667810"
+    },
+    "NILA": {
+      "code": "NILA",
+      "name": "Niederlahnstein",
+      "lat": 50.3163608,
+      "lon": 7.5994894,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/253367571"
+    },
+    "NK": {
+      "code": "NK",
+      "name": "Neunkirchen(Saar)Hbf",
+      "lat": 49.3532843,
+      "lon": 7.1768732,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/264464845"
+    },
+    "NKN": {
+      "code": "NKN",
+      "name": "Neukirchen(b Sulzb)",
+      "lat": 47.2510649,
+      "lon": 12.2821823,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/2517951362"
+    },
+    "NMB": {
+      "code": "NMB",
+      "name": "Naumburg(Saale)Hbf",
+      "lat": 51.1629266,
+      "lon": 11.7966387,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3073802252"
+    },
+    "NMK": {
+      "code": "NMK",
+      "name": "Neumark(Sachs)",
+      "lat": 50.6605081,
+      "lon": 12.3531604,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/601622758"
+    },
+    "NMO": {
+      "code": "NMO",
+      "name": "Neumarkt(Oberpf)",
+      "lat": 49.2733225,
+      "lon": 11.4566709,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/34003277"
+    },
+    "NMS": {
+      "code": "NMS",
+      "name": "Neumünster",
+      "lat": 54.0761041,
+      "lon": 9.9799657,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/7160009313"
+    },
+    "NMV": {
+      "code": "NMV",
+      "name": "Neumarkt-St Veit",
+      "lat": 48.3612549,
+      "lon": 12.5030124,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/40213263"
+    },
+    "NMW": {
+      "code": "NMW",
+      "name": "Neuenmarkt-Wirsberg",
+      "lat": 50.0936924,
+      "lon": 11.5803209,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/6827343800"
+    },
+    "NOE": {
+      "code": "NOE",
+      "name": "Nördlingen",
+      "lat": 48.8504951,
+      "lon": 10.4980963,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4517349894"
+    },
+    "NOM": {
+      "code": "NOM",
+      "name": "Northeim(Han)",
+      "lat": 51.7031949,
+      "lon": 9.9865371,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3059639313"
+    },
+    "NOR": {
+      "code": "NOR",
+      "name": "Norden",
+      "lat": 53.5880655,
+      "lon": 7.2192605,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4252690385"
+    },
+    "NP": {
+      "code": "NP",
+      "name": "Neuruppin West",
+      "lat": 52.9263651,
+      "lon": 12.7941323,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3239187600"
+    },
+    "NR": {
+      "code": "NR",
+      "name": "Neuwied",
+      "lat": 50.4314033,
+      "lon": 7.473471,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4545760905"
+    },
+    "NST": {
+      "code": "NST",
+      "name": "Nordstemmen",
+      "lat": 52.1675749,
+      "lon": 9.7904788,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3059639311"
+    },
+    "NW": {
+      "code": "NW",
+      "name": "Neustadt(Weinstr)Hbf",
+      "lat": 49.3495669,
+      "lon": 8.1403886,
+      "source": "name",
+      "confidence": 0.718,
+      "osm": "node/84766819"
+    },
+    "NWAL": {
+      "code": "NWAL",
+      "name": "Niederwalgern",
+      "lat": 50.7366445,
+      "lon": 8.7087288,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3920248325"
+    },
+    "NZ": {
+      "code": "NZ",
+      "name": "Neustrelitz Hbf",
+      "lat": 53.3592383,
+      "lon": 13.0745118,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4247176265"
+    },
+    "OB": {
+      "code": "OB",
+      "name": "Oberhausen Hbf",
+      "lat": 51.4749062,
+      "lon": 6.8516806,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/449582627"
+    },
+    "OBRO": {
+      "code": "OBRO",
+      "name": "Rödermark-Ob.Roden",
+      "lat": 49.9733473,
+      "lon": 8.8289584,
+      "source": "name",
+      "confidence": 0.735,
+      "osm": "node/34916806"
+    },
+    "OD": {
+      "code": "OD",
+      "name": "Bad Oldesloe",
+      "lat": 53.8052678,
+      "lon": 10.3822381,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/620379882"
+    },
+    "OEB": {
+      "code": "OEB",
+      "name": "Oebisfelde",
+      "lat": 52.4392322,
+      "lon": 10.9839815,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/447379848"
+    },
+    "OERL": {
+      "code": "OERL",
+      "name": "Oerlinghausen",
+      "lat": 51.978795,
+      "lon": 8.6660953,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4536038417"
+    },
+    "OEYN": {
+      "code": "OEYN",
+      "name": "Bad Oeynhausen",
+      "lat": 52.205366,
+      "lon": 8.7965375,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3450593811"
+    },
+    "OF": {
+      "code": "OF",
+      "name": "Offenbach(Main)Hbf",
+      "lat": 50.0992632,
+      "lon": 8.7614581,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2408291235"
+    },
+    "OG": {
+      "code": "OG",
+      "name": "Offenburg",
+      "lat": 48.4765153,
+      "lon": 7.9465414,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2931428598"
+    },
+    "OHA": {
+      "code": "OHA",
+      "name": "Osterode a. H. Mitte",
+      "lat": 51.7260598,
+      "lon": 10.2454644,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1624955265"
+    },
+    "OKZ": {
+      "code": "OKZ",
+      "name": "Oberkotzau",
+      "lat": 50.2663813,
+      "lon": 11.9319557,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1900540825"
+    },
+    "OL": {
+      "code": "OL",
+      "name": "Oldenburg(Oldb)Hbf",
+      "lat": 53.144191,
+      "lon": 8.2231132,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/91753264"
+    },
+    "OLD": {
+      "code": "OLD",
+      "name": "Oldenburg(Holst)",
+      "lat": 54.2839697,
+      "lon": 10.8826658,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/253313309"
+    },
+    "OO": {
+      "code": "OO",
+      "name": "Oberoderwitz",
+      "lat": 50.9661829,
+      "lon": 14.7088072,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1634644155"
+    },
+    "OR": {
+      "code": "OR",
+      "name": "Oranienburg",
+      "lat": 52.7539059,
+      "lon": 13.2493207,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/610830383"
+    },
+    "ORTR": {
+      "code": "ORTR",
+      "name": "Ortrand",
+      "lat": 51.3733889,
+      "lon": 13.7647538,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3110215498"
+    },
+    "OS": {
+      "code": "OS",
+      "name": "Osnabrück Hbf",
+      "lat": 52.2729063,
+      "lon": 8.0615665,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/268894281"
+    },
+    "OST": {
+      "code": "OST",
+      "name": "Osterburken",
+      "lat": 49.429606,
+      "lon": 9.4223821,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1608673999"
+    },
+    "OZ": {
+      "code": "OZ",
+      "name": "Oschatz",
+      "lat": 51.3116617,
+      "lon": 13.1057595,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2729212586"
+    },
+    "P": {
+      "code": "P",
+      "name": "Potsdam Hbf",
+      "lat": 52.3915165,
+      "lon": 13.0672235,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3421260909"
+    },
+    "PA": {
+      "code": "PA",
+      "name": "Passau Hbf",
+      "lat": 48.5737124,
+      "lon": 13.4504744,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/14334692"
+    },
+    "PB": {
+      "code": "PB",
+      "name": "Paderborn Hbf",
+      "lat": 51.7128598,
+      "lon": 8.7404385,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2675283037"
+    },
+    "PE": {
+      "code": "PE",
+      "name": "Peine",
+      "lat": 52.3189555,
+      "lon": 10.2306793,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/94566955"
+    },
+    "PEG": {
+      "code": "PEG",
+      "name": "Pegnitz",
+      "lat": 49.7588731,
+      "lon": 11.5476588,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/361220466"
+    },
+    "PEGA": {
+      "code": "PEGA",
+      "name": "Pegau",
+      "lat": 51.1659975,
+      "lon": 12.2410967,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2281857062"
+    },
+    "PF": {
+      "code": "PF",
+      "name": "Pforzheim Hbf",
+      "lat": 48.8939815,
+      "lon": 8.7032583,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/25972727"
+    },
+    "PIR": {
+      "code": "PIR",
+      "name": "Pirna",
+      "lat": 50.9625036,
+      "lon": 13.9283908,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2725563940"
+    },
+    "PL": {
+      "code": "PL",
+      "name": "Plauen(Vogtl) ob Bf",
+      "lat": 50.5060324,
+      "lon": 12.1296639,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1755712810"
+    },
+    "PLA": {
+      "code": "PLA",
+      "name": "Plaaz",
+      "lat": 53.8402395,
+      "lon": 12.3377287,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1918690811"
+    },
+    "PLAT": {
+      "code": "PLAT",
+      "name": "Plattling",
+      "lat": 48.7794821,
+      "lon": 12.8640159,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/10082568615"
+    },
+    "PLO": {
+      "code": "PLO",
+      "name": "Plochingen",
+      "lat": 48.7130273,
+      "lon": 9.4109739,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/277139678"
+    },
+    "PLTH": {
+      "code": "PLTH",
+      "name": "Plaue(Thür)",
+      "lat": 50.7785359,
+      "lon": 10.9087862,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2700123206"
+    },
+    "PPIR": {
+      "code": "PPIR",
+      "name": "Potsdam Pirschheide",
+      "lat": 52.3726756,
+      "lon": 13.011065,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3421851607"
+    },
+    "PRIB": {
+      "code": "PRIB",
+      "name": "Priemerburg",
+      "lat": 53.7959266,
+      "lon": 12.2228723,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/599049850"
+    },
+    "PRIE": {
+      "code": "PRIE",
+      "name": "Priestewitz",
+      "lat": 51.2505129,
+      "lon": 13.5092413,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2728618884"
+    },
+    "PRO": {
+      "code": "PRO",
+      "name": "Probstzella",
+      "lat": 50.5282604,
+      "lon": 11.3838049,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/9385932117"
+    },
+    "PRWK": {
+      "code": "PRWK",
+      "name": "Pritzwalk",
+      "lat": 53.14578,
+      "lon": 12.1848919,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1453910036"
+    },
+    "PS": {
+      "code": "PS",
+      "name": "Pirmasens Nord",
+      "lat": 49.2591259,
+      "lon": 7.6043884,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1523569924"
+    },
+    "PULS": {
+      "code": "PULS",
+      "name": "Pulsnitz",
+      "lat": 51.1882519,
+      "lon": 14.0138417,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2872818313"
+    },
+    "PUMS": {
+      "code": "PUMS",
+      "name": "Puttgarden(MS)",
+      "lat": 54.50092,
+      "lon": 11.22595,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/10658399628"
+    },
+    "PUTT": {
+      "code": "PUTT",
+      "name": "Puttgarden",
+      "lat": 54.50092,
+      "lon": 11.22595,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/10658399628"
+    },
+    "PW": {
+      "code": "PW",
+      "name": "Pasewalk",
+      "lat": 53.5150049,
+      "lon": 13.9892981,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/32828690"
+    },
+    "PZ": {
+      "code": "PZ",
+      "name": "Prenzlau",
+      "lat": 53.3222738,
+      "lon": 13.8666984,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4263811827"
+    },
+    "QFT": {
+      "code": "QFT",
+      "name": "Querfurt",
+      "lat": 51.3869387,
+      "lon": 11.6040442,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3414465879"
+    },
+    "QLB": {
+      "code": "QLB",
+      "name": "Quedlinburg",
+      "lat": 51.7850433,
+      "lon": 11.1519399,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3256649959"
+    },
+    "R": {
+      "code": "R",
+      "name": "Regensburg Hbf",
+      "lat": 49.0122056,
+      "lon": 12.0997326,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2703868858"
+    },
+    "RA": {
+      "code": "RA",
+      "name": "Rastatt",
+      "lat": 48.8605562,
+      "lon": 8.2156411,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/21322676"
+    },
+    "RAT": {
+      "code": "RAT",
+      "name": "Ratingen Ost",
+      "lat": 51.2953,
+      "lon": 6.863633,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1201312360"
+    },
+    "RCOL": {
+      "code": "RCOL",
+      "name": "Reichenbach(Ol)",
+      "lat": 51.1356756,
+      "lon": 14.795494,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2792268277"
+    },
+    "RCVO": {
+      "code": "RCVO",
+      "name": "Reichenbach(V) o Bf",
+      "lat": 50.6278813,
+      "lon": 12.2933375,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1835705894"
+    },
+    "RD": {
+      "code": "RD",
+      "name": "Rendsburg",
+      "lat": 54.3024043,
+      "lon": 9.6707886,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/447807100"
+    },
+    "RDW": {
+      "code": "RDW",
+      "name": "Radebeul-Kötzschenb",
+      "lat": 51.1077275,
+      "lon": 13.6287339,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1417426008"
+    },
+    "RE": {
+      "code": "RE",
+      "name": "Recklinghausen Hbf",
+      "lat": 51.6160957,
+      "lon": 7.203273,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3114398224"
+    },
+    "REM": {
+      "code": "REM",
+      "name": "Remagen",
+      "lat": 50.5773213,
+      "lon": 7.2297079,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/31172814"
+    },
+    "RENN": {
+      "code": "RENN",
+      "name": "Renningen",
+      "lat": 48.7751364,
+      "lon": 8.9322767,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/41345804"
+    },
+    "RHED": {
+      "code": "RHED",
+      "name": "Rheda-Wiedenbrück",
+      "lat": 51.8572204,
+      "lon": 8.2865189,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1874467318"
+    },
+    "RHEI": {
+      "code": "RHEI",
+      "name": "Rheine",
+      "lat": 52.27617,
+      "lon": 7.4340189,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3451020543"
+    },
+    "RHH": {
+      "code": "RHH",
+      "name": "Rheinhausen",
+      "lat": 51.3934978,
+      "lon": 6.7060777,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3392353018"
+    },
+    "RIE": {
+      "code": "RIE",
+      "name": "Riesa",
+      "lat": 51.3095415,
+      "lon": 13.2873347,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/961012947"
+    },
+    "RN": {
+      "code": "RN",
+      "name": "Rathenow",
+      "lat": 52.5997366,
+      "lon": 12.3549984,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1453621778"
+    },
+    "RO": {
+      "code": "RO",
+      "name": "Rosenheim",
+      "lat": 47.8503485,
+      "lon": 12.1195039,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2578699502"
+    },
+    "ROBL": {
+      "code": "ROBL",
+      "name": "Röblingen am See",
+      "lat": 51.4626576,
+      "lon": 11.6681651,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/90545284"
+    },
+    "ROHR": {
+      "code": "ROHR",
+      "name": "Rohrbach(Saar)",
+      "lat": 49.2766801,
+      "lon": 7.1576511,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/291866612"
+    },
+    "ROIL": {
+      "code": "ROIL",
+      "name": "Rohrbach(Ilm)",
+      "lat": 48.6063422,
+      "lon": 11.5733318,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/13803230"
+    },
+    "RONN": {
+      "code": "RONN",
+      "name": "Ronneburg(Thür)",
+      "lat": 50.85959,
+      "lon": 12.1821931,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3072542180"
+    },
+    "ROTT": {
+      "code": "ROTT",
+      "name": "Rottenbach",
+      "lat": 50.6895058,
+      "lon": 11.1706811,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1601694830"
+    },
+    "ROW": {
+      "code": "ROW",
+      "name": "Rotenburg(Wümme)",
+      "lat": 53.1124706,
+      "lon": 9.3908499,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3735069030"
+    },
+    "RS": {
+      "code": "RS",
+      "name": "Remscheid Hbf",
+      "lat": 51.17723,
+      "lon": 7.200008,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3231563544"
+    },
+    "RSL": {
+      "code": "RSL",
+      "name": "Roßlau(Elbe)",
+      "lat": 51.883838,
+      "lon": 12.2370501,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2892428835"
+    },
+    "RT": {
+      "code": "RT",
+      "name": "Reutlingen Hbf",
+      "lat": 48.4964698,
+      "lon": 9.2096132,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/25233549"
+    },
+    "RU": {
+      "code": "RU",
+      "name": "Rudolstadt(Thür)",
+      "lat": 50.7180031,
+      "lon": 11.3392256,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3059447826"
+    },
+    "RUHL": {
+      "code": "RUHL",
+      "name": "Ruhland",
+      "lat": 51.4552602,
+      "lon": 13.8701069,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/134330087"
+    },
+    "RW": {
+      "code": "RW",
+      "name": "Rottweil",
+      "lat": 48.1652403,
+      "lon": 8.6395551,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3179421514"
+    },
+    "RY": {
+      "code": "RY",
+      "name": "Rheydt Hbf",
+      "lat": 51.1632253,
+      "lon": 6.4396734,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3218812644"
+    },
+    "S": {
+      "code": "S",
+      "name": "Stuttgart Hbf",
+      "lat": 48.7856099,
+      "lon": 9.1833959,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1635698272"
+    },
+    "SAD": {
+      "code": "SAD",
+      "name": "Schwandorf",
+      "lat": 49.3263177,
+      "lon": 12.1038045,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2971146021"
+    },
+    "SALZ": {
+      "code": "SALZ",
+      "name": "Salzburg Hbf",
+      "lat": 47.8130618,
+      "lon": 13.045853,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/302097253"
+    },
+    "SAW": {
+      "code": "SAW",
+      "name": "Salzwedel",
+      "lat": 52.8582934,
+      "lon": 11.1611006,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/32881721"
+    },
+    "SB": {
+      "code": "SB",
+      "name": "Saarbrücken Hbf",
+      "lat": 49.2411972,
+      "lon": 6.990794,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/259449966"
+    },
+    "SBC": {
+      "code": "SBC",
+      "name": "Stuttgart-Bad Cannst",
+      "lat": 48.8014069,
+      "lon": 9.2168515,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3043452988"
+    },
+    "SBG": {
+      "code": "SBG",
+      "name": "Strasburg(Uckerm)",
+      "lat": 53.5151195,
+      "lon": 13.7434324,
+      "source": "name",
+      "confidence": 0.689,
+      "osm": "node/248926662"
+    },
+    "SBK": {
+      "code": "SBK",
+      "name": "Schönebeck(Elbe)",
+      "lat": 52.0188151,
+      "lon": 11.732941,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4465796002"
+    },
+    "SCHG": {
+      "code": "SCHG",
+      "name": "Schöna(Gr)",
+      "lat": 50.875881,
+      "lon": 14.2346784,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/2736597774"
+    },
+    "SCHH": {
+      "code": "SCHH",
+      "name": "Schaffhausen",
+      "lat": 47.6981052,
+      "lon": 8.6326837,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2428167137"
+    },
+    "SCHL": {
+      "code": "SCHL",
+      "name": "Schlüchtern",
+      "lat": 50.3413274,
+      "lon": 9.5099786,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/6270273186"
+    },
+    "SCHM": {
+      "code": "SCHM",
+      "name": "Schwelm",
+      "lat": 51.2905428,
+      "lon": 7.2896552,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/971081214"
+    },
+    "SCHW": {
+      "code": "SCHW",
+      "name": "Schwerte(Ruhr)",
+      "lat": 51.4425888,
+      "lon": 7.5592083,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2397237606"
+    },
+    "SDH": {
+      "code": "SDH",
+      "name": "Sondershausen",
+      "lat": 51.3700983,
+      "lon": 10.8493003,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/9797114633"
+    },
+    "SDL": {
+      "code": "SDL",
+      "name": "Stendal Hbf",
+      "lat": 52.5946768,
+      "lon": 11.8548875,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4530819998"
+    },
+    "SE": {
+      "code": "SE",
+      "name": "Bad Segeberg",
+      "lat": 53.9339402,
+      "lon": 10.3078883,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/273771068"
+    },
+    "SECK": {
+      "code": "SECK",
+      "name": "Seckach",
+      "lat": 49.441081,
+      "lon": 9.3386828,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1611541192"
+    },
+    "SEES": {
+      "code": "SEES",
+      "name": "Seesen",
+      "lat": 51.8871731,
+      "lon": 10.1739671,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3094234157"
+    },
+    "SFB": {
+      "code": "SFB",
+      "name": "Senftenberg",
+      "lat": 51.5270759,
+      "lon": 14.0037391,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3635889452"
+    },
+    "SFT": {
+      "code": "SFT",
+      "name": "Staßfurt",
+      "lat": 51.8515572,
+      "lon": 11.5878747,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3688452069"
+    },
+    "SG": {
+      "code": "SG",
+      "name": "Solingen Hbf",
+      "lat": 51.1611221,
+      "lon": 7.004223,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2204326323"
+    },
+    "SGH": {
+      "code": "SGH",
+      "name": "Sangerhausen",
+      "lat": 51.4798304,
+      "lon": 11.2943896,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/33836725"
+    },
+    "SGM": {
+      "code": "SGM",
+      "name": "Schwäbisch Gmünd",
+      "lat": 48.8010804,
+      "lon": 9.7879738,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/75360611"
+    },
+    "SHA": {
+      "code": "SHA",
+      "name": "Schwäb.Hall-Hessent",
+      "lat": 49.0966845,
+      "lon": 9.7672462,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/29502822"
+    },
+    "SHL": {
+      "code": "SHL",
+      "name": "Suhl",
+      "lat": 50.6050123,
+      "lon": 10.6826811,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3059296510"
+    },
+    "SHS": {
+      "code": "SHS",
+      "name": "Schönhausen(Elbe)",
+      "lat": 52.5908992,
+      "lon": 12.0405431,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2635299335"
+    },
+    "SI": {
+      "code": "SI",
+      "name": "Siegen Hbf",
+      "lat": 50.8759626,
+      "lon": 8.0164616,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/269763316"
+    },
+    "SIF": {
+      "code": "SIF",
+      "name": "Schifferstadt",
+      "lat": 49.3928169,
+      "lon": 8.3650612,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3175312886"
+    },
+    "SIG": {
+      "code": "SIG",
+      "name": "Sigmaringen",
+      "lat": 48.0871132,
+      "lon": 9.2219876,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3181470461"
+    },
+    "SIGB": {
+      "code": "SIGB",
+      "name": "Siegburg/Bonn",
+      "lat": 50.7940258,
+      "lon": 7.2026578,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/35879657"
+    },
+    "SIHA": {
+      "code": "SIHA",
+      "name": "Siershahn",
+      "lat": 50.4861034,
+      "lon": 7.7714844,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/296309788"
+    },
+    "SIMB": {
+      "code": "SIMB",
+      "name": "Simbach(Inn)",
+      "lat": 48.2628288,
+      "lon": 13.0229254,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/40202893"
+    },
+    "SIN": {
+      "code": "SIN",
+      "name": "Singen(Hohentwiel)",
+      "lat": 47.7590838,
+      "lon": 8.8409121,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3267688508"
+    },
+    "SINS": {
+      "code": "SINS",
+      "name": "Sinsheim(Elsenz) Hbf",
+      "lat": 49.2501683,
+      "lon": 8.8754995,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3175312889"
+    },
+    "SLB": {
+      "code": "SLB",
+      "name": "Sandersleben(Anh)",
+      "lat": 51.6787025,
+      "lon": 11.5597909,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/5546585679"
+    },
+    "SLF": {
+      "code": "SLF",
+      "name": "Saalfeld(Saale)",
+      "lat": 50.6504488,
+      "lon": 11.3745646,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2993548324"
+    },
+    "SLN": {
+      "code": "SLN",
+      "name": "Schmölln(Thür)",
+      "lat": 50.8981919,
+      "lon": 12.3548722,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/173947543"
+    },
+    "SLZ": {
+      "code": "SLZ",
+      "name": "Bad Salzungen",
+      "lat": 50.8151818,
+      "lon": 10.2310319,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3061947219"
+    },
+    "SM": {
+      "code": "SM",
+      "name": "Schmalkalden",
+      "lat": 50.7202015,
+      "lon": 10.4404865,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3061266970"
+    },
+    "SN": {
+      "code": "SN",
+      "name": "Schwerin Hbf",
+      "lat": 53.6353803,
+      "lon": 11.4075049,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/252098248"
+    },
+    "SO": {
+      "code": "SO",
+      "name": "Soest",
+      "lat": 51.5784166,
+      "lon": 8.1043635,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4310127541"
+    },
+    "SOEM": {
+      "code": "SOEM",
+      "name": "Sömmerda",
+      "lat": 51.1653589,
+      "lon": 11.1277028,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1717755149"
+    },
+    "SOL": {
+      "code": "SOL",
+      "name": "Soltau(Han)",
+      "lat": 52.98315,
+      "lon": 9.83239,
+      "source": "override",
+      "confidence": 1,
+      "osm": "way/1268217089"
+    },
+    "SON": {
+      "code": "SON",
+      "name": "Sonneberg(Thür)Hbf",
+      "lat": 50.3554468,
+      "lon": 11.1685439,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3061379655"
+    },
+    "SPAI": {
+      "code": "SPAI",
+      "name": "Spaichingen",
+      "lat": 48.0692112,
+      "lon": 8.7402368,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3078750351"
+    },
+    "SR": {
+      "code": "SR",
+      "name": "Straubing",
+      "lat": 48.8768797,
+      "lon": 12.5749261,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/34005244"
+    },
+    "STD": {
+      "code": "STD",
+      "name": "Stade",
+      "lat": 53.5960704,
+      "lon": 9.4775887,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/29040843"
+    },
+    "STEI": {
+      "code": "STEI",
+      "name": "Steinach(b Rothenb)",
+      "lat": 47.5009699,
+      "lon": 9.4420153,
+      "source": "name",
+      "confidence": 0.905,
+      "osm": "node/2320699196"
+    },
+    "STF": {
+      "code": "STF",
+      "name": "Straußfurt",
+      "lat": 51.1636654,
+      "lon": 10.9875053,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3073847174"
+    },
+    "STHM": {
+      "code": "STHM",
+      "name": "Glauburg-Stockheim",
+      "lat": 50.3272051,
+      "lon": 9.0100753,
+      "source": "name",
+      "confidence": 0.648,
+      "osm": "node/274683684"
+    },
+    "STOL": {
+      "code": "STOL",
+      "name": "Stolpen",
+      "lat": 51.0371084,
+      "lon": 14.0870932,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/253985628"
+    },
+    "SW": {
+      "code": "SW",
+      "name": "Schweinfurt Hbf",
+      "lat": 50.0350546,
+      "lon": 10.2120347,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/27381920"
+    },
+    "SWAA": {
+      "code": "SWAA",
+      "name": "Schwaan",
+      "lat": 53.9389493,
+      "lon": 12.1179181,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/31308757"
+    },
+    "SWB": {
+      "code": "SWB",
+      "name": "Schwarzenberg(Erzg)",
+      "lat": 50.5449982,
+      "lon": 12.7876699,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1958352730"
+    },
+    "SZRI": {
+      "code": "SZRI",
+      "name": "Salzgitter-Ringelh.",
+      "lat": 52.0380738,
+      "lon": 10.314507,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/3337584660"
+    },
+    "TANG": {
+      "code": "TANG",
+      "name": "Tantow(Gr)",
+      "lat": 53.2708164,
+      "lon": 14.3498679,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/658912168"
+    },
+    "TBZ": {
+      "code": "TBZ",
+      "name": "Treuenbrietzen",
+      "lat": 52.0919146,
+      "lon": 12.8568155,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/269545179"
+    },
+    "TEL": {
+      "code": "TEL",
+      "name": "Teltow",
+      "lat": 52.3882208,
+      "lon": 13.2997399,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2802973934"
+    },
+    "TEU": {
+      "code": "TEU",
+      "name": "Teuchern",
+      "lat": 51.1338192,
+      "lon": 12.0166022,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1831226315"
+    },
+    "THEM": {
+      "code": "THEM",
+      "name": "Themar",
+      "lat": 50.5067142,
+      "lon": 10.6174137,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3061330052"
+    },
+    "THH": {
+      "code": "THH",
+      "name": "Thalheim(Erzgeb)",
+      "lat": 50.6965336,
+      "lon": 12.8492903,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4303363732"
+    },
+    "TP": {
+      "code": "TP",
+      "name": "Templin",
+      "lat": 53.1123662,
+      "lon": 13.4915853,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3937863135"
+    },
+    "TR": {
+      "code": "TR",
+      "name": "Trier Hbf",
+      "lat": 49.7569658,
+      "lon": 6.6519999,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/745097775"
+    },
+    "TREU": {
+      "code": "TREU",
+      "name": "Treuchtlingen",
+      "lat": 48.9613074,
+      "lon": 10.9082582,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4418226827"
+    },
+    "TREY": {
+      "code": "TREY",
+      "name": "Treysa",
+      "lat": 50.9106378,
+      "lon": 9.1858676,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2821118193"
+    },
+    "TRIP": {
+      "code": "TRIP",
+      "name": "Triptis",
+      "lat": 50.7408287,
+      "lon": 11.8720323,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3072185595"
+    },
+    "TROI": {
+      "code": "TROI",
+      "name": "Troisdorf",
+      "lat": 50.813948,
+      "lon": 7.1508684,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2949341746"
+    },
+    "TRW": {
+      "code": "TRW",
+      "name": "Trier West",
+      "lat": 49.7513983,
+      "lon": 6.6235851,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/5096600087"
+    },
+    "TS": {
+      "code": "TS",
+      "name": "Traunstein",
+      "lat": 47.8697417,
+      "lon": 12.6388146,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/4530820012"
+    },
+    "TUE": {
+      "code": "TUE",
+      "name": "Tübingen Hbf",
+      "lat": 48.5157271,
+      "lon": 9.0557274,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/10240074523"
+    },
+    "TUEH": {
+      "code": "TUEH",
+      "name": "Türkheim(Bay)Bf",
+      "lat": 48.04554,
+      "lon": 10.61801,
+      "source": "override",
+      "confidence": 1,
+      "osm": "node/4698892229"
+    },
+    "TUEM": {
+      "code": "TUEM",
+      "name": "Türkismühle",
+      "lat": 49.5805009,
+      "lon": 7.1147913,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/372423290"
+    },
+    "TUT": {
+      "code": "TUT",
+      "name": "Tuttlingen",
+      "lat": 47.9804516,
+      "lon": 8.7991287,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3181548204"
+    },
+    "UCKR": {
+      "code": "UCKR",
+      "name": "Luckau-Uckro",
+      "lat": 51.8518346,
+      "lon": 13.6079202,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2585405408"
+    },
+    "UE": {
+      "code": "UE",
+      "name": "Uelzen",
+      "lat": 52.9695952,
+      "lon": 10.5529747,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4725309874"
+    },
+    "UL": {
+      "code": "UL",
+      "name": "Ulm Hbf",
+      "lat": 48.3994159,
+      "lon": 9.9826024,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1384282612"
+    },
+    "UN": {
+      "code": "UN",
+      "name": "Unna",
+      "lat": 51.5390214,
+      "lon": 7.6922227,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3559626193"
+    },
+    "VAI": {
+      "code": "VAI",
+      "name": "Vaihingen(Enz)",
+      "lat": 48.9476877,
+      "lon": 8.9582801,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2656117800"
+    },
+    "VER": {
+      "code": "VER",
+      "name": "Verden(Aller)",
+      "lat": 52.9207954,
+      "lon": 9.237876,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/25268471"
+    },
+    "VIE": {
+      "code": "VIE",
+      "name": "Viersen",
+      "lat": 51.2548242,
+      "lon": 6.4040894,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2753808505"
+    },
+    "VIEN": {
+      "code": "VIEN",
+      "name": "Vienenburg",
+      "lat": 51.955198,
+      "lon": 10.5624175,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3354824836"
+    },
+    "VK": {
+      "code": "VK",
+      "name": "Völklingen",
+      "lat": 49.2488073,
+      "lon": 6.8492341,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/245597940"
+    },
+    "VS": {
+      "code": "VS",
+      "name": "Villingen(Schwarzw)",
+      "lat": 48.0578147,
+      "lon": 8.4652872,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2866952341"
+    },
+    "W": {
+      "code": "W",
+      "name": "Wuppertal Hbf",
+      "lat": 51.2545784,
+      "lon": 7.1500534,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3862773818"
+    },
+    "WAB": {
+      "code": "WAB",
+      "name": "Wabern(Bz Kassel)",
+      "lat": 51.1029072,
+      "lon": 9.3580898,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2821187067"
+    },
+    "WAF": {
+      "code": "WAF",
+      "name": "Warendorf",
+      "lat": 51.9501568,
+      "lon": 7.9840382,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1874467369"
+    },
+    "WAL": {
+      "code": "WAL",
+      "name": "Wallau(Lahn)",
+      "lat": 50.9228459,
+      "lon": 8.4698367,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/269635054"
+    },
+    "WALK": {
+      "code": "WALK",
+      "name": "Walkenried",
+      "lat": 51.5848543,
+      "lon": 10.6088282,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3644509343"
+    },
+    "WAN": {
+      "code": "WAN",
+      "name": "He.-Wanne-Eickel Hbf",
+      "lat": 51.5312379,
+      "lon": 7.1661165,
+      "source": "name",
+      "confidence": 0.738,
+      "osm": "node/3229747444"
+    },
+    "WAR": {
+      "code": "WAR",
+      "name": "Warburg(Westf)",
+      "lat": 51.4928927,
+      "lon": 9.1640477,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3986760009"
+    },
+    "WB": {
+      "code": "WB",
+      "name": "Luth. Wittenberg Hbf",
+      "lat": 51.8675201,
+      "lon": 12.6620632,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/280139991"
+    },
+    "WBE": {
+      "code": "WBE",
+      "name": "Wittenberge",
+      "lat": 53.0035282,
+      "lon": 11.7628096,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3620887012"
+    },
+    "WBG": {
+      "code": "WBG",
+      "name": "Wiesenburg(Mark)",
+      "lat": 52.0988047,
+      "lon": 12.4313672,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/391411805"
+    },
+    "WBR": {
+      "code": "WBR",
+      "name": "Wüstenbrand",
+      "lat": 50.8054882,
+      "lon": 12.7564858,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1300486789"
+    },
+    "WDA": {
+      "code": "WDA",
+      "name": "Werdau",
+      "lat": 50.7257,
+      "lon": 12.3670053,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1835615611"
+    },
+    "WDH": {
+      "code": "WDH",
+      "name": "Waldheim",
+      "lat": 51.0754303,
+      "lon": 13.0139556,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/677376119"
+    },
+    "WE": {
+      "code": "WE",
+      "name": "Weimar",
+      "lat": 50.9914586,
+      "lon": 11.3263409,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2810066568"
+    },
+    "WEB": {
+      "code": "WEB",
+      "name": "Westerburg",
+      "lat": 50.5577696,
+      "lon": 7.9669446,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3644244693"
+    },
+    "WEET": {
+      "code": "WEET",
+      "name": "Weetzen",
+      "lat": 52.2985023,
+      "lon": 9.6354391,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2717715248"
+    },
+    "WEID": {
+      "code": "WEID",
+      "name": "Weida",
+      "lat": 50.7858988,
+      "lon": 12.0621826,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3072185597"
+    },
+    "WEIL": {
+      "code": "WEIL",
+      "name": "Weil der Stadt",
+      "lat": 48.7555815,
+      "lon": 8.8730002,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3034314606"
+    },
+    "WEIN": {
+      "code": "WEIN",
+      "name": "Weinheim(Bergstr)Hbf",
+      "lat": 49.553461,
+      "lon": 8.665534,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/21412520"
+    },
+    "WEL": {
+      "code": "WEL",
+      "name": "Weilburg",
+      "lat": 50.4871751,
+      "lon": 8.2683416,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/5073053972"
+    },
+    "WEN": {
+      "code": "WEN",
+      "name": "Weiden(Oberpf)",
+      "lat": 49.6704625,
+      "lon": 12.1539802,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/13924098"
+    },
+    "WERH": {
+      "code": "WERH",
+      "name": "Werder(Havel)",
+      "lat": 52.3928748,
+      "lon": 12.9269844,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/30818314"
+    },
+    "WERL": {
+      "code": "WERL",
+      "name": "Werl",
+      "lat": 51.5580491,
+      "lon": 7.9142842,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/1427472464"
+    },
+    "WERN": {
+      "code": "WERN",
+      "name": "Werneuchen",
+      "lat": 52.6373179,
+      "lon": 13.7374233,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3936632941"
+    },
+    "WERT": {
+      "code": "WERT",
+      "name": "Wertheim",
+      "lat": 49.7618683,
+      "lon": 9.5131491,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/199176823"
+    },
+    "WES": {
+      "code": "WES",
+      "name": "Wesel",
+      "lat": 51.6561632,
+      "lon": 6.6271721,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/36050314"
+    },
+    "WEST": {
+      "code": "WEST",
+      "name": "Westerland(Sylt)",
+      "lat": 54.9059163,
+      "lon": 8.3130412,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/794524754"
+    },
+    "WETZ": {
+      "code": "WETZ",
+      "name": "Wetzlar",
+      "lat": 50.565262,
+      "lon": 8.5039213,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/131670795"
+    },
+    "WF": {
+      "code": "WF",
+      "name": "Wolfenbüttel",
+      "lat": 52.1592514,
+      "lon": 10.5320761,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3728111726"
+    },
+    "WHSN": {
+      "code": "WHSN",
+      "name": "Wernshausen",
+      "lat": 50.7213216,
+      "lon": 10.3536985,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3061266972"
+    },
+    "WI": {
+      "code": "WI",
+      "name": "Wiesbaden Hbf",
+      "lat": 50.0698313,
+      "lon": 8.2439848,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/10688209087"
+    },
+    "WIBI": {
+      "code": "WIBI",
+      "name": "Wiesbaden-Biebrich",
+      "lat": 50.0488229,
+      "lon": 8.2363412,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/658704733"
+    },
+    "WINN": {
+      "code": "WINN",
+      "name": "Winnweiler",
+      "lat": 49.5704723,
+      "lon": 7.8561169,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/280888495"
+    },
+    "WIT": {
+      "code": "WIT",
+      "name": "Witten Hbf",
+      "lat": 51.4355898,
+      "lon": 7.3293869,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/2400134512"
+    },
+    "WITT": {
+      "code": "WITT",
+      "name": "Wittingen",
+      "lat": 52.7274361,
+      "lon": 10.7232155,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/5032737107"
+    },
+    "WIWA": {
+      "code": "WIWA",
+      "name": "Wiesloch-Walldorf",
+      "lat": 49.2910549,
+      "lon": 8.6642181,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/1688514504"
+    },
+    "WK": {
+      "code": "WK",
+      "name": "Wittstock(Dosse)",
+      "lat": 53.1604863,
+      "lon": 12.4792939,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/246238933"
+    },
+    "WM": {
+      "code": "WM",
+      "name": "Weilheim(Oberbay)",
+      "lat": 48.024999,
+      "lon": 8.775972,
+      "source": "name",
+      "confidence": 0.905,
+      "osm": "node/7994319036"
+    },
+    "WN": {
+      "code": "WN",
+      "name": "Waiblingen",
+      "lat": 48.8262806,
+      "lon": 9.3006415,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3045410353"
+    },
+    "WO": {
+      "code": "WO",
+      "name": "Worms Hbf",
+      "lat": 49.6351798,
+      "lon": 8.3566466,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/27144516"
+    },
+    "WOB": {
+      "code": "WOB",
+      "name": "Wolfsburg Hbf",
+      "lat": 52.4294853,
+      "lon": 10.7871395,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/338899629"
+    },
+    "WOE": {
+      "code": "WOE",
+      "name": "Wörth(Rhein)",
+      "lat": 49.0456919,
+      "lon": 8.2731506,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/117367378"
+    },
+    "WRN": {
+      "code": "WRN",
+      "name": "Waren(Müritz)",
+      "lat": 53.5217959,
+      "lon": 12.6805557,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4265542551"
+    },
+    "WSF": {
+      "code": "WSF",
+      "name": "Weißenfels",
+      "lat": 51.2046563,
+      "lon": 11.9710163,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2104102802"
+    },
+    "WTH": {
+      "code": "WTH",
+      "name": "Wilthen",
+      "lat": 51.0927819,
+      "lon": 14.3923789,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2675388065"
+    },
+    "WTL": {
+      "code": "WTL",
+      "name": "Wittlich Hbf",
+      "lat": 49.9729882,
+      "lon": 6.9435525,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/5059355418"
+    },
+    "WUE": {
+      "code": "WUE",
+      "name": "Würzburg Hbf",
+      "lat": 49.8026489,
+      "lon": 9.936054,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/27453687"
+    },
+    "WUED": {
+      "code": "WUED",
+      "name": "Wünschendorf(Elst.)",
+      "lat": 50.7974173,
+      "lon": 12.0976387,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2074849741"
+    },
+    "WUM": {
+      "code": "WUM",
+      "name": "Wustermark",
+      "lat": 52.551909,
+      "lon": 12.9385373,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3012589068"
+    },
+    "WUN": {
+      "code": "WUN",
+      "name": "Wunsiedel-Holenbrunn",
+      "lat": 50.0510947,
+      "lon": 12.0338916,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/13895973"
+    },
+    "WUNS": {
+      "code": "WUNS",
+      "name": "Wunstorf",
+      "lat": 52.4221569,
+      "lon": 9.4514075,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/25268512"
+    },
+    "WWI": {
+      "code": "WWI",
+      "name": "Weilerswist",
+      "lat": 50.7499884,
+      "lon": 6.8448669,
+      "source": "name",
+      "confidence": 1,
+      "osm": "node/3027987871"
+    },
+    "WZN": {
+      "code": "WZN",
+      "name": "Wriezen",
+      "lat": 52.7157046,
+      "lon": 14.1403981,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/540364073"
+    },
+    "Z": {
+      "code": "Z",
+      "name": "Zwickau(Sachs)Hbf",
+      "lat": 50.7148501,
+      "lon": 12.4757824,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/2442391853"
+    },
+    "ZE": {
+      "code": "ZE",
+      "name": "Zerbst/Anhalt",
+      "lat": 51.9539234,
+      "lon": 12.0889255,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/12961241862"
+    },
+    "ZEUL": {
+      "code": "ZEUL",
+      "name": "Zeulenroda unt Bf",
+      "lat": 50.6594528,
+      "lon": 12.0113422,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3072421477"
+    },
+    "ZGGR": {
+      "code": "ZGGR",
+      "name": "Zgorzelec(Gr)",
+      "lat": 51.1401724,
+      "lon": 15.0030407,
+      "source": "name",
+      "confidence": 0.915,
+      "osm": "node/2920851838"
+    },
+    "ZI": {
+      "code": "ZI",
+      "name": "Zittau",
+      "lat": 50.9044586,
+      "lon": 14.8057402,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/6573592729"
+    },
+    "ZME": {
+      "code": "ZME",
+      "name": "Zella-Mehlis",
+      "lat": 50.6466473,
+      "lon": 10.674301,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/3059296512"
+    },
+    "ZS": {
+      "code": "ZS",
+      "name": "Zossen",
+      "lat": 52.2189728,
+      "lon": 13.4387099,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/286298351"
+    },
+    "ZZ": {
+      "code": "ZZ",
+      "name": "Zeitz",
+      "lat": 51.0564136,
+      "lon": 12.1315324,
+      "source": "ibnr",
+      "confidence": 1,
+      "osm": "node/4946138962"
+    }
+  }
+}
