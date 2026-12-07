@@ -48,7 +48,7 @@
   "about.db": "Tarify a prepravné podmienky Deutsche Bahn (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "Prispievatelia OpenStreetMap (súradnice staníc, dlaždice mapy)",
   "about.orm": "OpenRailwayMap (dlaždice železničnej mapy)",
-  "about.disclaimer": "Neoficiálny nástroj bez záruky správnosti výkladu. Záväzné sú údaje na lístku a tarifné dokumenty DB.",
+  "about.disclaimer": "Neoficiálny nástroj, ktorý nemá žiadne spojenie s Deutsche Bahn AG. Bez záruky správnosti výkladu; záväzný je lístok a tarifné dokumenty DB.",
   "footer.privacy": "Statické, bez servera. Váš vstup neopúšťa prehliadač.",
   "text.viaPoint": "cez {station}",
   "text.viaRoom": "v rámci priestorového obmedzenia {alternatives}",

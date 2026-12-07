@@ -48,7 +48,7 @@
   "about.db": "Tarieven en vervoersvoorwaarden van Deutsche Bahn (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "OpenStreetMap-bijdragers (stationscoördinaten, kaarttegels)",
   "about.orm": "OpenRailwayMap (spoorkaarttegels)",
-  "about.disclaimer": "Unofficiële hulptool zonder garantie voor de juistheid van de interpretatie. Je ticket en de tariefdocumenten van DB zijn bindend.",
+  "about.disclaimer": "Onofficieel hulpmiddel, op geen enkele manier verbonden met Deutsche Bahn AG. Geen garantie voor de juistheid van de interpretatie; bindend zijn uw ticket en de tariefdocumenten van DB.",
   "footer.privacy": "Statisch, zonder server. Je invoer verlaat de browser nooit.",
   "text.viaPoint": "via {station}",
   "text.viaRoom": "binnen de ruimtebeperking {alternatives}",

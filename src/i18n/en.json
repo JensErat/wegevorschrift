@@ -48,7 +48,7 @@
   "about.db": "Deutsche Bahn tariff notices and conditions of carriage (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "OpenStreetMap contributors (station coordinates, map tiles)",
   "about.orm": "OpenRailwayMap (railway map tiles)",
-  "about.disclaimer": "Unofficial helper without any guarantee for the correctness of the interpretation. Your ticket and the DB tariff documents are binding.",
+  "about.disclaimer": "Unofficial helper tool, not affiliated with Deutsche Bahn AG in any way. No guarantee for the correctness of the interpretation; your ticket and the DB tariff documents are binding.",
   "footer.privacy": "Static, serverless. Your input never leaves the browser.",
   "text.viaPoint": "via {station}",
   "text.viaRoom": "within the area limit {alternatives}",

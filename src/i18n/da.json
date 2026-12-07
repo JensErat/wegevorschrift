@@ -48,7 +48,7 @@
   "about.db": "Deutsche Bahns takster og befordringsbetingelser (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "OpenStreetMap-bidragydere (stationskoordinater, kortfliser)",
   "about.orm": "OpenRailwayMap (jernbanekortfliser)",
-  "about.disclaimer": "Uofficielt hjælpeværktøj uden garanti for fortolkningens rigtighed. Billetter og DB's takstdokumenter er bindende.",
+  "about.disclaimer": "Uofficielt hjælpeværktøj uden forbindelse til Deutsche Bahn AG. Ingen garanti for fortolkningens rigtighed; billetten og DB's takstdokumenter er bindende.",
   "footer.privacy": "Statisk, uden server. Dine input forlader aldrig browseren.",
   "text.viaPoint": "via {station}",
   "text.viaRoom": "inden for områdebegrænsningen {alternatives}",

@@ -163,8 +163,8 @@ via the URL hash, which never leaves your machine unless you copy it.
 - Map data and tiles: © OpenStreetMap contributors, ODbL.
 - Tariff data: Deutsche Bahn, see [bahn.de/agb](https://www.bahn.de/agb). Check the DB terms
   before redistributing generated tariff data.
-- This is an unofficial helper without any guarantee; the ticket and the DB tariff
-  documents are binding.
+- This is an unofficial helper, not affiliated with Deutsche Bahn AG in any way and
+  without any guarantee; the ticket and the DB tariff documents are binding.
 
 ## Roadmap
 

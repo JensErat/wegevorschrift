@@ -48,7 +48,7 @@
   "about.db": "Deutsche Bahnin tariffit ja kuljetusehdot (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "OpenStreetMap-tekijät (asemien koordinaatit, karttalaatat)",
   "about.orm": "OpenRailwayMap (rautatiet karttalaatat)",
-  "about.disclaimer": "Epävirallinen apuväline ilman takuuta tulkinnan oikeellisuudesta. Lippu ja DB:n tariffiasiakirjat ovat sitovia.",
+  "about.disclaimer": "Epävirallinen apuväline, jolla ei ole mitään yhteyttä Deutsche Bahn AG:han. Ei takuuta tulkinnan oikeellisuudesta; lippu ja DB:n tariffiasiakirjat ovat sitovia.",
   "footer.privacy": "Staattinen, palvelimeton. Syötteesi ei koskaan poistu selaimesta.",
   "text.viaPoint": "kautta {station}",
   "text.viaRoom": "aluerajoituksen {alternatives} sisällä",

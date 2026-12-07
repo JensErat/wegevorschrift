@@ -48,7 +48,7 @@
   "about.db": "A Deutsche Bahn díjszabása és szállítási feltételei (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "OpenStreetMap közreműködők (állomáskoordináták, térképi csempék)",
   "about.orm": "OpenRailwayMap (vasúti térképi csempék)",
-  "about.disclaimer": "Nem hivatalos segédeszköz, az értelmezés helyességére garancia nincs. A jegy és a DB díjszabási dokumentumai az irányadók.",
+  "about.disclaimer": "Nem hivatalos segédeszköz, amely semmilyen kapcsolatban nem áll a Deutsche Bahn AG-val. Az értelmezés helyességére garancia nincs; a jegy és a DB díjszabási dokumentumai az irányadók.",
   "footer.privacy": "Statikus, szerver nélkül. A bemenet nem hagyja el a böngészőt.",
   "text.viaPoint": "{station} érintésével",
   "text.viaRoom": "a(z) {alternatives} térbeli korlátozáson belül",

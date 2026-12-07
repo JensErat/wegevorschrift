@@ -48,7 +48,7 @@
   "about.db": "Deutsche Bahn tarifeleri ve taşıma koşulları (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "OpenStreetMap katkıda bulunanlar (istasyon koordinatları, harita döşemeleri)",
   "about.orm": "OpenRailwayMap (demiryolu harita döşemeleri)",
-  "about.disclaimer": "Resmî olmayan yardımcı araç; yorumun doğruluğu için garanti verilmez. Bilet ve DB tarife belgeleri bağlayıcıdır.",
+  "about.disclaimer": "Deutsche Bahn AG ile hiçbir bağlantısı olmayan resmî olmayan bir yardımcı araç. Yorumun doğruluğu için garanti verilmez; bilet ve DB tarife belgeleri bağlayıcıdır.",
   "footer.privacy": "Statik, sunucusuz. Girdiniz tarayıcıdan hiç çıkmaz.",
   "text.viaPoint": "{station} üzerinden",
   "text.viaRoom": "{alternatives} alan sınırlaması içinde",

@@ -48,7 +48,7 @@
   "about.db": "Тарифе и услови превоза Deutsche Bahn (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "Сарадници OpenStreetMap (координате станица, плочице мапе)",
   "about.orm": "OpenRailwayMap (плочице железничке мапе)",
-  "about.disclaimer": "Неслужбени алат без гаранције за тачност тумачења. Меродавни су подаци на карти и тарифни документи DB-а.",
+  "about.disclaimer": "Неслужбени алат који није повезан са Deutsche Bahn AG. Без гаранције за тачност тумачења; меродавни су карта и тарифни документи DB-а.",
   "footer.privacy": "Статично, без сервера. Ваш унос никада не напушта прегледач.",
   "text.viaPoint": "преко {station}",
   "text.viaRoom": "унутар просторног ограничења {alternatives}",

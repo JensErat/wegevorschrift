@@ -48,7 +48,7 @@
   "about.db": "Tarifbekanntmachungen und Beförderungsbedingungen der DB (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "OpenStreetMap-Mitwirkende (Stationskoordinaten, Kartenkacheln)",
   "about.orm": "OpenRailwayMap (Bahn-Kartenkacheln)",
-  "about.disclaimer": "Inoffizielles Hilfswerkzeug ohne Gewähr für die Richtigkeit der Auslegung. Verbindlich sind die Angaben auf der Fahrkarte und die Tarifdokumente der DB.",
+  "about.disclaimer": "Inoffizielles Hilfswerkzeug, das in keiner Verbindung zur Deutschen Bahn AG steht. Ohne Gewähr für die Richtigkeit der Auslegung; verbindlich sind die Fahrkarte und die Tarifdokumente der DB.",
   "footer.privacy": "Statisch, ohne Server. Deine Eingaben verlassen den Browser nicht.",
   "text.viaPoint": "über {station}",
   "text.viaRoom": "innerhalb der Raumbegrenzung {alternatives}",

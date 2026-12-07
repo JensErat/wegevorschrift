@@ -48,7 +48,7 @@
   "about.db": "Tarifs et conditions de transport de la Deutsche Bahn (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "Contributeurs OpenStreetMap (coordonnées des gares, tuiles de carte)",
   "about.orm": "OpenRailwayMap (tuiles de carte ferroviaire)",
-  "about.disclaimer": "Outil non officiel, sans garantie d'exactitude de l'interprétation. Votre billet et les documents tarifaires de la DB font foi.",
+  "about.disclaimer": "Outil non officiel, sans aucun lien avec la Deutsche Bahn AG. Aucune garantie d'exactitude de l'interprétation ; votre billet et les documents tarifaires de la DB font foi.",
   "footer.privacy": "Statique, sans serveur. Votre saisie ne quitte jamais le navigateur.",
   "text.viaPoint": "via {station}",
   "text.viaRoom": "dans la limite d'espace {alternatives}",

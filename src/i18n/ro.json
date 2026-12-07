@@ -48,7 +48,7 @@
   "about.db": "Tarifele și condițiile de transport Deutsche Bahn (Entfernungswerk des Deutschlandtarifs)",
   "about.osm": "Contribuitorii OpenStreetMap (coordonatele stațiilor, dalele hărții)",
   "about.orm": "OpenRailwayMap (dalele hărții feroviare)",
-  "about.disclaimer": "Instrument neoficial, fără garanție pentru corectitudinea interpretării. Biletul și documentele tarifare DB sunt obligatorii.",
+  "about.disclaimer": "Instrument neoficial, fără nicio legătură cu Deutsche Bahn AG. Fără garanție pentru corectitudinea interpretării; biletul și documentele tarifare DB sunt obligatorii.",
   "footer.privacy": "Static, fără server. Datele dvs. nu părăsesc niciodată browserul.",
   "text.viaPoint": "prin {station}",
   "text.viaRoom": "în limitarea spațială {alternatives}",
