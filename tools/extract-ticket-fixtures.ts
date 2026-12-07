@@ -11,8 +11,8 @@ import type {
 import { extractViaText } from '../src/core/parser';
 import { PROJECT_ROOT } from './lib/db-documents';
 
+// No file names are stored: they contain the ticket/order numbers.
 interface TicketFixture {
-  file: string;
   from: string | null;
   to: string | null;
   via: string;
@@ -53,8 +53,18 @@ const existing: TicketsFile | null = existsSync(output)
   ? (JSON.parse(readFileSync(output, 'utf8')) as TicketsFile)
   : null;
 
-const byFile = new Map<string, TicketFixture>();
-for (const ticket of existing?.tickets ?? []) byFile.set(ticket.file, ticket);
+const byContent = new Map<string, TicketFixture>();
+const remember = (ticket: TicketFixture): void => {
+  const key = `${ticket.from}\u0000${ticket.to}\u0000${ticket.via}`;
+  if (!byContent.has(key)) byContent.set(key, ticket);
+};
+
+// Previously remembered tickets stay in the fixtures even when their PDF is
+// gone from the download directory.
+for (const ticket of existing?.tickets ?? []) {
+  remember({ from: ticket.from ?? null, to: ticket.to ?? null, via: ticket.via });
+}
+
 for (const file of files) {
   const text = execFileSync('pdftotext', ['-layout', join(ticketDir, file), '-'], {
     encoding: 'utf8',
@@ -62,28 +72,18 @@ for (const file of files) {
   });
   const via = extractViaText(text);
   if (!via) {
-    console.warn(`skipping ${file}: no "Via:" text found`);
+    console.warn('skipping a PDF without "Via:" text');
     continue;
   }
   const hint = extractConnectionHint(text, directory, { aliases, cities });
-  byFile.set(file, { file, from: hint?.origin ?? null, to: hint?.destination ?? null, via });
+  remember({ from: hint?.origin ?? null, to: hint?.destination ?? null, via });
 }
 
-// The same ticket can be downloaded twice under different names - keep one.
-const byContent = new Map<string, TicketFixture>();
-for (const ticket of byFile.values()) {
-  const key = `${ticket.from}\u0000${ticket.to}\u0000${ticket.via}`;
-  const current = byContent.get(key);
-  if (
-    !current ||
-    ticket.file.length < current.file.length ||
-    (ticket.file.length === current.file.length && ticket.file < current.file)
-  ) {
-    byContent.set(key, ticket);
-  }
-}
-
-const tickets = [...byContent.values()].sort((a, b) => a.file.localeCompare(b.file));
+const tickets = [...byContent.values()].sort((a, b) =>
+  `${a.from ?? ''}\u0000${a.to ?? ''}\u0000${a.via}`.localeCompare(
+    `${b.from ?? ''}\u0000${b.to ?? ''}\u0000${b.via}`,
+  ),
+);
 
 writeFileSync(
   output,

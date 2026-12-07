@@ -3,19 +3,114 @@
   "source": "Wegevorschriften extracted from DB_*.pdf; the PDFs themselves are not copied into the repository.",
   "tickets": [
     {
+      "from": "Berlin Hbf",
+      "to": "Stuttgart Hbf",
+      "via": "<1080>(L*FD*WUE/H*GOE*GI*F*KA)"
+    },
+    {
+      "from": "Berlin Hbf",
+      "to": "Stuttgart",
+      "via": "<1080>(L/KOET)*EF*N*(TREU*DON*A*GZ*UL\n               *GP*PLO/AN*SHA*WN)"
+    },
+    {
+      "from": "Blankenberge",
+      "to": "Stuttgart Hbf",
+      "via": "<1088>Bruxelles-Midi<1080>Bruxelles-Nord\n               *Liege-Guillemins*Aachen Süd(Gr)*AC*K*SIGB\n               *MT*LM*(F*MA/MZ)*VAI"
+    },
+    {
+      "from": "Bonn SWB",
+      "to": "Stuttgart",
+      "via": "<565;NE 565>Siegburg/Bonn<1080>LM*(FH*F\n               *DA*MA/MZ*KA)*VAI"
+    },
+    {
+      "from": "Bonn SWB",
+      "to": "Stuttgart",
+      "via": "<565;NE 565>Siegburg/Bonn<1080>LM*(FH*F\n              *DA*MA/MZ*KA)*VAI"
+    },
+    {
+      "from": "Bruxelles-Midi",
+      "to": "Stuttgart Hbf",
+      "via": "<1080>Bruxelles-Midi*Bruxelles-Nord*Liege-\n               Guillemins*Aachen Süd(Gr)*AC*K*SIGB*MT*LM\n               *(F*MA/MZ)*VAI"
+    },
+    {
+      "from": "Darmstadt Hbf",
+      "to": "Wien",
+      "via": "<1080>(AB*WUE*N/MA*KA*S*A)*M*SALZ\n               <1181>Attnang-Puchheim*Wels"
+    },
+    {
+      "from": "Essen Hbf",
+      "to": "Berlin Hbf",
+      "via": "<1080>(MS*OS/DO*BI)*H*(SDL/MD)*BGS"
+    },
+    {
       "from": "Essen",
       "to": "Darmstadt",
       "via": "<1080>(GRUI/D)*K*LM*(FH/MZ*FFMF)*F"
     },
     {
-      "from": "Stuttgart",
-      "to": "Praha",
-      "via": "<1080>(SGM*AA*DON/UL*GZ)*A*M\n               *MUE*Simbach<1181>Ried/Innkreis*Wels\n               *Gaenserndorf*Breclav(Gr)<1154>Brno\n               *(Havlickuv Brod/C.Trebova)"
+      "from": "Hamburg Dammtor",
+      "to": "Stuttgart Hbf",
+      "via": "<1080>HHH*HAR*(UE/NI)*H*(FD/F*MA)*BIET"
     },
     {
-      "from": "Stuttgart",
-      "to": "Düsseldorf",
-      "via": "<1080>BIET*(PF*KA*MZ/MA*F)*LM*K"
+      "from": "Hamburg Hbf",
+      "to": "Stuttgart Hbf",
+      "via": "<1080>HAR*(UE/NI)*H*(FD/F*MA)*BIET"
+    },
+    {
+      "from": "Ljubljana",
+      "to": "Stuttgart Hbf",
+      "via": "<1179>Jesenice(Gr)<1181>Villach*Spittal-\n               Millstsee*Hallein*Salzburg Stadtbf<1080>RO*M\n               *MPAS*A*(UL/DON*AA*SGM)"
+    },
+    {
+      "from": "Mannheim Hbf",
+      "to": "Stuttgart Hbf",
+      "via": "<1080>(HD*BR*BRT/GRAB*KA*PF)*VAI*LB"
+    },
+    {
+      "from": "Praha",
+      "to": "Stuttgart",
+      "via": "<1154>Plzen*FUGR<1080>SAD*(R*LA*M*A\n               *GZ*UL*GP*PLO/NKN*N*AN*CR*SHA*BACK*WN)"
+    },
+    {
+      "from": "Siegburg/Bonn",
+      "to": "Stuttgart Hbf",
+      "via": "<1080>LM*(FH*F*DA*MA/MZ*KA)*VAI"
+    },
+    {
+      "from": "Stuttgart Hbf",
+      "to": "Berlin Hbf",
+      "via": "<1080>(KA*F*GI*HEBO*DIL*SI*KREU*FIN\n               *IS*HA*WIT*DO*HAM*RHED*GT*BI*HF*LOEH*MI\n               *WUNS*H/WUE*FD*L)"
+    },
+    {
+      "from": "Stuttgart Hbf",
+      "to": "Bonn Hbf",
+      "via": "<1080>VAI*(WO*MZ/HD*MA*DA*F)*KO"
+    },
+    {
+      "from": "Stuttgart Hbf",
+      "to": "Bruxelles-Midi",
+      "via": "<1080>VAI*(MZ/MA*F)*LM*MT*SIGB*K*AC\n               *Aachen Süd(Gr)*Liege-Guillemins*Bruxelles-\n               Nord"
+    },
+    {
+      "from": "Stuttgart Hbf",
+      "to": "Essen Hbf",
+      "via": "<1080>VAI*(MZ/MA*F)*LM*K*(DU/W)"
+    },
+    {
+      "from": "Stuttgart Hbf",
+      "to": "Hamburg Hbf",
+      "via": "<1080>BIET*(MA*F/FD)*H*(NI/UE)*HAR"
+    },
+    {
+      "from": "Stuttgart Hbf",
+      "to": "Heidelberg Hbf",
+      "via": "<1080>LB*BIET*VAI*BRT*BR"
+    },
+    {
+      "from": "Stuttgart Hbf",
+      "to": "Maribor",
+      "via": "<1080>(SGM*AA*DON/UL)*A*MPAS*M*RO\n               *SALZ<1181>Hallein*Spittal-Millstsee*Velden/\n               Woerthers.*Weststmk.*GRAZ*Spielfeld(Gr)<1179>"
     },
     {
       "from": "Stuttgart",
@@ -28,74 +123,9 @@
       "via": "<1080>VAI*(KA*MZ/MA*DA*F*FH)*LM*SIGB\n               <565;NE 565>"
     },
     {
-      "from": "Praha",
-      "to": "Stuttgart",
-      "via": "<1154>Plzen*FUGR<1080>SAD*(R*LA*M*A\n               *GZ*UL*GP*PLO/NKN*N*AN*CR*SHA*BACK*WN)"
-    },
-    {
-      "from": "Bonn SWB",
-      "to": "Stuttgart",
-      "via": "<565;NE 565>Siegburg/Bonn<1080>LM*(FH*F\n               *DA*MA/MZ*KA)*VAI"
-    },
-    {
-      "from": "Ljubljana",
-      "to": "Stuttgart Hbf",
-      "via": "<1179>Jesenice(Gr)<1181>Villach*Spittal-\n               Millstsee*Hallein*Salzburg Stadtbf<1080>RO*M\n               *MPAS*A*(UL/DON*AA*SGM)"
-    },
-    {
-      "from": "Darmstadt Hbf",
-      "to": "Wien",
-      "via": "<1080>(AB*WUE*N/MA*KA*S*A)*M*SALZ\n               <1181>Attnang-Puchheim*Wels"
-    },
-    {
-      "from": "Stuttgart Hbf",
-      "to": "Hamburg Hbf",
-      "via": "<1080>BIET*(MA*F/FD)*H*(NI/UE)*HAR"
-    },
-    {
-      "from": "Bruxelles-Midi",
-      "to": "Stuttgart Hbf",
-      "via": "<1080>Bruxelles-Midi*Bruxelles-Nord*Liege-\n               Guillemins*Aachen Süd(Gr)*AC*K*SIGB*MT*LM\n               *(F*MA/MZ)*VAI"
-    },
-    {
-      "from": "Stuttgart Hbf",
-      "to": "Essen Hbf",
-      "via": "<1080>VAI*(MZ/MA*F)*LM*K*(DU/W)"
-    },
-    {
-      "from": "Wien",
-      "to": "Stuttgart Hbf",
-      "via": "<1181>Wels*Attnang-Puchheim*Salzburg\n               Stadtbf<1080>RO*M*MPAS*A*(UL/DON*AA*SGM)"
-    },
-    {
-      "from": "Blankenberge",
-      "to": "Stuttgart Hbf",
-      "via": "<1088>Bruxelles-Midi<1080>Bruxelles-Nord\n               *Liege-Guillemins*Aachen Süd(Gr)*AC*K*SIGB\n               *MT*LM*(F*MA/MZ)*VAI"
-    },
-    {
-      "from": "Berlin Hbf",
-      "to": "Stuttgart",
-      "via": "<1080>(L/KOET)*EF*N*(TREU*DON*A*GZ*UL\n               *GP*PLO/AN*SHA*WN)"
-    },
-    {
-      "from": "Stuttgart Hbf",
-      "to": "Bruxelles-Midi",
-      "via": "<1080>VAI*(MZ/MA*F)*LM*MT*SIGB*K*AC\n               *Aachen Süd(Gr)*Liege-Guillemins*Bruxelles-\n               Nord"
-    },
-    {
-      "from": "Hamburg Dammtor",
-      "to": "Stuttgart Hbf",
-      "via": "<1080>HHH*HAR*(UE/NI)*H*(FD/F*MA)*BIET"
-    },
-    {
-      "from": "Mannheim Hbf",
-      "to": "Stuttgart Hbf",
-      "via": "<1080>(HD*BR*BRT/GRAB*KA*PF)*VAI*LB"
-    },
-    {
-      "from": "Stuttgart Hbf",
-      "to": "Berlin Hbf",
-      "via": "<1080>(KA*F*GI*HEBO*DIL*SI*KREU*FIN\n               *IS*HA*WIT*DO*HAM*RHED*GT*BI*HF*LOEH*MI\n               *WUNS*H/WUE*FD*L)"
+      "from": "Stuttgart",
+      "to": "Bonn SWB",
+      "via": "<1080>VAI*(KA*MZ/MA*DA*F*FH)*LM*SIGB\n              <565;NE 565>"
     },
     {
       "from": "Stuttgart",
@@ -103,49 +133,19 @@
       "via": "<1080>VAI*(MZ/MA*F)*LM*MT*SIGB*K*AC\n               *Aachen Süd(Gr)*Liege-Guillemins*Bruxelles-\n               Nord*Bruxelles-Midi<1088>"
     },
     {
-      "from": "Essen Hbf",
-      "to": "Berlin Hbf",
-      "via": "<1080>(MS*OS/DO*BI)*H*(SDL/MD)*BGS"
-    },
-    {
-      "from": "Berlin Hbf",
-      "to": "Stuttgart Hbf",
-      "via": "<1080>(L*FD*WUE/H*GOE*GI*F*KA)"
-    },
-    {
-      "from": "Siegburg/Bonn",
-      "to": "Stuttgart Hbf",
-      "via": "<1080>LM*(FH*F*DA*MA/MZ*KA)*VAI"
-    },
-    {
-      "from": "Stuttgart Hbf",
-      "to": "Heidelberg Hbf",
-      "via": "<1080>LB*BIET*VAI*BRT*BR"
-    },
-    {
-      "from": "Stuttgart Hbf",
-      "to": "Bonn Hbf",
-      "via": "<1080>VAI*(WO*MZ/HD*MA*DA*F)*KO"
-    },
-    {
-      "from": "Hamburg Hbf",
-      "to": "Stuttgart Hbf",
-      "via": "<1080>HAR*(UE/NI)*H*(FD/F*MA)*BIET"
-    },
-    {
-      "from": "Stuttgart Hbf",
-      "to": "Maribor",
-      "via": "<1080>(SGM*AA*DON/UL)*A*MPAS*M*RO\n               *SALZ<1181>Hallein*Spittal-Millstsee*Velden/\n               Woerthers.*Weststmk.*GRAZ*Spielfeld(Gr)<1179>"
+      "from": "Stuttgart",
+      "to": "Düsseldorf",
+      "via": "<1080>BIET*(PF*KA*MZ/MA*F)*LM*K"
     },
     {
       "from": "Stuttgart",
-      "to": "Bonn SWB",
-      "via": "<1080>VAI*(KA*MZ/MA*DA*F*FH)*LM*SIGB\n              <565;NE 565>"
+      "to": "Praha",
+      "via": "<1080>(SGM*AA*DON/UL*GZ)*A*M\n               *MUE*Simbach<1181>Ried/Innkreis*Wels\n               *Gaenserndorf*Breclav(Gr)<1154>Brno\n               *(Havlickuv Brod/C.Trebova)"
     },
     {
-      "from": "Bonn SWB",
-      "to": "Stuttgart",
-      "via": "<565;NE 565>Siegburg/Bonn<1080>LM*(FH*F\n              *DA*MA/MZ*KA)*VAI"
+      "from": "Wien",
+      "to": "Stuttgart Hbf",
+      "via": "<1181>Wels*Attnang-Puchheim*Salzburg\n               Stadtbf<1080>RO*M*MPAS*A*(UL/DON*AA*SGM)"
     }
   ]
 }
