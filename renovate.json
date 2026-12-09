@@ -1,0 +1,19 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "timezone": "Europe/Berlin",
+  "assignees": ["JensErat"],
+  "packageRules": [
+    {
+      "description": "Merge minor and patch updates automatically once CI is green; no assignee needed",
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true,
+      "assignees": []
+    },
+    {
+      "description": "Major updates need a human decision and are assigned for notification",
+      "matchUpdateTypes": ["major"],
+      "automerge": false
+    }
+  ]
+}
