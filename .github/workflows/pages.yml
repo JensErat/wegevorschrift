@@ -42,5 +42,10 @@ jobs:
         with:
           path: dist
 
+      # The artifacts API can lag a few seconds behind the upload step, which
+      # makes deploy-pages fail with "No artifacts named github-pages".
+      - name: Wait for the artifact to become visible
+        run: sleep 15
+
       - id: deployment
         uses: actions/deploy-pages@v5
